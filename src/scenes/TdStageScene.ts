@@ -34,6 +34,7 @@ import type {
   TowerId,
   TowerRole,
   StageId,
+  StageDefinition,
 } from '../core/types';
 import {
   ATLAS_KEY,
@@ -4376,8 +4377,23 @@ export class TdStageScene extends Phaser.Scene {
             return undefined;
           })()
         : undefined;
-    const nextStreetStage =
-      isWin && curStage.shopIndex
+    // ★ Khó (anh Kha 30/11: "đang chơi màn ★ qua rồi nó tự gợi ý tới màn thường ở dưới là ko hợp lý"):
+    // đang Khó thì chỉ mời màn Khó kế tiếp (đã 3 sao thường, chưa thắng Khó, không phải màn chọn món); hết thì không mời
+    const nextHardStage = (() => {
+      if (!isWin || !this.hardMode || this.liveMode) return undefined;
+      const sv = loadTdSave();
+      const order: StageDefinition[] = curStage.streetId
+        ? streetShops
+        : (['stage_1', 'stage_2', 'stage_3'] as StageId[]).map((id) => STAGES[id]!).filter(Boolean);
+      const idx = order.findIndex((x) => x.id === curStage.id);
+      const rest = [...order.slice(idx + 1), ...order.slice(0, Math.max(0, idx))];
+      return rest.find(
+        (x) => !(x.loadoutSize && !x.shopIndex) && (sv.starsByStage[x.id] ?? 0) >= 3 && !((sv.hardStarsByStage?.[x.id] ?? 0) > 0),
+      );
+    })();
+    const nextStreetStage = this.hardMode
+      ? nextHardStage
+      : isWin && curStage.shopIndex
         ? (bossNow ?? streetShops[curStage.shopIndex] ?? (curStage.streetId ? STAGES[curStage.streetId] : undefined))
         : isWin && PHO_DOC_NEXT[curStage.id]
           ? STAGES[PHO_DOC_NEXT[curStage.id]!]
@@ -4392,7 +4408,7 @@ export class TdStageScene extends Phaser.Scene {
         ${isWin && this.lastVehicleUnlocked ? `<div class="td-result-badge-card" data-testid="td-result-vehicle">${vehicleIconHtml(this, VEHICLES[this.lastVehicleUnlocked])}<div class="td-result-badge-text"><strong>Nhận xe mới: ${VEHICLES[this.lastVehicleUnlocked].name}</strong><span>${VEHICLES[this.lastVehicleUnlocked].passiveText} • Chiêu: ${VEHICLES[this.lastVehicleUnlocked].activeName}</span></div></div>` : ''}
         <p class="td-result-desc">${descText}</p>
         ${dropsHtml}
-        ${nextStreetStage ? `<button id="btn-next-street-stage" data-testid="btn-next-street-stage" class="td-btn-primary td-result-next">▶ ${nextStreetStage.loadoutSize && !nextStreetStage.shopIndex ? 'Ra phố đánh trùm 👹' : nextStreetStage.name}</button>` : ''}
+        ${nextStreetStage ? `<button id="btn-next-street-stage" data-testid="btn-next-street-stage" class="td-btn-primary td-result-next">▶ ${this.hardMode ? '★ ' : ''}${nextStreetStage.loadoutSize && !nextStreetStage.shopIndex ? 'Ra phố đánh trùm 👹' : nextStreetStage.name}</button>` : ''}
         <div class="td-result-actions">
           <button id="btn-retry-stage" data-testid="btn-retry-stage" class="${nextStreetStage ? 'td-btn-secondary' : 'td-btn-primary'}" title="${retryLabel}">↻ Chơi lại</button>
           <button id="btn-back-title" data-testid="btn-back-title" class="td-btn-secondary" title="Về màn chính">🏠 Về</button>
@@ -4435,7 +4451,7 @@ export class TdStageScene extends Phaser.Scene {
         this.scene.start(SCENE_KEYS.TITLE);
         return;
       }
-      this.scene.restart({ stageId: nextStreetStage.id });
+      this.scene.restart({ stageId: nextStreetStage.id, hard: this.hardMode });
     });
 
     this.modalRoot.querySelector('#btn-retry-stage')?.addEventListener('click', () => {
