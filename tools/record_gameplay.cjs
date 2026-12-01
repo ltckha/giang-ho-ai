@@ -142,7 +142,7 @@ const srv = http.createServer((q, r) => { let p = path.join(root, decodeURICompo
   console.log('Đã quay:', mp4);
 })();
 
-// Chấm điểm từng lúc: mỗi quái bị diệt +1, có trùm trên sân +0.5, thắng màn +4, mất mạng giữ tiệm +1 (gay cấn)
+// Chấm điểm từng lúc: mỗi quái bị diệt +1, có trùm trên sân +2 (màn trùm phố ưu tiên cảnh có trùm), thắng màn +4, mất mạng giữ tiệm +1 (gay cấn)
 function cutHook(mp4, samples, videoStart) {
   const pts = [];
   for (let i = 1; i < samples.length; i++) {
@@ -150,10 +150,13 @@ function cutHook(mp4, samples, videoStart) {
     const now = new Set(b.uids);
     const gone = a.uids.filter(u => !now.has(u)).length;
     const lost = Math.max(0, a.lives - b.lives);
-    let score = Math.max(0, gone - (lost ? 1 : 0)) + (b.boss ? 0.5 : 0) + lost;
+    let score = Math.max(0, gone - (lost ? 1 : 0)) + (b.boss ? 2 : 0) + lost;
     if (a.status === 'playing' && b.status === 'won') score += 4;
     pts.push({ t: (b.t - videoStart) / 1000 - skipSec, score });
   }
+  const bossAt = pts.find((p, i) => samples[i + 1].boss);
+  const wonAt = pts.find((p, i) => samples[i].status === 'playing' && samples[i + 1].status === 'won');
+  console.log(`Trùm lên sân: ${bossAt ? 'giây ' + bossAt.t.toFixed(1) : 'không'} · Thắng màn: ${wonAt ? 'giây ' + wonAt.t.toFixed(1) : 'chưa'}`);
   const dur = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp4]).toString());
   const hook = 3;
   let best = { s: -1, t: 0 };
