@@ -86,7 +86,7 @@ _Làm sau khi game hoàn thiện (anh Kha chốt 24/11). Clip 15–30 giây máy
 - ✅ Xong — Bật đếm người chơi ẩn danh Cloudflare · Anh Kha làm (đã chốt)
 - ✅ Xong — Công cụ quay video máy tự chơi + 3 clip thử · Claude
 - ✅ Xong — Quay được mọi màn (62 màn), máy tự chơi thắng 62/62 · Claude
-- ⬜ Chưa làm — Clip có tiếng trong game · Claude
+- ✅ Xong — Clip có tiếng trong game (nhạc + tiếng hiệu ứng), tự đưa 3 giây cao trào lên đầu (`--cao-trao=40`) · Claude
 - ⬜ Chưa làm — Đăng clip lên @gon.simpli theo quy chuẩn (docs/VIDEO_QUY_CHUAN.md): không link tải công khai, khung có logo Gọn + @gon.simpli, giữ nhạc game tự viết · Anh Kha quay + duyệt
 
 ## Chặng 6: LIVE TikTok @gon.simpli

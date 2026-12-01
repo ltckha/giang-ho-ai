@@ -34,7 +34,7 @@ Tách từ phiên game "Gọn Phố" theo lời anh Kha (qua phiên Điều ph�
   - nút khán giả THỬ.
 
 ## Còn dở / chờ anh Kha
-1. Clip có tiếng trong game (Claude làm).
+1. ~~Clip có tiếng trong game~~ — xong 01/12: `node tools/record_gameplay.cjs <giây quay> <thư mục> <mã màn> --cao-trao=40` ra clip 40 giây có tiếng, 3 giây đầu là lúc cao trào (máy tự chấm: diệt nhiều quái, trùm trên sân, thắng màn). Màn trùm phố cần quay ~230 giây để trùm kịp ra sân; màn tiệm ~120 giây.
 2. Anh Kha quay, duyệt và đăng clip lên @gon.simpli theo quy chuẩn.
 3. Hướng dẫn gắn game vào LIVE Studio / OBS (Claude làm).
 4. Bộ đọc tim, quà, bình luận thật chạy trên máy Mac của anh. **Chờ kênh ổn và anh nói "làm"**, vì phải cài phần mềm.
