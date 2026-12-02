@@ -4010,7 +4010,7 @@ export class TdStageScene extends Phaser.Scene {
     const tut = host?.querySelector<HTMLElement>('[data-testid="td-tutorial-overlay"] .td-tut-bubble, [data-testid="td-tutorial-overlay"] [class*="bubble"]');
     if (tut && tut.offsetParent) top = Math.max(top, tut.getBoundingClientRect().bottom - hostTop + 6);
     const bottom = h - 76;
-    const m = R + 34;
+    const m = R + 44;   // nút 50 + giá / huy hiệu nhô ra: cả vòng nằm trong khung
     const x = Math.max(m, Math.min(w - m, sp.x));
     const flip = sp.y - R - 30 < top ? 'down' : sp.y + R + 30 > bottom ? 'up' : 'none';
     return { x, y: sp.y, flip };

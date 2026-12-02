@@ -78,6 +78,7 @@ button {
   width: 100%;
   height: 100%;
   overflow: hidden;
+  overflow: clip; /* không cho trình duyệt cuộn ngang khung game khi bấm nút sát mép (vòng nút món 02/12) */
   background: #241811;
 }
 
@@ -4401,7 +4402,7 @@ html[lang='en'] .td-home-head .td-title-heading { white-space: normal; font-size
 .td-shoebox-panel .td-sell-btn { align-self: flex-end; width: auto; min-width: 0; font-size: 13px; padding: 5px 12px; background: transparent; border-style: dashed; }
 
 /* Vòng nút quanh ô (anh Kha 02/12: "bảng to chà bá là chưa gọn") — thay bảng đặt / nâng món */
-.td-modal-holder.td-ring-mode { inset: 0; bottom: 0; display: block; padding: 0; }
+.td-modal-holder.td-ring-mode { inset: 0; bottom: 0; display: block; padding: 0; overflow: hidden; contain: strict; }
 .td-modal-holder.td-ring-mode > .td-ring { zoom: 1; }
 .td-ring { position: absolute; width: 2px; height: 2px; margin: -1px 0 0 -1px; pointer-events: none; animation: tdRingIn 0.16s ease-out both; }
 @keyframes tdRingIn { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
