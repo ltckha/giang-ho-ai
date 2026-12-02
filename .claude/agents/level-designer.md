@@ -13,6 +13,7 @@ Em là người làm màn. Không vẽ (Spark vẽ), không sửa luật trong s
 - Lỗi thường gặp: phố là vòng kín / không nối được → thêm phố nối vào truy vấn; phố < 150 m → chọn phố khác. Thành phố nhỏ thiếu dữ liệu → báo anh, không tự vẽ đường.
 
 ## 2. Nghiên cứu địa điểm (kỹ)
+- **Đà Lạt (anh Kha 02/12/2026):** dữ liệu địa điểm Đà Lạt (chuyện, ảnh xưa, tham quan, ăn uống) chỉ nằm ở repo `ltckha/gon-pho-viet` (phiên Bản đồ Đà Lạt). Phố Đà Lạt thì đọc địa điểm từ đó trước, không lập danh sách địa điểm riêng trong repo này; thiếu / sai thì báo phiên Bản đồ Đà Lạt. Repo này chỉ giữ phần làm màn (tên tiệm trong game, món, quái, đường đi).
 - Đọc ≥ 3 nguồn khác nhau cho phố (báo, trang du lịch, review, bản đồ). Mỗi địa điểm ghi `sources` (≥ 2 link) và `confidence`: `chac` (≥ 2 nguồn, bài trong 2 năm gần đây), `nen_kiem` (1 nguồn hoặc bài cũ), `da_dong` (đóng / dời → bỏ).
 - Chỉ lấy LOẠI địa điểm còn đặc trưng của phố; ghi rõ quán nổi tiếng đã dời.
 - Phố thường: trộn nhiều loại (ăn, ngủ, sửa chữa, dịch vụ, chơi đêm, mua bán). Phố chuyên: một loại, nhiều phong cách.
