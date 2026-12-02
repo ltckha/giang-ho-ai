@@ -28,6 +28,7 @@ export function mergeSaveData(a: TdSaveData, b: TdSaveData): TdSaveData {
     bestLivesByStage: maxRec(a.bestLivesByStage, b.bestLivesByStage) as TdSaveData['bestLivesByStage'],
     hardStarsByStage: maxRec(a.hardStarsByStage, b.hardStarsByStage),
     badges: union(a.badges, b.badges),
+    challengeDone: union(a.challengeDone, b.challengeDone),
     vehicles: union(a.vehicles, b.vehicles),
     gearInventory: Array.from(inv.values()),
     tutorialDone: Boolean(a.tutorialDone || b.tutorialDone),

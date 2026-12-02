@@ -270,7 +270,8 @@ export interface CombatEvent {
     | 'wave_start'
     | 'wave_clear'
     | 'stage_win'
-    | 'stage_lose';
+    | 'stage_lose'
+    | 'stage_event';
   x: number;
   y: number;
   targetX?: number;
@@ -289,6 +290,8 @@ export interface CombatEvent {
 }
 
 export interface TdSaveData {
+  /** Màn đã đạt 🎯 thử thách phụ (src/core/challenges.ts) */
+  challengeDone?: string[];
   /** Sao chế độ ★ Khó theo màn */
   hardStarsByStage?: Partial<Record<string, number>>;
   version: 1;

@@ -78,6 +78,7 @@ export function loadTdSave(storage?: Pick<Storage, 'getItem'>): TdSaveData {
     gearInventory: inv,
     gearEquipped: equipped as TdSaveData['gearEquipped'],
     hardStarsByStage: safe(() => numRec(parsed.hardStarsByStage, 1, 3), {}),
+    challengeDone: safe(() => ids(parsed.challengeDone) ?? [], []),
     updatedAt: typeof parsed.updatedAt === 'number' && Number.isFinite(parsed.updatedAt) ? parsed.updatedAt : Date.now(),
   };
 }
@@ -179,6 +180,25 @@ export function equipGear(slot: GearSlotId, uid: string | null, storage?: Pick<S
 
 /** Thắng màn: rơi đồ theo số sao, cất vào kho. Trả về các món vừa rơi. */
 /** Ghi sao chế độ ★ Khó */
+/** 🎯 Đạt thử thách phụ lần đầu: ghi dấu + chắc chắn 1 món (bốc hạng như 3 sao). Đạt rồi thì không thưởng lại. */
+export function grantChallengeReward(
+  stageId: StageId,
+  stageNumber: number,
+  storage?: Pick<Storage, 'getItem' | 'setItem'>,
+  rng: () => number = Math.random,
+): GearItem[] {
+  const store = resolveStore(storage);
+  const cur = loadTdSave(store);
+  if ((cur.challengeDone ?? []).includes(stageId)) return [];
+  cur.challengeDone = [...(cur.challengeDone ?? []), stageId];
+  const prefix = `c${Date.now().toString(36)}${Math.floor(rng() * 1e6).toString(36)}`;
+  const drops = rollWinDrops({ stageNumber, stars: 3, firstWin: true, boss: false, equipped: getEquipped(cur) }, rng, prefix);
+  cur.gearInventory = capInventory([...(cur.gearInventory ?? []), ...drops], cur.gearEquipped ?? {});
+  cur.updatedAt = Date.now();
+  writeSave(store, cur);
+  return drops;
+}
+
 export function saveHardWin(stageId: StageId, stars: 1 | 2 | 3, storage?: Pick<Storage, 'getItem' | 'setItem'>): void {
   const store = resolveStore(storage);
   const cur = loadTdSave(store);

@@ -307,7 +307,7 @@ def draw_path_and_pads(im, paths, pads, st, strong=False):
                 cx, cy = ax + ux * k, ay + uy * k
                 d.polygon([(cx + ux * 9, cy + uy * 9), (cx - ux * 6 + nx * 7, cy - uy * 6 + ny * 7), (cx - ux * 6 - nx * 7, cy - uy * 6 - ny * 7)], fill=(150, 100, 50, 170))
     for px_, py_ in pads:
-        cx, cy, R = px_ * S, py_ * S, 20 * S
+        cx, cy, R = px_ * S, py_ * S, (15 if strong else 20) * S   # phòng theo khuôn: đế nhỏ (anh Kha 02/12)
         if strong:   # phòng theo khuôn: đế tròn rõ (bóng + viền nâu liền) cho hợp đường thảm
             d.ellipse([cx - R + 3, cy - R * 0.86 + 6, cx + R + 3, cy + R * 0.86 + 6], fill=(35, 20, 10, 70))
             d.ellipse([cx - R, cy - R * 0.86, cx + R, cy + R * 0.86], fill=(250, 238, 210, 215), outline=(96, 60, 32, 255), width=4)

@@ -351,7 +351,8 @@ function findFacadeSpot(paths: { x: number; y: number }[][], pads: { x: number; 
 
 /** Quái của màn tiệm: con bị món tiệm khắc + vài con khác của phố, tăng dần theo thứ tự tiệm */
 function shopPests(spec: StreetSpec, ids: string[], enemies: Record<string, EnemyDefinition>, featuredEl: ElementType, idx: number, n: number): string[] {
-  const want = idx <= Math.ceil(n / 3) ? 3 : idx <= Math.ceil((2 * n) / 3) ? 4 : 5;
+  // anh Kha 02/12 "màn chưa hấp dẫn": thêm 1 loại quái mỗi tiệm (4 / 5 / 6 thay vì 3 / 4 / 5)
+  const want = idx <= Math.ceil(n / 3) ? 4 : idx <= Math.ceil((2 * n) / 3) ? 5 : 6;
   const first = ids.find((id) => enemies[id]!.element === ELEMENT_COUNTERS[featuredEl]) ?? ids[idx % ids.length]!;
   const out = [first];
   for (let j = 0; out.length < Math.min(want, ids.length); j++) {

@@ -65,6 +65,7 @@ import { sound } from '../game/sound';
 import { tr, currentLang, switchLang } from '../game/i18n';
 import SIGNS_EN from '../core/streets/signsEn.json';
 import { checkForUpdate } from '../game/freshness';
+import { challengeFor } from '../core/challenges';
 
 const RING_SIZE = 340;
 const RING_CENTER = 170;
@@ -316,6 +317,7 @@ export class TitleScene extends Phaser.Scene {
     })();
 
     const curHard = (loadTdSave().hardStarsByStage ?? {}) as Record<string, number>;
+    const chDone = loadTdSave().challengeDone ?? [];
     const hasStreetChampionBadge =
       Boolean(save.badges?.includes('giu_tron_pho')) || (save.starsByStage.stage_4 ?? 0) > 0;
     const isRealStreetsUnlocked = realStreetsOpen(save) || isBotBypass || ownerOpenAll;
@@ -1194,6 +1196,7 @@ export class TitleScene extends Phaser.Scene {
           ? `
             <div class="td-shop-detail-card" data-testid="shop-detail-${shop.order}">
               <div class="td-shop-detail-sub">${stage.subtitle}</div>
+              ${(() => { const ch = challengeFor(stage); return ch ? `<div class="td-shop-challenge ${chDone.includes(shop.stageId) ? 'ok' : ''}">🎯 ${ch.text}${chDone.includes(shop.stageId) ? ' ✓' : ' → +1 món'}</div>` : ''; })()}
               ${unlocked ? `<button type="button" class="td-watch-btn" data-watch-stage="${shop.stageId}" data-testid="btn-watch-${shop.stageId}">👀 Xem máy chơi, chạm để chơi</button>` : ''}
               <div class="td-shop-detail-stats">
                 <span>🌊 ${stage.waves.length} đợt</span>
@@ -1389,7 +1392,7 @@ ${open && stars >= 3 && !(st.loadoutSize && !st.shopIndex) ? `<button type="butt
                   ${isSel ? `id="btn-start-${activeStreet.id}" data-testid="btn-start-${activeStreet.id}"` : `data-testid="btn-play-${st.id}"`}
                   ${open ? '' : 'disabled aria-disabled="true"'}>${open ? '▶' : '🔒'}</button>
               </div>
-              ${isSel ? `<div class="td-shoprow-detail">${open ? `<button type="button" class="td-watch-btn" data-watch-stage="${st.id}" data-testid="btn-watch-${st.id}">👀 Xem máy chơi, chạm để chơi</button>` : ''}<div class="td-shop-mini-enemies">${enemyChips(st)}</div></div>` : ''}
+              ${isSel ? `<div class="td-shoprow-detail">${(() => { const ch = challengeFor(st); return ch ? `<div class="td-shop-challenge ${chDone.includes(st.id) ? 'ok' : ''}">🎯 ${ch.text}${chDone.includes(st.id) ? ' ✓' : ' → +1 món'}</div>` : ''; })()}${open ? `<button type="button" class="td-watch-btn" data-watch-stage="${st.id}" data-testid="btn-watch-${st.id}">👀 Xem máy chơi, chạm để chơi</button>` : ''}<div class="td-shop-mini-enemies">${enemyChips(st)}</div></div>` : ''}
             </div>`;
         })
         .join('');

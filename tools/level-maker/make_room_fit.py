@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import make_room_map as RM  # noqa: E402
 
 W, H = 360, 520
-PAD_R = 20          # bán kính ô đặt món (đơn vị màn)
+PAD_R = 15          # bán kính ô đặt món (đơn vị màn)
 # Phòng máy dò sàn sai (sàn quá nhạt / nhiều màu): khung sàn chỉnh tay (x0, y0, x1, y1)
 FLOOR_FIX = {
     'phong_kem_che': (64, 150, 296, 478),
@@ -149,18 +149,19 @@ def make(rect, m, flip, step):
     er = np.asarray(Image.fromarray((m * 255).astype('uint8')).filter(ImageFilter.MinFilter(2 * PAD_R + 1))) > 128
     dp = lambda p: min(seg_d(p, s0, s1) for s0, s1 in segs)
     cands = [(x, yy) for yy in range(y0 + PAD_R, y1 - 10, 5) for x in range(x0 + PAD_R, x1 - PAD_R + 1, 5)
-             if er[yy, x] and 44 <= dp((x, yy)) <= 100]
+             if er[yy, x] and 36 <= dp((x, yy)) <= 90]
     cover = lambda p: sum(1 for s0, s1 in segs for t in range(11)
                           if math.hypot(p[0] - (s0[0] + (s1[0] - s0[0]) * t / 10), p[1] - (s0[1] + (s1[1] - s0[1]) * t / 10)) <= 110)
     cands.sort(key=lambda p: (-cover(p), p[1], p[0]))
     pads = []
-    # anh Kha 27/11 "chỗ đặt món sát nhau quá dễ bị rối": 2 tâm cách ≥ 58 (đế rộng 40 → hở ≥ 18), chật lắm mới 54 (trước 46 → hở 6)
-    for gap in (58, 56, 54):
+    # anh Kha 27/11 "sát nhau dễ rối" + 02/12 "ô nhỏ bớt lại để tăng thêm": đế nhỏ (bán kính 15, rộng 30) →
+    # 2 tâm cách ≥ 46 (hở ≥ 16, như trước), chật lắm mới 42
+    for gap in (46, 44, 42):
         pads = []
         for p in cands:
             if all(math.hypot(p[0] - q[0], p[1] - q[1]) >= gap for q in pads):
                 pads.append(p)
-            if len(pads) >= 11:
+            if len(pads) >= 12:
                 break
         if len(pads) >= 9:
             break
@@ -171,7 +172,7 @@ def layouts_for(png, room):
     """Các bố cục tốt nhất của 1 phòng (khác nhau), tốt nhất trước"""
     res = []
     for m, rect in floors(png, room):
-        for step in (84, 90, 96, 104, 112):
+        for step in (64, 70, 76, 84):   # đường nhiều khúc hơn (anh Kha 02/12: đường hơi ngắn)
             for flip in (False, True):
                 P, pads = make(rect, m, flip, step)
                 L = sum(math.hypot(a[0] - b[0], a[1] - b[1]) for a, b in zip(P, P[1:]))

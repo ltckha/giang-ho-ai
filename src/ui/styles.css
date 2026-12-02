@@ -4384,3 +4384,11 @@ html[lang='en'] .td-home-head .td-title-heading { white-space: normal; font-size
 .td-quick-up { font-size: 15px; gap: 2px; }
 .td-quick-up span { font-size: 13px; }
 .td-quick-up.ready { background: linear-gradient(#ffe066, #f4b400); box-shadow: 0 0 0 2px #fff3b0, 0 2px 0 #2b1a12; }
+
+/* 🎯 thử thách phụ (src/core/challenges.ts) */
+.td-challenge-chip { position: absolute; left: 50%; top: 104px; transform: translateX(-50%); z-index: 16; pointer-events: none; background: rgba(43, 26, 18, 0.88); color: #fff3d6; border: 2px solid #f4d58d; border-radius: 99px; padding: 5px 12px; font-size: 12px; font-weight: 800; white-space: nowrap; animation: tdChFade 7s ease forwards; }
+@keyframes tdChFade { 0%, 80% { opacity: 1; } 100% { opacity: 0; visibility: hidden; } }
+.td-challenge-line { margin: 6px auto; padding: 5px 10px; border-radius: 10px; background: #f3e6c8; color: #6b4a2e; font-weight: 800; font-size: 13px; }
+.td-challenge-line.ok { background: #d9f2d0; color: #23602a; }
+.td-shop-challenge { font-size: 12px; font-weight: 800; color: #6b4a2e; margin: 4px 0; }
+.td-shop-challenge.ok { color: #23602a; }

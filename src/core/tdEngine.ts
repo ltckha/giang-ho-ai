@@ -18,6 +18,7 @@ export const SYNERGY_CHAIN4_BONUS = 0.4;
 export const SYNERGY_FULL_CYCLE_SPEED = 0.2;
 import { EMPTY_GEAR_BONUS, gearDamageFor, type GearBonus } from './equipment';
 import { VEHICLES, type VehicleDef, type VehicleId } from './vehicles';
+import { EVENT_BLACKOUT_SEC, EVENT_BLACKOUT_SLOW, EVENT_RUSH_GAP, EVENT_SALE_PRICE, EVENT_SALE_SEC, stageEventFor, type StageEvent } from './stageEvents';
 import {
   ULTIMATE_COOLDOWN_SEC,
   ULTIMATE_COST,
@@ -92,10 +93,18 @@ export class TowerDefenseEngine {
 
   /** Chế độ ★ Khó (mở khi màn đã 3 sao) — anh Kha chốt 25/11 */
   public readonly hard: boolean;
+  /** Biến cố giữa trận (src/core/stageEvents.ts) */
+  public readonly stageEvent: StageEvent | null;
+  public eventActive: StageEvent['kind'] | null = null;
+  public eventRemaining = 0;
+  private vipLives = -1;
+  /** Trùm phố: đã nổi giận (pha cuối, chạy nhanh hơn) */
+  private bossEnraged = new Set<string>();
 
   constructor(stage: StageDefinition, options?: { gear?: GearBonus; loadout?: TowerId[]; vehicle?: VehicleId; hard?: boolean }) {
     this.stage = stage;
     this.hard = Boolean(options?.hard);
+    this.stageEvent = stageEventFor(stage);
     let lo = stage.loadoutSize
       ? (options?.loadout && options.loadout.length ? options.loadout : stage.defaultLoadout ?? []).slice(0, stage.loadoutSize)
       : null;
@@ -190,6 +199,27 @@ export class TowerDefenseEngine {
     }
 
     this.pendingSpawns.sort((a, b) => a.spawnAtSec - b.spawnAtSec);
+
+    // Biến cố giữa trận (anh Kha 02/12)
+    const ev = this.stageEvent;
+    if (ev && nextIdx === ev.wave) {
+      this.eventActive = ev.kind;
+      this.eventRemaining = ev.kind === 'blackout' ? EVENT_BLACKOUT_SEC : ev.kind === 'sale' ? EVENT_SALE_SEC : 0;
+      if (ev.kind === 'rush') for (const p of this.pendingSpawns) p.spawnAtSec *= EVENT_RUSH_GAP;
+      if (ev.kind === 'vip') this.vipLives = this.lives;
+      const sp = this.stage.paths[0]?.[0] ?? { x: 180, y: 40 };
+      events.push({ type: 'stage_event', x: sp.x, y: sp.y, text: ev.text });
+    }
+    // Trùm phố: giữa trận có 1 "trùm con" (quái mạnh nhất đợt, máu ×4)
+    if (this.stage.streetId && !this.stage.shopIndex && nextIdx === Math.floor(this.stage.waves.length / 2)) {
+      const strongest = [...waveDef.groups].sort((a, b) => (ALL_ENEMY_DEFINITIONS[b.enemyId]?.maxHp ?? 0) - (ALL_ENEMY_DEFINITIONS[a.enemyId]?.maxHp ?? 0))[0];
+      if (strongest) {
+        this.pendingSpawns.push({ enemyId: strongest.enemyId, spawnAtSec: 2, pathIndex: strongest.pathIndex, hpScale: (strongest.hpScale ?? 1) * 4 });
+        this.pendingSpawns.sort((a, b) => a.spawnAtSec - b.spawnAtSec);
+        const sp = this.stage.paths[0]?.[0] ?? { x: 180, y: 40 };
+        events.push({ type: 'stage_event', x: sp.x, y: sp.y, text: '👊 Trùm con xuất hiện! Máu gấp 4' });
+      }
+    }
 
     const startPoint = this.stage.paths[0]?.[0] ?? { x: 48, y: 24 };
     events.push({
@@ -412,11 +442,15 @@ export class TowerDefenseEngine {
 
   /* ---- Giá sau giảm từ trang bị (dùng cho cả giao diện) ---- */
   public getBuildCost(defId: TowerId): number {
-    return Math.round(ALL_TOWER_DEFINITIONS[defId].tier1.cost * (1 - this.gear.stats.build_discount - (this.vehicle?.passive.buildDiscount ?? 0)));
+    return Math.round(ALL_TOWER_DEFINITIONS[defId].tier1.cost * (1 - this.gear.stats.build_discount - (this.vehicle?.passive.buildDiscount ?? 0)) * this.saleFactor());
+  }
+
+  private saleFactor(): number {
+    return this.eventActive === 'sale' ? EVENT_SALE_PRICE : 1;
   }
 
   public getUpgradeCost(defId: TowerId, tier: 2 | 3, branch?: TowerBranch): number {
-    return Math.round(getTowerTierStats(defId, tier, branch).cost * (1 - this.gear.stats.upgrade_discount));
+    return Math.round(getTowerTierStats(defId, tier, branch).cost * (1 - this.gear.stats.upgrade_discount) * this.saleFactor());
   }
 
   public getUltimateCost(): number {
@@ -603,6 +637,11 @@ export class TowerDefenseEngine {
     }
     if (hasteEnded) this.recalculateSupportBuffs();
 
+    if (this.eventRemaining > 0) {
+      this.eventRemaining = Math.max(0, this.eventRemaining - dtSec);
+      if (this.eventRemaining === 0 && (this.eventActive === 'blackout' || this.eventActive === 'sale')) this.eventActive = null;
+    }
+
     // Nếu đang đếm ngược giữa hai đợt thì giảm đồng hồ
     if (!this.waveInProgress && this.currentWaveIndex >= 0 && this.nextWaveCountdownSec > 0) {
       this.nextWaveCountdownSec = Math.max(0, this.nextWaveCountdownSec - dtSec);
@@ -672,6 +711,23 @@ export class TowerDefenseEngine {
         if (el !== enemy.element) {
           enemy.element = el;
           events.push({ type: 'element_shift', x: enemy.x, y: enemy.y, element: el, enemyUid: enemy.uid, enemyDefId: enemy.defId, text: 'Đổi hành!' });
+          // Trùm nhiều pha (anh Kha 02/12): mỗi lần đổi hành chặn 1 món gần nhất 5 giây; pha cuối nổi giận chạy nhanh hơn
+          let near: ActiveTower | null = null;
+          let nearD = Infinity;
+          for (const t of this.towers) {
+            const pd = this.stage.pads.find((p) => p.id === t.padId);
+            const d = pd ? Math.hypot(pd.x - enemy.x, pd.y - enemy.y) : Infinity;
+            if (d < nearD) { nearD = d; near = t; }
+          }
+          if (near && ALL_ENEMY_DEFINITIONS[enemy.defId].trait === 'boss') {
+            near.disruptedRemaining = Math.max(near.disruptedRemaining, 5);
+            events.push({ type: 'disrupt', x: enemy.x, y: enemy.y, towerUid: near.uid, text: 'Trùm chặn món!' });
+          }
+          if (idx === phases.length - 1 && !this.bossEnraged.has(enemy.uid) && ALL_ENEMY_DEFINITIONS[enemy.defId].trait === 'boss') {
+            this.bossEnraged.add(enemy.uid);
+            enemy.baseSpeed *= 1.35;
+            events.push({ type: 'stage_event', x: enemy.x, y: enemy.y, text: '😡 Trùm nổi giận! Chạy nhanh hơn' });
+          }
         }
       }
 
@@ -839,7 +895,7 @@ export class TowerDefenseEngine {
         (tower.ultimateActiveRemaining ?? 0) > 0 && ALL_TOWER_DEFINITIONS[tower.defId].role === 'single_far'
           ? ULTIMATE_EFFECT.single_far.speedMultiplier
           : 1;
-      const effectiveCooldown = stats.cooldownSec / (tower.buffSpeedMultiplier * ultRapid);
+      const effectiveCooldown = stats.cooldownSec / (tower.buffSpeedMultiplier * ultRapid * (this.eventActive === 'blackout' ? EVENT_BLACKOUT_SLOW : 1));
       tower.cooldownRemaining -= dtSec;
 
       if (tower.cooldownRemaining > 0) continue;
@@ -860,6 +916,15 @@ export class TowerDefenseEngine {
       const currentWaveDef = this.stage.waves[this.currentWaveIndex];
       const clearReward = currentWaveDef?.clearReward ?? 20;
       this.essence += clearReward;
+      if (this.eventActive === 'vip' && this.stageEvent?.wave === this.currentWaveIndex) {
+        this.eventActive = null;
+        if (this.lives >= this.vipLives) {
+          const bonus = clearReward * 2;
+          this.essence += bonus;
+          events.push({ type: 'stage_event', x: 180, y: 200, reward: bonus, text: `⭐ Khách quen hài lòng! +${bonus} Xu` });
+        }
+      }
+      if (this.eventActive === 'rush' && this.stageEvent?.wave === this.currentWaveIndex) this.eventActive = null;
 
       events.push({
         type: 'wave_clear',

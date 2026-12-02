@@ -5,7 +5,7 @@ import { TitleScene } from './TitleScene';
 import { BootScene, FX_KEYS } from './BootScene';
 import Phaser from 'phaser';
 import { ELEMENT_INFO } from '../core/elements';
-import { equipGear, getEquipped, getGearBonus, getVehicle, grantStageDrops, loadTdSave, markTutorialDone, saveHardWin, saveTdProgress, shouldShowTutorial } from '../core/saveSystem';
+import { equipGear, getEquipped, getGearBonus, getVehicle, grantChallengeReward, grantStageDrops, loadTdSave, markTutorialDone, saveHardWin, saveTdProgress, shouldShowTutorial } from '../core/saveSystem';
 import { stageGrantsVehicle, vehicleAppliesTo, VEHICLES, type VehicleId } from '../core/vehicles';
 import { vehicleIconHtml } from '../game/vehicleUi';
 import { BETTER_MIN, itemScoreDelta, RARITY_LABEL, statText, type GearItem, type GearSlotId } from '../core/equipment';
@@ -59,6 +59,7 @@ import { sound } from '../game/sound';
 import { getSynergyChainBonusPct, getSynergyExplanation } from '../game/synergyText';
 import { TutorialOverlayView } from '../game/tutorialOverlay';
 import { tr } from '../game/i18n';
+import { challengeFor, newTrack, type Challenge, type ChallengeTrack } from '../core/challenges';
 
 const LOGICAL_WIDTH = 360;
 const LOGICAL_HEIGHT = 480;
@@ -260,8 +261,21 @@ export class TdStageScene extends Phaser.Scene {
   /* ---- Chế độ LIVE (Claude, game/liveMode.ts) ---- */
   private liveMode = false;
   private livePlan: LivePlan | null = null;
+  /** Phòng vẽ theo khuôn (đế nhỏ, anh Kha 02/12): đế ô 15/19, món 0,85 */
+  private get padScale(): number {
+    return String(this.engine?.stage.roomLayout ?? '').startsWith('khuon_') ? 15 / 19 : 1;
+  }
+  private get towerScale(): number {
+    return this.padScale < 1 ? 0.85 : 1;
+  }
   /* ---- 🤖 Máy chơi giúp trong màn thường (anh Kha 02/12): bấm là máy chơi thay từ đúng chỗ đó, chạm là lấy lại.
    *      Màn có máy giúp: thắng không tính sao, không rơi đồ (anh Kha chốt). ---- */
+  /* 🎯 thử thách phụ (src/core/challenges.ts) */
+  private challenge: Challenge | null = null;
+  private chTrack: ChallengeTrack = newTrack();
+  /** null = không tính (máy giúp / LIVE), true / false = đạt / chưa đạt lần này */
+  private chResult: boolean | null = null;
+  private chNew = false;
   private assistOn = false;
   private assistUsed = false;
   private assistPlan: LivePlan | null = null;
@@ -484,9 +498,13 @@ export class TdStageScene extends Phaser.Scene {
     this.assistOn = false;
     this.assistUsed = false;
     this.assistPlan = null;
+    this.chTrack = newTrack();
+    this.chResult = null;
+    this.chNew = false;
     this.liveClock = 0;
     this.liveNextThink = 0;
     if (this.liveMode) registerLiveHost(this, Boolean(this.livePlan));
+    this.challenge = this.liveMode || this.hardMode ? null : challengeFor(this.engine.stage);
     this.reduceMotion = getInitialReduceMotion();
     this.selectedPadId = null;
     this.activeSynergyLinks = new Set();
@@ -795,7 +813,7 @@ export class TdStageScene extends Phaser.Scene {
     const pt = this.toLogical(screenX, screenY);
 
     let clickedPadId: string | null = null;
-    let minDist = 24;
+    let minDist = this.padScale < 1 ? 22 : 24; // vùng chạm vẫn ≥ 44 điểm ảnh cho ngón tay
     for (const pad of this.engine.stage.pads) {
       const d = Math.hypot(pad.x - pt.x, pad.y - pt.y);
       if (d <= minDist) {
@@ -906,6 +924,9 @@ export class TdStageScene extends Phaser.Scene {
 
   public tickSimulation(simDt: number): void {
     if (this.engine.status !== 'playing') return;
+    const tr_ = this.chTrack;
+    if (this.engine.towers.length > tr_.maxTowers) tr_.maxTowers = this.engine.towers.length;
+    if (tr_.livesAtLastWave < 0 && this.engine.currentWaveIndex === this.engine.stage.waves.length - 1) tr_.livesAtLastWave = this.engine.lives;
     if (this.autoBotEnabled) {
       runBotTurn(this.engine);
     }
@@ -1076,7 +1097,7 @@ export class TdStageScene extends Phaser.Scene {
       activeTowerUids.add(tower.uid);
       const tierKey = getTowerTierKey(tower.tier, tower.branch);
       const sp = this.toScreen(tower.x, tower.y - 4);
-      const baseDisplay = (tower.tier === 3 ? 47 : tower.tier === 2 ? 44 : 41) * this.mapScale;
+      const baseDisplay = (tower.tier === 3 ? 47 : tower.tier === 2 ? 44 : 41) * this.towerScale * this.mapScale;
       const atlasKey = getTowerAtlasKey(tower.defId);
 
       let rec = this.towerSprites.get(tower.uid);
@@ -1744,6 +1765,10 @@ export class TdStageScene extends Phaser.Scene {
         if (ev.reward) {
           this.spawnFloatingLabel(sPos.x, sPos.y - 18, `+${ev.reward} xu`, '#ffe066', 11, false);
         }
+      } else if (ev.type === 'stage_event') {
+        // Biến cố giữa trận / trùm con / trùm nổi giận (src/core/stageEvents.ts)
+        sound.playUltimateUnlock();
+        this.spawnFloatingLabel(this.scale.width / 2, this.scale.height * 0.36, ev.text ?? '', '#ffe066', 16, true);
       } else if (ev.type === 'element_shift' && ev.element) {
         // Trùm đổi hành (Mùa Nồm 3 hành / Bão Lốc Cuối Mùa 5 hành): đổi hình/màu Trùm, chữ lớn "Đổi hành!" + biểu tượng, rung nhẹ
         sound.playBossShift();
@@ -2129,6 +2154,16 @@ export class TdStageScene extends Phaser.Scene {
           // Hết xe để nhận (đã đủ 6 xe) mà màn này lẽ ra tặng xe → tặng thêm 1 món đồ (đánh giá độc lập T10)
           if (firstWin && !this.lastVehicleUnlocked && stageGrantsVehicle(st)) {
             this.lastDrops = [...this.lastDrops, ...grantStageDrops(st.stageNumber, 1, undefined, Math.random, { firstWin: true, boss: false })];
+          }
+          // 🎯 thử thách phụ: đạt lần đầu → dấu 🎯 + chắc chắn 1 món
+          if (this.challenge && !this.hardMode) {
+            const ok = this.challenge.done(this.chTrack, { won: true, lives: this.engine.lives, maxLives: this.engine.maxLives });
+            this.chResult = ok;
+            if (ok) {
+              const got = grantChallengeReward(st.id, st.stageNumber);
+              this.chNew = got.length > 0;
+              this.lastDrops = [...this.lastDrops, ...got];
+            }
           }
           void pushProgress(); // 🔑 có chìa khoá QR thì gửi tiến độ lên máy chủ (sau khi đã ghi đủ phần thưởng)
         }
@@ -2661,7 +2696,7 @@ export class TdStageScene extends Phaser.Scene {
     // 1. Khung nhấn ô đặt món & tầm bắn của món đang chọn
     for (const pad of this.engine.stage.pads) {
       const sp = this.toScreen(pad.x, pad.y);
-      const r = 19 * this.mapScale;
+      const r = 19 * this.padScale * this.mapScale;
       const tower = this.engine.getTowerAtPad(pad.id);
       const isSelected = this.selectedPadId === pad.id;
 
@@ -2699,7 +2734,7 @@ export class TdStageScene extends Phaser.Scene {
   ): void {
     const elInfo = ELEMENT_INFO[tower.element];
     const stats = getTowerTierStats(tower.defId, tower.tier, tower.branch);
-    const r = 19 * this.mapScale;
+    const r = 19 * this.padScale * this.mapScale;
 
     if (isSelected) {
       const rangePx = stats.range * tower.buffRangeMultiplier * this.mapScale;
@@ -3592,6 +3627,15 @@ export class TdStageScene extends Phaser.Scene {
     this.modalRoot = modalHolder;
 
     if (!this.liveMode) this.mountAssist(container);
+    // 🎯 báo thử thách phụ đầu màn (hiện 7 giây rồi mờ)
+    if (this.challenge) {
+      const done = (loadTdSave().challengeDone ?? []).includes(this.engine.stage.id);
+      const chip = document.createElement('div');
+      chip.className = 'td-challenge-chip';
+      chip.setAttribute('data-testid', 'td-challenge-chip');
+      chip.textContent = `🎯 ${this.challenge.text}${done ? ' ✓' : ' → +1 món'}`;
+      container.appendChild(chip);
+    }
 
     this.tutorialView = new TutorialOverlayView(container);
 
@@ -3657,6 +3701,7 @@ export class TdStageScene extends Phaser.Scene {
       sound.playUiClick();
       const isEarly = this.engine.currentWaveIndex >= 0;
       const res = this.engine.startNextWave(isEarly);
+      if (res.started && isEarly && res.bonusEssence > 0) this.chTrack.earlyCalls++;
       if (res.started) {
         this.tutorial?.notify('wave_started');
         this.processCombatEvents(res.events);
@@ -4266,6 +4311,7 @@ export class TdStageScene extends Phaser.Scene {
           return;
         }
         const got = this.engine.sellTower(padId);
+        if (got > 0) this.chTrack.sold++;
         if (got > 0) {
           sound.playSell();
           this.selectedPadId = null;
@@ -4523,6 +4569,7 @@ export class TdStageScene extends Phaser.Scene {
         ${stage4BadgeHtml}
         ${isWin && this.lastVehicleUnlocked ? `<div class="td-result-badge-card" data-testid="td-result-vehicle">${vehicleIconHtml(this, VEHICLES[this.lastVehicleUnlocked])}<div class="td-result-badge-text"><strong>Nhận xe mới: ${VEHICLES[this.lastVehicleUnlocked].name}</strong><span>${VEHICLES[this.lastVehicleUnlocked].passiveText} • Chiêu: ${VEHICLES[this.lastVehicleUnlocked].activeName}</span></div></div>` : ''}
         <p class="td-result-desc">${descText}</p>
+        ${this.challenge && !this.liveMode && !this.assistUsed && !this.hardMode && isWin ? `<div class="td-challenge-line ${this.chResult ? 'ok' : ''}" data-testid="td-challenge-result">🎯 ${this.challenge.text} ${this.chResult ? (this.chNew ? '✓ +1 món' : '✓') : '✗'}</div>` : ''}
         ${dropsHtml}
         ${nextStreetStage ? `<button id="btn-next-street-stage" data-testid="btn-next-street-stage" class="td-btn-primary td-result-next">▶ ${this.hardMode ? '★ ' : ''}${nextStreetStage.loadoutSize && !nextStreetStage.shopIndex ? 'Ra phố đánh trùm 👹' : nextStreetStage.name}</button>` : ''}
         <div class="td-result-actions">
