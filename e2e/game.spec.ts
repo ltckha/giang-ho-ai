@@ -1183,14 +1183,14 @@ test.describe('Gọn Phố — Kiểm thử trình duyệt (Điện thoại cầ
     await expect(page.locator('[data-testid="td-chain-label"][data-chain-len="5"]')).toContainText('Chuỗi 5 +40%');
     await page.screenshot({ path: 'docs/screenshots/v7_synergy_full_cycle.png' });
 
-    // Mở bảng nâng cấp món cuối chuỗi (pad_8) -> thấy dòng "Chuỗi tương sinh: 5 món (+40% sức)"
+    // Mở bảng nâng cấp món cuối chuỗi (pad_8) -> thấy dòng "Chuỗi tương sinh 5 món +40%"
     await page.evaluate(() => {
       const s = (window as unknown as { __TD_SCENE__?: { selectPadById: (p: string) => void } }).__TD_SCENE__;
       s?.selectPadById('pad_8');
     });
     const chainRow = page.getByTestId('td-upgrade-synergy-chain');
     await expect(chainRow).toBeVisible();
-    await expect(chainRow).toContainText('Chuỗi tương sinh: 5 món (+40% sức)');
+    await expect(chainRow).toContainText('Chuỗi tương sinh 5 món +40%');
     await page.waitForTimeout(150);
     await page.screenshot({ path: 'docs/screenshots/v7_upgrade_chain.png' });
 

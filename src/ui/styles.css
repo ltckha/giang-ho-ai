@@ -4392,3 +4392,10 @@ html[lang='en'] .td-home-head .td-title-heading { white-space: normal; font-size
 .td-challenge-line.ok { background: #d9f2d0; color: #23602a; }
 .td-shop-challenge { font-size: 12px; font-weight: 800; color: #6b4a2e; margin: 4px 0; }
 .td-shop-challenge.ok { color: #23602a; }
+
+/* Bảng đặt / nâng món gọn (anh Kha 02/12: "hiện ra đủ thứ thông số, cần gọn lại") */
+.td-el-dot { width: 18px; height: 18px; border-radius: 50%; border: 2px solid; background: #fff8e7; padding: 1px; flex-shrink: 0; object-fit: contain; }
+.td-tier-dots { font-size: 11px; letter-spacing: 1px; color: #c8892e; margin-left: 4px; }
+.td-dchip.td-dchip-up { background: #e9f7df; color: #2f6b1f; border-color: #a9d68f; }
+.td-cur-stats.td-cur-stats-slim { padding: 4px 8px; min-height: 0; }
+.td-shoebox-panel .td-sell-btn { align-self: flex-end; width: auto; min-width: 0; font-size: 13px; padding: 5px 12px; background: transparent; border-style: dashed; }

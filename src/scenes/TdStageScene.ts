@@ -4021,10 +4021,7 @@ export class TdStageScene extends Phaser.Scene {
             ${spriteUrl ? `<img class="td-opt-sprite" src="${spriteUrl}" alt="${def.tier1.name}" />` : ''}
             <div class="td-opt-body">
               <div class="td-opt-head">
-                <span class="td-el-badge" style="background:${elInfo.colorHex}">
-                  ${elIconUrl ? `<img class="td-badge-el-icon" src="${elIconUrl}" alt="" />` : ''}
-                  ${elInfo.label}
-                </span>
+                ${elIconUrl ? `<img class="td-el-dot" src="${elIconUrl}" alt="${elInfo.label}" title="${elInfo.label}" style="border-color:${elInfo.colorHex}" />` : ''}
                 <strong>${def.tier1.name}</strong>
                 <span class="td-price-tag">${buildCost}${coinImgHtml}</span>
               </div>
@@ -4039,7 +4036,7 @@ export class TdStageScene extends Phaser.Scene {
           <div class="td-sheet-head">
             <div class="td-sheet-title-wrap">
               <span class="td-tag-hole"></span>
-              <strong>${isStreetStage ? '🧹' : '🏠'}</strong>
+              <strong>${isStreetStage ? '🧹' : '🏠'} Chọn món đặt</strong>
             </div>
             <button class="td-close-btn" id="btn-close-sheet" aria-label="Đóng">✕</button>
           </div>
@@ -4087,15 +4084,12 @@ export class TdStageScene extends Phaser.Scene {
 
       // Gọn chữ (anh Kha 25/11): chỉ hình + số tăng; câu đầy đủ khi chạm giữ (title)
       const curT = getTowerTierStats(existingTower.defId, existingTower.tier, existingTower.branch);
+      // Gọn hơn nữa (anh Kha 02/12: "hiện ra đủ thứ thông số, cần gọn lại"): chỉ 1 con số mạnh hơn bao nhiêu %
       const deltaChips = (nx: { damage: number; range: number; cooldownSec: number }): string => {
-        const out: string[] = [];
-        const dd = nx.damage - curT.damage;
-        const dr = Math.round(nx.range) - Math.round(curT.range);
-        const dc = Math.round((curT.cooldownSec - nx.cooldownSec) * 10) / 10;
-        if (dd) out.push(`<span class="td-dchip" title="Sức đánh">⚔️ <b>${dd > 0 ? '+' : ''}${dd}</b></span>`);
-        if (dr) out.push(`<span class="td-dchip" title="Tầm đánh">🎯 <b>${dr > 0 ? '+' : ''}${dr}</b></span>`);
-        if (dc) out.push(`<span class="td-dchip" title="Đánh nhanh hơn">⏱ <b>${dc > 0 ? 'nhanh ' : 'chậm '}${Math.abs(dc)}s</b></span>`);
-        return `<div class="td-dchips">${out.join('')}</div>`;
+        const dps = (t: { damage: number; cooldownSec: number }) => t.damage / Math.max(0.05, t.cooldownSec);
+        const pct = Math.round(((dps(nx) / dps(curT)) * Math.sqrt(nx.range / curT.range) - 1) * 20) * 5;
+        const full = `Sức đánh ${curT.damage}→${nx.damage} · tầm ${Math.round(curT.range)}→${Math.round(nx.range)} · đánh mỗi ${curT.cooldownSec}s→${nx.cooldownSec}s`;
+        return `<div class="td-dchips"><span class="td-dchip td-dchip-up" title="${full}">💪 mạnh hơn <b>${pct > 0 ? pct : 5}%</b></span></div>`;
       };
       const BRANCH_TAG: Record<TowerRole, [string, string]> = {
         single_far: ['🎯 xuyên 2 con', '🛡️ phá giáp'],
@@ -4202,7 +4196,7 @@ export class TdStageScene extends Phaser.Scene {
                   <strong>${ultName}</strong>
                   <span class="td-price-tag td-ult-price">${ultCost}${coinImgHtml}</span>
                 </div>
-                <div class="td-dchips"><span class="td-dchip">${ULT_TAG[def.role]}</span><span class="td-dchip">⚔️ +20%</span><span class="td-dchip">⏱ 30s</span></div>
+                <div class="td-dchips"><span class="td-dchip" title="Thêm 20% sức đánh, tuyệt chiêu hồi 30 giây">${ULT_TAG[def.role]}</span></div>
               </div>
             </button>`;
         } else {
@@ -4239,7 +4233,7 @@ export class TdStageScene extends Phaser.Scene {
       const chainInlineHtml =
         chainLen >= 3
           ? `<div class="td-synergy-chain-inline ${chainLen >= 4 ? 'high' : ''}" data-testid="td-upgrade-synergy-chain">
-               ✦ Chuỗi tương sinh: <strong>${chainLen} món (+${chainBonusPct}% sức)</strong>${this.engine.fullCycleActive && chainLen >= 5 ? ' • Ngũ hành viên mãn (+20% tốc)!' : ''}
+               ✦ Chuỗi tương sinh <strong>${chainLen} món +${chainBonusPct}%</strong>${this.engine.fullCycleActive && chainLen >= 5 ? ' • Viên mãn +20% tốc' : ''}
              </div>`
           : '';
       const synergyInlineHtml = synergyGiver
@@ -4251,7 +4245,7 @@ export class TdStageScene extends Phaser.Scene {
               existingTower.element,
               chainLen,
             );
-            return `<div class="td-synergy-badge-inline">✨ Tương sinh (+${chainBonusPct}% sức): ${desc.explanation}</div>`;
+            return chainLen >= 3 ? '' : `<div class="td-synergy-badge-inline" title="${desc.explanation}">✨ Tương sinh +${chainBonusPct}% sức</div>`;
           })()
         : '';
 
@@ -4260,21 +4254,13 @@ export class TdStageScene extends Phaser.Scene {
           <div class="td-sheet-head">
             <div class="td-sheet-title-wrap">
               ${curSpriteUrl ? `<img class="td-head-sprite" src="${curSpriteUrl}" alt="" />` : ''}
-              <span class="td-el-badge" style="background:${elInfo.colorHex}">
-                ${elIconUrl ? `<img class="td-badge-el-icon" src="${elIconUrl}" alt="" />` : ''}
-                ${elInfo.label}
-              </span>
-              <strong>${curStats.name}${existingTower.hasUltimate ? ' ★IV' : ''}</strong>
+              ${elIconUrl ? `<img class="td-el-dot" src="${elIconUrl}" alt="${elInfo.label}" title="${elInfo.label}" style="border-color:${elInfo.colorHex}" />` : ''}
+              <strong title="Sức đánh ${Math.round(curStats.damage * existingTower.buffDamageMultiplier)} · tầm ${Math.round(curStats.range * existingTower.buffRangeMultiplier)} · đánh mỗi ${(curStats.cooldownSec / existingTower.buffSpeedMultiplier).toFixed(1)}s">${curStats.name}${existingTower.hasUltimate ? ' ★IV' : ''}</strong>
+              <span class="td-tier-dots" aria-label="Bậc ${existingTower.tier}">${'●'.repeat(existingTower.tier)}${'○'.repeat(Math.max(0, 3 - existingTower.tier))}</span>
             </div>
             <button class="td-close-btn" id="btn-close-sheet" aria-label="Đóng">✕</button>
           </div>
-          <div class="td-cur-stats">
-            <span title="Sức đánh">⚔️ <strong>${Math.round(curStats.damage * existingTower.buffDamageMultiplier)}</strong></span>
-            <span title="Tầm đánh">🎯 <strong>${Math.round(curStats.range * existingTower.buffRangeMultiplier)}</strong></span>
-            <span title="Đánh mỗi ... giây">⏱ <strong>${(curStats.cooldownSec / existingTower.buffSpeedMultiplier).toFixed(1)}s</strong></span>
-            ${chainInlineHtml}
-            ${synergyInlineHtml}
-          </div>
+          ${chainInlineHtml || synergyInlineHtml ? `<div class="td-cur-stats td-cur-stats-slim">${chainInlineHtml}${synergyInlineHtml}</div>` : ''}
           ${upgradeSectionHtml}
           <button class="td-sell-btn" id="btn-sell-tower" data-testid="btn-sell-tower">
             <img class="td-ui-ico-sm" src="./assets/ui/ui_ban_mon.webp" alt="" /> Bán +${refund}

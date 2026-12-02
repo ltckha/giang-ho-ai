@@ -2191,5 +2191,15 @@
  "Đợt 7: Bùn Dốc Phố Tây & Khói Than Hẻm & Mưa Phùn Đêm": "Wave 7: Backpacker Slope Mud & Alley Coal Smoke & Night Drizzle",
  "Đợt 6: Mưa Phùn Đêm & Muỗi Đèn Bar & Chuột Sau Chợ": "Wave 6: Night Drizzle & Bar Light Mosquitoes & Back-Market Rats",
  "Đợt 6: Bùn Dốc Phố Tây & Khói Than Hẻm & Rêu Tường Cũ": "Wave 6: Backpacker Slope Mud & Alley Coal Smoke & Old Wall Moss",
- "Đợt 7: Muỗi Đèn Bar & Chuột Sau Chợ & Bùn Dốc Phố Tây": "Wave 7: Bar Light Mosquitoes & Back-Market Rats & Backpacker Slope Mud"
+ "Đợt 7: Muỗi Đèn Bar & Chuột Sau Chợ & Bùn Dốc Phố Tây": "Wave 7: Bar Light Mosquitoes & Back-Market Rats & Backpacker Slope Mud",
+ "Sức đánh {0}→{1} · tầm {2}→{3} · đánh mỗi {4}s→{5}s": "Damage {0}→{1} · range {2}→{3} · attacks every {4}s→{5}s",
+ "💪 mạnh hơn": "💪 stronger by",
+ "Thêm 20% sức đánh, tuyệt chiêu hồi 30 giây": "+20% damage, ultimate recharges in 30 seconds",
+ "✦ Chuỗi tương sinh": "✦ Synergy chain",
+ "{0} món +{1}%": "{0} items +{1}%",
+ "• Viên mãn +20% tốc": "• Full cycle +20% speed",
+ "✨ Tương sinh +{0}% sức": "✨ Synergy +{0}% damage",
+ "Sức đánh {0} · tầm {1} · đánh mỗi {2}s": "Damage {0} · range {1} · attacks every {2}s",
+ "Bậc {0}": "Tier {0}",
+ "{0} Chọn món đặt": "{0} Pick an item"
 }
