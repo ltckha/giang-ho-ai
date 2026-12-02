@@ -261,9 +261,11 @@ export class TdStageScene extends Phaser.Scene {
   /* ---- Chế độ LIVE (Claude, game/liveMode.ts) ---- */
   private liveMode = false;
   private livePlan: LivePlan | null = null;
-  /** Phòng vẽ theo khuôn (đế nhỏ, anh Kha 02/12): đế ô 15/19, món 0,85 */
+  /** Phòng vẽ theo khuôn + màn trùm phố thật vòng qua hẻm (đế nhỏ, anh Kha 02/12): đế ô 15/19, món 0,85 */
   private get padScale(): number {
-    return String(this.engine?.stage.roomLayout ?? '').startsWith('khuon_') ? 15 / 19 : 1;
+    const st = this.engine?.stage;
+    const small = String(st?.roomLayout ?? '').startsWith('khuon_') || (Boolean(st?.streetId) && !st?.shopIndex);
+    return small ? 15 / 19 : 1;
   }
   private get towerScale(): number {
     return this.padScale < 1 ? 0.85 : 1;

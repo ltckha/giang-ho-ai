@@ -94,13 +94,30 @@ def build(sid, spec):
         routes = [[(x, H - y) for x, y in r] for r in routes]
     segs = [(r[i], r[i + 1]) for r in routes for i in range(len(r) - 1)]
     def dpath(p): return min(seg_d(p, a, b) for a, b in segs)
-    cands = [(x, y) for x in range(30, W - 29, 12) for y in range(30, H - 29, 12) if 38 <= dpath((x, y)) <= 70]
+    # ô nhỏ hơn, nhiều hơn (anh Kha 02/12: đế bán kính 15 như phòng tiệm): cách tim đường 40–80, 2 ô cách ≥ 46, tối đa 16
+    cands = [(x, y) for x in range(24, W - 23, 6) for y in range(30, H - 29, 6) if 40 <= dpath((x, y)) <= 80]
     def cover(p): return sum(1 for a, b in segs for t in range(11) if math.hypot(p[0] - (a[0] + (b[0] - a[0]) * t / 10), p[1] - (a[1] + (b[1] - a[1]) * t / 10)) <= 110)
     cands.sort(key=lambda p: -cover(p))
-    pads = []
+    # rải đều dọc đường (anh Kha 02/12): chia đường thành 16 khúc, mỗi lượt lấy ô tốt nhất còn lại của từng khúc
+    arc, acc = [], 0.0
+    for a_, b_ in segs:
+        arc.append(acc); acc += math.hypot(b_[0] - a_[0], b_[1] - a_[1])
+    def where(p):
+        k = min(range(len(segs)), key=lambda i: seg_d(p, *segs[i]))
+        a_, b_ = segs[k]
+        return arc[k] + math.hypot(p[0] - a_[0], p[1] - a_[1])
+    NB = 16
+    buckets = [[] for _ in range(NB)]
     for p in cands:
-        if all(math.hypot(p[0] - q[0], p[1] - q[1]) >= 62 for q in pads): pads.append(p)
-        if len(pads) >= 11: break
+        buckets[min(NB - 1, int(where(p) / acc * NB))].append(p)
+    pads = []
+    for _ in range(4):
+        for bk in buckets:
+            for p in bk:
+                if all(math.hypot(p[0] - q[0], p[1] - q[1]) >= 46 for q in pads):
+                    pads.append(p); bk.remove(p); break
+            if len(pads) >= 16: break
+        if len(pads) >= 16: break
     meters_per_unit = 1 / scale
     return {
         'id': sid, 'name': spec['name'],
@@ -119,7 +136,7 @@ def preview(st, path):
         p0 = r[0]; d.ellipse([(p0['x'] - 12) * S, (p0['y'] - 12) * S, (p0['x'] + 12) * S, (p0['y'] + 12) * S], fill=(78, 168, 222))
     e = st['paths'][0][-1]; d.rectangle([(e['x'] - 16) * S, (e['y'] - 12) * S, (e['x'] + 16) * S, (e['y'] + 12) * S], fill=(232, 196, 104))
     for p in st['pads']:
-        d.ellipse([(p['x'] - 16) * S, (p['y'] - 16) * S, (p['x'] + 16) * S, (p['y'] + 16) * S], outline=(255, 255, 255), width=3)
+        d.ellipse([(p['x'] - 15) * S, (p['y'] - 15) * S, (p['x'] + 15) * S, (p['y'] + 15) * S], outline=(255, 255, 255), width=3)
     im.save(path)
 
 # phố do máy tự dựng tuyến (tools/level-maker/auto_route.py)
@@ -129,6 +146,15 @@ if os.path.isdir(_gd):
         if _f.endswith('.json'):
             _g = json.load(open(os.path.join(_gd, _f), encoding='utf-8'))
             STREETS.setdefault(_g['id'], {'name': _g['name'], 'routes': [[tuple(p) for p in r] for r in _g['routes']]})
+
+# anh Kha 02/12 "Phố thật + vòng qua hẻm": tuyến đã vòng qua hẻm thật (tools/level-maker/street_detour.py) dùng thay tuyến cũ
+_gh = os.path.join(ROOT, 'content/streets/geometry_hem')
+if os.path.isdir(_gh):
+    for _f in sorted(os.listdir(_gh)):
+        if _f.endswith('.json'):
+            _g = json.load(open(os.path.join(_gh, _f), encoding='utf-8'))
+            if _g['id'] in STREETS:
+                STREETS[_g['id']]['routes'] = [[tuple(p) for p in r] for r in _g['routes']]
 
 out = {}
 for sid, spec in STREETS.items():
