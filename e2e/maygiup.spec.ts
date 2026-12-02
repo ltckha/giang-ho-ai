@@ -30,3 +30,34 @@ test('Trong màn: 🤖 Máy chơi đặt món thay, chạm để lấy lại; th
   const stars = await page.evaluate(() => JSON.parse(localStorage.getItem('giang_ho_ai_thu_thanh_save_v1')!).starsByStage.stage_2 ?? 0);
   expect(stars).toBe(0);
 });
+
+// anh Kha 02/12: nút ⬆ nâng nhanh mọi món đủ xu
+test('⬆ Nâng nhanh: hiện số món đủ xu, bấm là nâng hết', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.addInitScript(() => {
+    if (!localStorage.getItem('giang_ho_ai_thu_thanh_save_v1'))
+      localStorage.setItem('giang_ho_ai_thu_thanh_save_v1', JSON.stringify({ version: 1, unlockedStage: 3, starsByStage: { stage_1: 3 }, bestLivesByStage: { stage_1: 20 }, tutorialDone: true, updatedAt: Date.now() }));
+  });
+  await page.goto('/');
+  await page.locator('.td-title-heading').waitFor();
+  const back = page.getByTestId('btn-street-back');
+  if (await back.isVisible()) await back.click();
+  await page.getByTestId('street-tab-doc').click();
+  await page.getByTestId('btn-start-stage-2').click();
+  type E = { towers: { tier: number; padId: string }[]; essence: number; loadout: string[] | null; stage: { pads: { id: string }[]; towerIds: string[] }; buildTower: (p: string, d: string) => unknown };
+  type W = { __TD_SCENE__: { engine: E } };
+  await page.waitForFunction(() => (window as unknown as Partial<W>).__TD_SCENE__?.engine);
+  await expect(page.getByTestId('btn-quick-upgrade')).toBeDisabled();
+  await page.evaluate(() => {
+    const e = (window as unknown as W).__TD_SCENE__.engine;
+    const d = e.loadout ?? e.stage.towerIds;
+    e.essence = 5000;
+    e.buildTower(e.stage.pads[0]!.id, d[0]!);
+    e.buildTower(e.stage.pads[1]!.id, d[1] ?? d[0]!);
+    e.essence = 5000;
+  });
+  await expect(page.getByTestId('btn-quick-upgrade')).toBeEnabled();
+  await page.getByTestId('btn-quick-upgrade').click();
+  const tiers = await page.evaluate(() => (window as unknown as W).__TD_SCENE__.engine.towers.map((t) => t.tier));
+  expect(tiers.every((t) => t >= 2)).toBe(true);
+});

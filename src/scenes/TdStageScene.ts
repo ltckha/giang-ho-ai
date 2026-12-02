@@ -3544,6 +3544,7 @@ export class TdStageScene extends Phaser.Scene {
 
       <div class="td-bottom-bar">
         <div class="td-upcoming-box" id="td-upcoming-box" data-testid="td-upcoming-box"></div>
+        <button id="btn-quick-upgrade" data-testid="btn-quick-upgrade" class="td-vehicle-btn td-quick-up" title="Nâng nhanh mọi món đủ xu (bậc thấp trước; bậc 3 lấy nhánh A — muốn nhánh B thì chạm vào món)" disabled>⬆<span id="td-qu-n">0</span></button>
         ${this.engine.vehicle ? `<button id="btn-vehicle" data-testid="btn-vehicle" class="td-vehicle-btn" title="${this.engine.vehicle.name}: ${this.engine.vehicle.activeText} (1 lần mỗi màn)">${vehicleIconHtml(this, this.engine.vehicle)}<span class="td-vehicle-zap">⚡</span></button>` : ''}
         <button id="btn-call-wave" data-testid="btn-call-wave" class="td-call-wave-btn">
           Gọi Đợt 1
@@ -3600,6 +3601,16 @@ export class TdStageScene extends Phaser.Scene {
     container.appendChild(pauseHolder);
     this.pauseMenuRoot = pauseHolder;
 
+    // ⬆ Nâng nhanh (anh Kha 02/12: "phần nâng cấp món còn rườm rà, cho nút nhanh bên ngoài nâng các món đủ xu")
+    hud.querySelector<HTMLButtonElement>('#btn-quick-upgrade')?.addEventListener('click', (ev) => {
+      ev.stopPropagation();
+      const done = this.quickUpgradeAll();
+      if (done > 0) {
+        sound.playBuildOrUpgrade();
+        this.spawnFloatingLabel(this.scale.width / 2, this.scale.height * 0.42, `⬆ Nâng ${done} món`, '#ffe066', 16, true);
+      }
+      this.refreshHud();
+    });
     hud.querySelector<HTMLButtonElement>('#btn-vehicle')?.addEventListener('click', (ev) => {
       if (!this.engine.useVehicle()) return;
       sound.playUiClick();
@@ -3657,8 +3668,52 @@ export class TdStageScene extends Phaser.Scene {
     this.refreshHud();
   }
 
+  /** Các món còn nâng được, bậc thấp trước, rẻ trước */
+  private quickUpgradeOrder(): { padId: string; cost: number }[] {
+    return this.engine.towers
+      .filter((t) => t.tier < 3)
+      .map((t) => {
+        const next = (t.tier + 1) as 2 | 3;
+        return { padId: t.padId, tier: t.tier, cost: this.engine.getUpgradeCost(t.defId, next, next === 3 ? 'A' : undefined) };
+      })
+      .sort((a, b) => a.tier - b.tier || a.cost - b.cost);
+  }
+
+  /** Số món nâng được ngay với số xu đang có (nâng lần lượt theo thứ tự trên) */
+  private quickUpgradeCount(): number {
+    let coins = this.engine.essence;
+    let n = 0;
+    for (const c of this.quickUpgradeOrder()) {
+      if (coins >= c.cost) {
+        coins -= c.cost;
+        n++;
+      }
+    }
+    return n;
+  }
+
+  private quickUpgradeAll(): number {
+    let n = 0;
+    for (const c of this.quickUpgradeOrder()) {
+      if (this.engine.essence >= c.cost && this.engine.upgradeTower(c.padId, 'A')) {
+        n++;
+        this.fxUpgrade(c.padId);
+      }
+    }
+    return n;
+  }
+
   private refreshHud(): void {
     if (!this.hudRoot) return;
+
+    const qu = this.hudRoot.querySelector<HTMLButtonElement>('#btn-quick-upgrade');
+    if (qu) {
+      const n = this.engine.status === 'playing' ? this.quickUpgradeCount() : 0;
+      qu.disabled = n === 0;
+      const nEl = qu.querySelector('#td-qu-n');
+      if (nEl && nEl.textContent !== String(n)) nEl.textContent = String(n);
+      qu.classList.toggle('ready', n > 0);
+    }
 
     const essenceEl = this.hudRoot.querySelector('#td-essence-val');
     if (essenceEl) essenceEl.textContent = String(this.engine.essence);
