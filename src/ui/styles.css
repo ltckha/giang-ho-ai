@@ -4441,3 +4441,7 @@ html[lang='en'] .td-home-head .td-title-heading { white-space: normal; font-size
 .td-ring-label .td-tier-dots { color: #ffcf6a; }
 .td-ring-label .td-synergy-chain-inline, .td-ring-label .td-synergy-badge-inline { font-size: 10.5px; padding: 0; margin: 0; background: none; border: 0; color: #b7f0a0; }
 .td-ring-label.above { transform: translate(-50%, -100%); }
+/* Ký hiệu ngũ hành trên vòng nút (anh Kha 02/12) */
+.td-ring-el { position: absolute; top: -7px; left: -7px; width: 20px; height: 20px; border-radius: 50%; border: 2px solid; background: #fff8e7; padding: 1px; object-fit: contain; pointer-events: none; box-shadow: 0 1px 3px rgba(0,0,0,.4); }
+.td-ring-el.inline { position: static; width: 15px; height: 15px; vertical-align: -3px; margin-right: 4px; box-shadow: none; }
+.td-ring-name { display: inline-flex; align-items: center; }

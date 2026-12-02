@@ -4045,6 +4045,7 @@ export class TdStageScene extends Phaser.Scene {
         const buildCost = this.engine.getBuildCost(def.id);
         const canAfford = this.engine.essence >= buildCost;
         const spriteUrl = getAtlasFrameDataUrl(this, getTowerFrameName(def.id, 1, undefined, 0));
+        const elUrl = getAtlasFrameDataUrl(this, `el_${def.element}`);
         return `
           <button
             class="td-ring-btn td-build-option ${canAfford ? '' : 'disabled'}"
@@ -4054,6 +4055,7 @@ export class TdStageScene extends Phaser.Scene {
             style="${this.ringAt(angs[i]!, R)};--ring-el:${elInfo.colorHex}"
           >
             ${spriteUrl ? `<img class="td-ring-sprite" src="${spriteUrl}" alt="" />` : ''}
+            ${elUrl ? `<img class="td-ring-el" src="${elUrl}" alt="${elInfo.label}" style="border-color:${elInfo.colorHex}" />` : ''}
             <span class="td-ring-price">${buildCost}${coinImgHtml}</span>
             <span class="td-sr">${def.tier1.name}</span>
           </button>
@@ -4126,6 +4128,7 @@ export class TdStageScene extends Phaser.Scene {
       };
       const R = 62;
       const c = this.ringCenter(padId, R);
+      const elUrlCur = getAtlasFrameDataUrl(this, `el_${existingTower.element}`);
       const sprite = (url: string | null | undefined, alt: string) => (url ? `<img class="td-ring-sprite" src="${url}" alt="" />` : '') + `<span class="td-sr">${alt}</span>`;
       let upgradeSectionHtml = '';
       let maxNote = '';
@@ -4212,7 +4215,7 @@ export class TdStageScene extends Phaser.Scene {
       this.modalRoot.innerHTML = `
         <div class="td-ring" data-testid="td-upgrade-sheet" style="left:${Math.round(c.x)}px;top:${Math.round(c.y)}px">
           <div class="td-ring-label ${c.flip === 'none' ? '' : 'above'}" style="top:${c.flip === 'down' ? -(R + 26) : c.flip === 'up' ? -(R + 58) : R + 30}px" title="Sức đánh ${Math.round(curStats.damage * existingTower.buffDamageMultiplier)} · tầm ${Math.round(curStats.range * existingTower.buffRangeMultiplier)} · đánh mỗi ${(curStats.cooldownSec / existingTower.buffSpeedMultiplier).toFixed(1)}s">
-            <span>${curStats.name}</span> <span class="td-tier-dots">${'●'.repeat(Math.min(3, existingTower.tier))}${'○'.repeat(Math.max(0, 3 - existingTower.tier))}${existingTower.hasUltimate ? '★' : ''}</span>${maxNote}
+            <span class="td-ring-name">${elUrlCur ? `<img class="td-ring-el inline" src="${elUrlCur}" alt="${elInfo.label}" style="border-color:${elInfo.colorHex}" />` : ''}${curStats.name}</span> <span class="td-tier-dots">${'●'.repeat(Math.min(3, existingTower.tier))}${'○'.repeat(Math.max(0, 3 - existingTower.tier))}${existingTower.hasUltimate ? '★' : ''}</span>${maxNote}
             ${chainInlineHtml}${synergyInlineHtml}
           </div>
           ${upgradeSectionHtml}
