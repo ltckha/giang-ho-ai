@@ -358,6 +358,7 @@ function mountWatch(): void {
     <div class="gp-watch-catch" id="gp-watch-catch" data-testid="watch-catch">
       <div class="gp-watch-pill">👆 Chạm để tự chơi tiếp từ đây</div>
     </div>
+    <button type="button" class="gp-watch-exit" id="gp-watch-exit" data-testid="watch-exit" aria-label="Về màn chính">🏠</button>
     <div class="gp-watch-bar" id="gp-watch-bar" hidden>
       <span>🙋 Bạn đang chơi</span>
       <button type="button" id="gp-watch-back" data-testid="watch-back">🤖 Trả máy</button>
@@ -371,6 +372,12 @@ function mountWatch(): void {
   };
   root.querySelector('#gp-watch-catch')?.addEventListener('pointerdown', take);
   root.querySelector('#gp-watch-back')?.addEventListener('click', () => setMachine(true));
+  root.querySelector('#gp-watch-exit')?.addEventListener('click', (ev) => {
+    ev.stopPropagation();
+    const scene = state.host?.scene;
+    stopLive();
+    scene?.start(SCENE_KEYS.TITLE);
+  });
   syncWatch();
 }
 

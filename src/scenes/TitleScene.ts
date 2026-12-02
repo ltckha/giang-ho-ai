@@ -689,6 +689,16 @@ export class TitleScene extends Phaser.Scene {
       this.scene.start(SCENE_KEYS.TD_STAGE, { stageId: b.dataset.hardStage as StageId, hard: true });
     });
 
+    // 👀 Xem rồi chơi trong game (anh Kha 02/12): máy chơi màn này như video, chạm là tự chơi tiếp từ đó
+    root.addEventListener('click', (ev) => {
+      const b = (ev.target as HTMLElement).closest<HTMLButtonElement>('[data-watch-stage]');
+      if (!b) return;
+      ev.stopPropagation();
+      sound.playUiClick();
+      this.unmountOverlay();
+      startLive(this.scene, { watch: true, stageId: b.dataset.watchStage });
+    });
+
     /* ===== 💾 Mã lưu + nhắc đưa ra màn hình chính (Claude 24/11) ===== */
     requestPersistentStorage();
     const keyArea = root.querySelector<HTMLDivElement>('#td-key-area');
@@ -1184,6 +1194,7 @@ export class TitleScene extends Phaser.Scene {
           ? `
             <div class="td-shop-detail-card" data-testid="shop-detail-${shop.order}">
               <div class="td-shop-detail-sub">${stage.subtitle}</div>
+              ${unlocked ? `<button type="button" class="td-watch-btn" data-watch-stage="${shop.stageId}" data-testid="btn-watch-${shop.stageId}">👀 Xem máy chơi, chạm để chơi</button>` : ''}
               <div class="td-shop-detail-stats">
                 <span>🌊 ${stage.waves.length} đợt</span>
                 <span>•</span>
@@ -1378,7 +1389,7 @@ ${open && stars >= 3 && !(st.loadoutSize && !st.shopIndex) ? `<button type="butt
                   ${isSel ? `id="btn-start-${activeStreet.id}" data-testid="btn-start-${activeStreet.id}"` : `data-testid="btn-play-${st.id}"`}
                   ${open ? '' : 'disabled aria-disabled="true"'}>${open ? '▶' : '🔒'}</button>
               </div>
-              ${isSel ? `<div class="td-shoprow-detail"><div class="td-shop-mini-enemies">${enemyChips(st)}</div></div>` : ''}
+              ${isSel ? `<div class="td-shoprow-detail">${open ? `<button type="button" class="td-watch-btn" data-watch-stage="${st.id}" data-testid="btn-watch-${st.id}">👀 Xem máy chơi, chạm để chơi</button>` : ''}<div class="td-shop-mini-enemies">${enemyChips(st)}</div></div>` : ''}
             </div>`;
         })
         .join('');
