@@ -3997,50 +3997,74 @@ export class TdStageScene extends Phaser.Scene {
     }
   }
 
+  /** Vòng nút quanh ô (anh Kha 02/12: "hiện ra nguyên 1 cái bảng to chà bá là chưa gọn"): tâm vòng = ô.
+   *  Ô sát mép trên (thanh trên / bong bóng hướng dẫn) → nút xoè xuống dưới; sát mép dưới → xoè lên trên. */
+  private ringCenter(padId: string, R: number): { x: number; y: number; flip: 'none' | 'down' | 'up' } {
+    const pad = this.engine.stage.pads.find((p) => p.id === padId);
+    const sp = pad ? this.toScreen(pad.x, pad.y) : { x: 180, y: 300 };
+    const host = this.modalRoot?.parentElement;
+    const w = host?.clientWidth ?? 390;
+    const h = host?.clientHeight ?? 844;
+    const hostTop = host?.getBoundingClientRect().top ?? 0;
+    let top = 64;
+    const tut = host?.querySelector<HTMLElement>('[data-testid="td-tutorial-overlay"] .td-tut-bubble, [data-testid="td-tutorial-overlay"] [class*="bubble"]');
+    if (tut && tut.offsetParent) top = Math.max(top, tut.getBoundingClientRect().bottom - hostTop + 6);
+    const bottom = h - 76;
+    const m = R + 34;
+    const x = Math.max(m, Math.min(w - m, sp.x));
+    const flip = sp.y - R - 30 < top ? 'down' : sp.y + R + 30 > bottom ? 'up' : 'none';
+    return { x, y: sp.y, flip };
+  }
+
+  /** Góc các nút: cả vòng, hoặc nửa vòng xoè xuống / lên */
+  private ringAngles(n: number, flip: 'none' | 'down' | 'up'): number[] {
+    if (flip === 'none') return Array.from({ length: n }, (_, i) => -90 + (360 / n) * i);
+    const [a0, a1] = flip === 'down' ? [-8, 188] : [-188, 8];
+    return Array.from({ length: n }, (_, i) => (n === 1 ? (a0 + a1) / 2 : a0 + ((a1 - a0) * i) / (n - 1)));
+  }
+
+  private ringAt(deg: number, R: number, flip: 'none' | 'down' | 'up' = 'none'): string {
+    const d = flip === 'down' ? -deg : deg;
+    const a = (d * Math.PI) / 180;
+    return `left:${Math.round(Math.cos(a) * R)}px;top:${Math.round(Math.sin(a) * R)}px`;
+  }
+
   private renderPadModal(padId: string): void {
     if (!this.modalRoot) return;
     const existingTower = this.engine.getTowerAtPad(padId);
     const coinUrl = getAtlasFrameDataUrl(this, 'icon_coin');
     const coinImgHtml = coinUrl ? `<img class="td-inline-coin" src="${coinUrl}" alt="xu" />` : '🪙';
-    const isStreetStage = this.engine.stage.id === 'stage_4' || this.engine.stage.id.startsWith('street_');
 
     if (!existingTower) {
-      const cardsHtml = getStageTowerList(this.engine.stage, this.engine.loadout ?? undefined).map((def) => {
+      const list = getStageTowerList(this.engine.stage, this.engine.loadout ?? undefined);
+      const R = list.length <= 4 ? 60 : list.length <= 6 ? 70 : 82;
+      const c = this.ringCenter(padId, R);
+      const angs = this.ringAngles(list.length, c.flip);
+      const cardsHtml = list.map((def, i) => {
         const elInfo = ELEMENT_INFO[def.element];
         const buildCost = this.engine.getBuildCost(def.id);
         const canAfford = this.engine.essence >= buildCost;
         const spriteUrl = getAtlasFrameDataUrl(this, getTowerFrameName(def.id, 1, undefined, 0));
-        const elIconUrl = getAtlasFrameDataUrl(this, `el_${def.element}`);
         return `
           <button
-            class="td-build-option ${canAfford ? '' : 'disabled'}"
+            class="td-ring-btn td-build-option ${canAfford ? '' : 'disabled'}"
             data-tower-id="${def.id}"
             data-testid="build-${def.id}"
+            title="${def.tier1.name} (${elInfo.label}): ${def.tier1.description}"
+            style="${this.ringAt(angs[i]!, R)};--ring-el:${elInfo.colorHex}"
           >
-            <span class="td-opt-roleico" title="${def.roleLabel}">${({ single_far: '⚡', heavy_slow: '💥', slow_aura: '❄️', aoe_splash: '🔥', support_buff: '✨' } as Record<string, string>)[def.role] ?? ''}</span>
-            ${spriteUrl ? `<img class="td-opt-sprite" src="${spriteUrl}" alt="${def.tier1.name}" />` : ''}
-            <div class="td-opt-body">
-              <div class="td-opt-head">
-                ${elIconUrl ? `<img class="td-el-dot" src="${elIconUrl}" alt="${elInfo.label}" title="${elInfo.label}" style="border-color:${elInfo.colorHex}" />` : ''}
-                <strong>${def.tier1.name}</strong>
-                <span class="td-price-tag">${buildCost}${coinImgHtml}</span>
-              </div>
-              <div class="td-opt-role">${def.tier1.description}</div>
-            </div>
+            ${spriteUrl ? `<img class="td-ring-sprite" src="${spriteUrl}" alt="" />` : ''}
+            <span class="td-ring-price">${buildCost}${coinImgHtml}</span>
+            <span class="td-sr">${def.tier1.name}</span>
           </button>
         `;
       }).join('');
 
+      this.modalRoot.classList.add('td-ring-mode');
       this.modalRoot.innerHTML = `
-        <div class="td-sheet td-shoebox-panel" data-testid="td-build-sheet">
-          <div class="td-sheet-head">
-            <div class="td-sheet-title-wrap">
-              <span class="td-tag-hole"></span>
-              <strong>${isStreetStage ? '🧹' : '🏠'} Chọn món đặt</strong>
-            </div>
-            <button class="td-close-btn" id="btn-close-sheet" aria-label="Đóng">✕</button>
-          </div>
-          <div class="td-build-list">${cardsHtml}</div>
+        <div class="td-ring" data-testid="td-build-sheet" style="left:${Math.round(c.x)}px;top:${Math.round(c.y)}px">
+          ${cardsHtml}
+          <button class="td-ring-close" id="btn-close-sheet" aria-label="Đóng" style="${this.ringAt(c.flip === 'up' ? 90 : -90, 24)}">✕</button>
         </div>
       `;
 
@@ -4075,21 +4099,16 @@ export class TdStageScene extends Phaser.Scene {
         existingTower.branch,
       );
       const elInfo = ELEMENT_INFO[existingTower.element];
-      const elIconUrl = getAtlasFrameDataUrl(this, `el_${existingTower.element}`);
-      const curSpriteUrl = getAtlasFrameDataUrl(
-        this,
-        getTowerFrameName(existingTower.defId, existingTower.tier, existingTower.branch, 0),
-      );
       const refund = this.engine.getSellRefund(existingTower.totalInvested);
 
       // Gọn chữ (anh Kha 25/11): chỉ hình + số tăng; câu đầy đủ khi chạm giữ (title)
       const curT = getTowerTierStats(existingTower.defId, existingTower.tier, existingTower.branch);
       // Gọn hơn nữa (anh Kha 02/12: "hiện ra đủ thứ thông số, cần gọn lại"): chỉ 1 con số mạnh hơn bao nhiêu %
+      // 1 con số: mạnh hơn bao nhiêu % (số chi tiết trong title khi chạm giữ)
       const deltaChips = (nx: { damage: number; range: number; cooldownSec: number }): string => {
         const dps = (t: { damage: number; cooldownSec: number }) => t.damage / Math.max(0.05, t.cooldownSec);
         const pct = Math.round(((dps(nx) / dps(curT)) * Math.sqrt(nx.range / curT.range) - 1) * 20) * 5;
-        const full = `Sức đánh ${curT.damage}→${nx.damage} · tầm ${Math.round(curT.range)}→${Math.round(nx.range)} · đánh mỗi ${curT.cooldownSec}s→${nx.cooldownSec}s`;
-        return `<div class="td-dchips"><span class="td-dchip td-dchip-up" title="${full}">💪 mạnh hơn <b>${pct > 0 ? pct : 5}%</b></span></div>`;
+        return `+${pct > 0 ? pct : 5}%`;
       };
       const BRANCH_TAG: Record<TowerRole, [string, string]> = {
         single_far: ['🎯 xuyên 2 con', '🛡️ phá giáp'],
@@ -4105,122 +4124,62 @@ export class TdStageScene extends Phaser.Scene {
         aoe_splash: '🔥 nổ ×2,5 + đốt',
         support_buff: '✨ đội +60% tốc 6s',
       };
+      const R = 62;
+      const c = this.ringCenter(padId, R);
+      const sprite = (url: string | null | undefined, alt: string) => (url ? `<img class="td-ring-sprite" src="${url}" alt="" />` : '') + `<span class="td-sr">${alt}</span>`;
       let upgradeSectionHtml = '';
+      let maxNote = '';
       if (existingTower.tier === 1) {
         const t2 = def.tier2;
         const t2Cost = this.engine.getUpgradeCost(def.id, 2);
         const canAfford = this.engine.essence >= t2Cost;
-        const t2Sprite = getAtlasFrameDataUrl(this, getTowerFrameName(def.id, 2, undefined, 0));
         upgradeSectionHtml = `
-          <button
-            class="td-upgrade-btn ${canAfford ? '' : 'disabled'}"
-            id="btn-upgrade-t2"
-            data-testid="btn-upgrade-t2"
-            title="${t2.name}: ${t2.description}"
-          >
-            ${t2Sprite ? `<img class="td-opt-sprite" src="${t2Sprite}" alt="${t2.name}" />` : ''}
-            <div class="td-opt-body">
-              <div class="td-opt-head">
-                <strong>⬆ ${t2.name}</strong>
-                <span class="td-price-tag">${t2Cost}${coinImgHtml}</span>
-              </div>
-              ${deltaChips(t2)}
-            </div>
-          </button>
-        `;
+          <button class="td-ring-btn td-upgrade-btn ${canAfford ? '' : 'disabled'}" id="btn-upgrade-t2" data-testid="btn-upgrade-t2"
+            title="⬆ ${t2.name}: ${t2.description}" style="${this.ringAt(-90, R, c.flip)}">
+            ${sprite(getAtlasFrameDataUrl(this, getTowerFrameName(def.id, 2, undefined, 0)), t2.name)}
+            <span class="td-ring-badge up">${deltaChips(t2)}</span>
+            <span class="td-ring-price">${t2Cost}${coinImgHtml}</span>
+          </button>`;
       } else if (existingTower.tier === 2) {
-        const t3A = def.tier3A;
-        const t3B = def.tier3B;
-        const t3ACost = this.engine.getUpgradeCost(def.id, 3, 'A');
-        const t3BCost = this.engine.getUpgradeCost(def.id, 3, 'B');
-        const canA = this.engine.essence >= t3ACost;
-        const canB = this.engine.essence >= t3BCost;
-        const s3A = getAtlasFrameDataUrl(this, getTowerFrameName(def.id, 3, 'A', 0));
-        const s3B = getAtlasFrameDataUrl(this, getTowerFrameName(def.id, 3, 'B', 0));
-        upgradeSectionHtml = `
-          <div class="td-branch-grid">
-            <button
-              class="td-upgrade-btn td-branch-card ${canA ? '' : 'disabled'}"
-              data-branch="A"
-              data-testid="btn-upgrade-3A"
-              title="${t3A.name}: ${t3A.description}"
-            >
-              <div class="td-branch-top">
-                ${s3A ? `<img class="td-branch-sprite" src="${s3A}" alt="${t3A.name}" />` : ''}
-                <span class="td-price-tag">${t3ACost}${coinImgHtml}</span>
-              </div>
-              <strong class="td-branch-name">${t3A.name}</strong>
-              <div class="td-branch-tag">${BRANCH_TAG[def.role][0]}</div>
-              ${deltaChips(t3A)}
-            </button>
-            <button
-              class="td-upgrade-btn td-branch-card ${canB ? '' : 'disabled'}"
-              data-branch="B"
-              data-testid="btn-upgrade-3B"
-              title="${t3B.name}: ${t3B.description}"
-            >
-              <div class="td-branch-top">
-                ${s3B ? `<img class="td-branch-sprite" src="${s3B}" alt="${t3B.name}" />` : ''}
-                <span class="td-price-tag">${t3BCost}${coinImgHtml}</span>
-              </div>
-              <strong class="td-branch-name">${t3B.name}</strong>
-              <div class="td-branch-tag">${BRANCH_TAG[def.role][1]}</div>
-              ${deltaChips(t3B)}
-            </button>
-          </div>
-        `;
+        const br = (k: 'A' | 'B', deg: number) => {
+          const t3 = k === 'A' ? def.tier3A : def.tier3B;
+          const cost = this.engine.getUpgradeCost(def.id, 3, k);
+          const tag = BRANCH_TAG[def.role][k === 'A' ? 0 : 1];
+          return `
+          <button class="td-ring-btn td-upgrade-btn td-branch-card ${this.engine.essence >= cost ? '' : 'disabled'}" data-branch="${k}" data-testid="btn-upgrade-3${k}"
+            title="${t3.name} — ${tag}: ${t3.description}" style="${this.ringAt(deg, R, c.flip)}">
+            ${sprite(getAtlasFrameDataUrl(this, getTowerFrameName(def.id, 3, k, 0)), t3.name)}
+            <span class="td-ring-badge">${tag}</span>
+            <span class="td-ring-price">${cost}${coinImgHtml}</span>
+          </button>`;
+        };
+        upgradeSectionHtml = br('A', -140) + br('B', -40);
       } else {
         // Bậc 4 tuyệt chiêu — mở từ Màn 2
         const ultName = ultimateNameFor(existingTower.defId, TOWER_DEFINITIONS[existingTower.defId]?.ultimateName);
         const ultText = ULTIMATE_ROLE_TEXT[def.role];
-        const roleEmblem: Record<TowerRole, string> = {
-          single_far: '⚡',
-          heavy_slow: '💥',
-          slow_aura: '❄️',
-          aoe_splash: '🔥',
-          support_buff: '✨',
-        };
+        const roleEmblem: Record<TowerRole, string> = { single_far: '⚡', heavy_slow: '💥', slow_aura: '❄️', aoe_splash: '🔥', support_buff: '✨' };
         if (this.engine.stage.stageNumber < ULTIMATE_MIN_STAGE) {
-          upgradeSectionHtml = `<div class="td-max-tier">★ Đã đạt Bậc 3 (Nhánh ${existingTower.branch}). Bậc 4 tuyệt chiêu mở từ Màn 2.</div>`;
+          maxNote = ' · tối đa';
         } else if (!existingTower.hasUltimate) {
           const ultCost = this.engine.getUltimateCost();
-          const canU = this.engine.essence >= ultCost;
           upgradeSectionHtml = `
-            <button class="td-upgrade-btn td-ult-card td-ult-unlock ${canU ? '' : 'disabled'}" id="btn-unlock-ultimate" data-testid="btn-unlock-ultimate" style="--ult-el:${elInfo.colorHex}">
-              <div class="td-ult-crest">
-                <span class="td-ult-crest-tier">IV</span>
-                <span class="td-ult-crest-ico" aria-hidden="true">${roleEmblem[def.role]}</span>
-              </div>
-              <div class="td-opt-body">
-                <div class="td-opt-head" title="${ultText}">
-                  <strong>${ultName}</strong>
-                  <span class="td-price-tag td-ult-price">${ultCost}${coinImgHtml}</span>
-                </div>
-                <div class="td-dchips"><span class="td-dchip" title="Thêm 20% sức đánh, tuyệt chiêu hồi 30 giây">${ULT_TAG[def.role]}</span></div>
-              </div>
+            <button class="td-ring-btn td-upgrade-btn td-ult-unlock ${this.engine.essence >= ultCost ? '' : 'disabled'}" id="btn-unlock-ultimate" data-testid="btn-unlock-ultimate"
+              title="${ultName}: ${ultText} (${ULT_TAG[def.role]})" style="${this.ringAt(-90, R, c.flip)};--ring-el:${elInfo.colorHex}">
+              <span class="td-ring-emblem">${roleEmblem[def.role]}</span>
+              <span class="td-ring-badge up">IV</span>
+              <span class="td-ring-price">${ultCost}${coinImgHtml}</span>
+              <span class="td-sr">${ultName}</span>
             </button>`;
         } else {
-          const cdRem = existingTower.ultimateCooldownRemaining ?? 0;
-          const cd = Math.ceil(cdRem);
-          const maxCd = Math.max(cdRem, this.towerUltMaxCd.get(existingTower.uid) ?? ULTIMATE_COOLDOWN_SEC);
-          const fillPct = cd > 0 ? Math.max(0, Math.min(100, Math.round((1 - cdRem / maxCd) * 100))) : 100;
+          const cd = Math.ceil(existingTower.ultimateCooldownRemaining ?? 0);
           this.lastModalUltCdSec = cd;
           upgradeSectionHtml = `
-            <button class="td-upgrade-btn td-ult-card td-ult-use ${cd > 0 ? 'disabled' : 'ready'} ${this.reduceMotion ? 'no-anim' : ''}" id="btn-use-ultimate" data-testid="btn-use-ultimate" style="--ult-el:${elInfo.colorHex}">
-              <div class="td-ult-crest active">
-                <span class="td-ult-crest-tier">★</span>
-                <span class="td-ult-crest-ico" aria-hidden="true">${roleEmblem[def.role]}</span>
-              </div>
-              <div class="td-opt-body">
-                <div class="td-opt-head" title="${ultText}">
-                  <strong>${ultName}</strong>
-                  <span class="td-ult-status-pill">${cd > 0 ? `⏱ ${cd}s` : '★ Dùng!'}</span>
-                </div>
-                <div class="td-dchips"><span class="td-dchip">${ULT_TAG[def.role]}</span></div>
-                <div class="td-ult-cd-bar" aria-hidden="true">
-                  <div class="td-ult-cd-bar-fill" style="width:${fillPct}%"></div>
-                </div>
-              </div>
+            <button class="td-ring-btn td-upgrade-btn td-ult-use ${cd > 0 ? 'disabled' : 'ready'}" id="btn-use-ultimate" data-testid="btn-use-ultimate"
+              title="${ultName}: ${ultText}" style="${this.ringAt(-90, R, c.flip)};--ring-el:${elInfo.colorHex}">
+              <span class="td-ring-emblem">${roleEmblem[def.role]}</span>
+              <span class="td-ring-price td-ult-status-pill">${cd > 0 ? `⏱ ${cd}s` : '★ Dùng!'}</span>
+              <span class="td-sr">${ultName}</span>
             </button>`;
         }
       }
@@ -4249,22 +4208,19 @@ export class TdStageScene extends Phaser.Scene {
           })()
         : '';
 
+      this.modalRoot.classList.add('td-ring-mode');
       this.modalRoot.innerHTML = `
-        <div class="td-sheet td-shoebox-panel" data-testid="td-upgrade-sheet">
-          <div class="td-sheet-head">
-            <div class="td-sheet-title-wrap">
-              ${curSpriteUrl ? `<img class="td-head-sprite" src="${curSpriteUrl}" alt="" />` : ''}
-              ${elIconUrl ? `<img class="td-el-dot" src="${elIconUrl}" alt="${elInfo.label}" title="${elInfo.label}" style="border-color:${elInfo.colorHex}" />` : ''}
-              <strong title="Sức đánh ${Math.round(curStats.damage * existingTower.buffDamageMultiplier)} · tầm ${Math.round(curStats.range * existingTower.buffRangeMultiplier)} · đánh mỗi ${(curStats.cooldownSec / existingTower.buffSpeedMultiplier).toFixed(1)}s">${curStats.name}${existingTower.hasUltimate ? ' ★IV' : ''}</strong>
-              <span class="td-tier-dots" aria-label="Bậc ${existingTower.tier}">${'●'.repeat(existingTower.tier)}${'○'.repeat(Math.max(0, 3 - existingTower.tier))}</span>
-            </div>
-            <button class="td-close-btn" id="btn-close-sheet" aria-label="Đóng">✕</button>
+        <div class="td-ring" data-testid="td-upgrade-sheet" style="left:${Math.round(c.x)}px;top:${Math.round(c.y)}px">
+          <div class="td-ring-label ${c.flip === 'none' ? '' : 'above'}" style="top:${c.flip === 'down' ? -(R + 26) : c.flip === 'up' ? -(R + 58) : R + 30}px" title="Sức đánh ${Math.round(curStats.damage * existingTower.buffDamageMultiplier)} · tầm ${Math.round(curStats.range * existingTower.buffRangeMultiplier)} · đánh mỗi ${(curStats.cooldownSec / existingTower.buffSpeedMultiplier).toFixed(1)}s">
+            <span>${curStats.name}</span> <span class="td-tier-dots">${'●'.repeat(Math.min(3, existingTower.tier))}${'○'.repeat(Math.max(0, 3 - existingTower.tier))}${existingTower.hasUltimate ? '★' : ''}</span>${maxNote}
+            ${chainInlineHtml}${synergyInlineHtml}
           </div>
-          ${chainInlineHtml || synergyInlineHtml ? `<div class="td-cur-stats td-cur-stats-slim">${chainInlineHtml}${synergyInlineHtml}</div>` : ''}
           ${upgradeSectionHtml}
-          <button class="td-sell-btn" id="btn-sell-tower" data-testid="btn-sell-tower">
-            <img class="td-ui-ico-sm" src="./assets/ui/ui_ban_mon.webp" alt="" /> Bán +${refund}
+          <button class="td-ring-btn td-ring-sell" id="btn-sell-tower" data-testid="btn-sell-tower" title="Bán món, nhận lại ${refund} xu" style="${this.ringAt(c.flip === 'up' ? 20 : existingTower.tier === 2 ? 90 : 40, R, c.flip)}">
+            <img class="td-ring-sprite small" src="./assets/ui/ui_ban_mon.webp" alt="" />
+            <span class="td-ring-price">+${refund}</span>
           </button>
+          <button class="td-ring-close" id="btn-close-sheet" aria-label="Đóng" style="${this.ringAt(c.flip === 'up' ? 160 : existingTower.tier === 2 ? 180 : 140, R, c.flip)}">✕</button>
         </div>
       `;
 
@@ -4319,8 +4275,9 @@ export class TdStageScene extends Phaser.Scene {
         if (!sellArmed) {
           sellArmed = true;
           btn.classList.add('armed');
-          btn.innerHTML = `Bấm lần nữa để bán (+${refund})`;
-          window.setTimeout(() => { sellArmed = false; if (btn.isConnected) { btn.classList.remove('armed'); btn.innerHTML = `<img class="td-ui-ico-sm" src="./assets/ui/ui_ban_mon.webp" alt="" /> Bán +${refund}`; } }, 3000);
+          const pill = btn.querySelector<HTMLElement>('.td-ring-price');
+          if (pill) pill.textContent = 'Bán?';
+          window.setTimeout(() => { sellArmed = false; if (btn.isConnected) { btn.classList.remove('armed'); if (pill) pill.textContent = `+${refund}`; } }, 3000);
           return;
         }
         const got = this.engine.sellTower(padId);
@@ -4337,6 +4294,7 @@ export class TdStageScene extends Phaser.Scene {
 
   private closePadModal(): void {
     if (this.modalRoot) {
+      this.modalRoot.classList.remove('td-ring-mode');
       this.modalRoot.innerHTML = '';
     }
   }
@@ -4354,6 +4312,7 @@ export class TdStageScene extends Phaser.Scene {
 
   private showStageResultModal(): void {
     if (!this.modalRoot) return;
+    this.modalRoot.classList.remove('td-ring-mode');
     const isWin = this.engine.status === 'won';
     const stageId = this.engine.stage.id;
     const isStage2 = stageId === 'stage_2';

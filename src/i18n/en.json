@@ -2201,5 +2201,8 @@
  "✨ Tương sinh +{0}% sức": "✨ Synergy +{0}% damage",
  "Sức đánh {0} · tầm {1} · đánh mỗi {2}s": "Damage {0} · range {1} · attacks every {2}s",
  "Bậc {0}": "Tier {0}",
- "{0} Chọn món đặt": "{0} Pick an item"
+ "{0} Chọn món đặt": "{0} Pick an item",
+ "· tối đa": "· max",
+ "Bán món, nhận lại {0} xu": "Sell item, get back {0} coins",
+ "Bán?": "Sell?"
 }

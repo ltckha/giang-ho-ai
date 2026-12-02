@@ -1,10 +1,10 @@
 {
  "generatedBy": "tools/level-maker/make-street.ts",
- "hpMultiplier": 1.4,
+ "hpMultiplier": 1.5,
  "balance": {
-  "randomWinWithExpectedGear": 0.25,
+  "randomWinWithExpectedGear": 0.3333333333333333,
   "botWinRate": 1,
-  "botLivesAvg": 14.333333333333334,
+  "botLivesAvg": 20.333333333333332,
   "gearTier": "after_street_1"
  },
  "stage": {
@@ -191,58 +191,83 @@
   "pads": [
    {
     "id": "pad_1",
-    "x": 126,
-    "y": 138
+    "x": 96,
+    "y": 96
    },
    {
     "id": "pad_2",
-    "x": 246,
-    "y": 150
+    "x": 168,
+    "y": 96
    },
    {
     "id": "pad_3",
-    "x": 186,
-    "y": 90
+    "x": 264,
+    "y": 150
    },
    {
     "id": "pad_4",
-    "x": 222,
-    "y": 210
+    "x": 138,
+    "y": 132
    },
    {
     "id": "pad_5",
-    "x": 90,
-    "y": 198
+    "x": 102,
+    "y": 162
    },
    {
     "id": "pad_6",
+    "x": 72,
+    "y": 198
+   },
+   {
+    "id": "pad_7",
+    "x": 78,
+    "y": 378
+   },
+   {
+    "id": "pad_8",
+    "x": 120,
+    "y": 402
+   },
+   {
+    "id": "pad_9",
+    "x": 126,
+    "y": 450
+   },
+   {
+    "id": "pad_10",
+    "x": 222,
+    "y": 174
+   },
+   {
+    "id": "pad_11",
+    "x": 48,
+    "y": 78
+   },
+   {
+    "id": "pad_12",
+    "x": 294,
+    "y": 114
+   },
+   {
+    "id": "pad_13",
+    "x": 216,
+    "y": 222
+   },
+   {
+    "id": "pad_14",
     "x": 114,
     "y": 294
    },
    {
-    "id": "pad_7",
-    "x": 90,
-    "y": 390
+    "id": "pad_15",
+    "x": 120,
+    "y": 354
    },
    {
-    "id": "pad_8",
-    "x": 174,
-    "y": 270
-   },
-   {
-    "id": "pad_9",
-    "x": 30,
-    "y": 486
-   },
-   {
-    "id": "pad_10",
-    "x": 294,
-    "y": 102
-   },
-   {
-    "id": "pad_11",
-    "x": 126,
-    "y": 450
+    "id": "pad_16",
+    "x": 24,
+    "y": 474
    }
   ],
   "waves": [
@@ -261,7 +286,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 1.4
+      "hpScale": 1.5
      }
     ]
    },
@@ -280,7 +305,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 1.61
+      "hpScale": 1.73
      }
     ]
    },
@@ -300,7 +325,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 1.82
+      "hpScale": 1.95
      },
      {
       "enemyId": "ge_nguyen_van_troi_p2",
@@ -308,7 +333,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 1.82
+      "hpScale": 1.95
      }
     ]
    },
@@ -328,7 +353,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 2.03
+      "hpScale": 2.17
      },
      {
       "enemyId": "ge_nguyen_van_troi_p3",
@@ -336,7 +361,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 2.03
+      "hpScale": 2.17
      }
     ]
    },
@@ -356,7 +381,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 2.38
+      "hpScale": 2.55
      },
      {
       "enemyId": "ge_nguyen_van_troi_p3",
@@ -364,7 +389,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 2.38
+      "hpScale": 2.55
      }
     ]
    },
@@ -385,7 +410,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 2.8
+      "hpScale": 3
      },
      {
       "enemyId": "ge_nguyen_van_troi_p3",
@@ -393,7 +418,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 2.8
+      "hpScale": 3
      },
      {
       "enemyId": "ge_nguyen_van_troi_p5",
@@ -401,7 +426,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 2.8
+      "hpScale": 3
      }
     ]
    },
@@ -422,7 +447,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 3.36
+      "hpScale": 3.6
      },
      {
       "enemyId": "ge_nguyen_van_troi_p4",
@@ -430,7 +455,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 3.36
+      "hpScale": 3.6
      },
      {
       "enemyId": "ge_nguyen_van_troi_p1",
@@ -438,7 +463,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3.36
+      "hpScale": 3.6
      }
     ]
    },
@@ -459,7 +484,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 3.92
+      "hpScale": 4.2
      },
      {
       "enemyId": "ge_nguyen_van_troi_p4",
@@ -467,7 +492,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3.92
+      "hpScale": 4.2
      },
      {
       "enemyId": "ge_nguyen_van_troi_p6",
@@ -475,7 +500,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 3.92
+      "hpScale": 4.2
      }
     ]
    },
@@ -496,7 +521,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 4.48
+      "hpScale": 4.8
      },
      {
       "enemyId": "ge_nguyen_van_troi_p5",
@@ -504,7 +529,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 4.48
+      "hpScale": 4.8
      },
      {
       "enemyId": "ge_nguyen_van_troi_p1",
@@ -512,7 +537,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 4.48
+      "hpScale": 4.8
      }
     ]
    },
@@ -533,7 +558,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 5.04
+      "hpScale": 5.4
      },
      {
       "enemyId": "ge_nguyen_van_troi_p6",
@@ -541,7 +566,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 5.04
+      "hpScale": 5.4
      },
      {
       "enemyId": "ge_nguyen_van_troi_p2",
@@ -549,7 +574,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 5.04
+      "hpScale": 5.4
      }
     ]
    },
@@ -570,7 +595,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 5.6
+      "hpScale": 6
      },
      {
       "enemyId": "ge_nguyen_van_troi_p1",
@@ -578,7 +603,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 5.6
+      "hpScale": 6
      },
      {
       "enemyId": "ge_nguyen_van_troi_p3",
@@ -586,7 +611,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 5.6
+      "hpScale": 6
      }
     ]
    },
@@ -609,7 +634,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 6.02
+      "hpScale": 6.45
      },
      {
       "enemyId": "ge_nguyen_van_troi_p2",
@@ -617,7 +642,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.02
+      "hpScale": 6.45
      },
      {
       "enemyId": "ge_nguyen_van_troi_p3",
@@ -625,7 +650,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 6.02
+      "hpScale": 6.45
      },
      {
       "enemyId": "ge_nguyen_van_troi_p4",
@@ -633,7 +658,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.02
+      "hpScale": 6.45
      },
      {
       "enemyId": "ge_nguyen_van_troi_p5",
@@ -641,7 +666,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 6.02
+      "hpScale": 6.45
      },
      {
       "enemyId": "ge_nguyen_van_troi_p6",
@@ -649,7 +674,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.02
+      "hpScale": 6.45
      },
      {
       "enemyId": "ge_nguyen_van_troi_trum",
@@ -657,7 +682,7 @@
       "intervalSec": 1,
       "delayBeforeSec": 3,
       "pathIndex": 0,
-      "hpScale": 0.84
+      "hpScale": 0.9
      }
     ]
    }
@@ -765,67 +790,92 @@
   "maxShopTowers": 2,
   "botPlan": [
    {
-    "padId": "pad_1",
+    "padId": "pad_4",
     "defId": "gt_don_kep_rac",
     "preferredBranch": "A"
    },
    {
-    "padId": "pad_2",
+    "padId": "pad_5",
     "defId": "gt_don_choi_tre",
     "preferredBranch": "B"
    },
    {
-    "padId": "pad_3",
+    "padId": "pad_10",
     "defId": "gt_don_den_duong",
     "preferredBranch": "A"
    },
    {
-    "padId": "pad_4",
+    "padId": "pad_2",
     "defId": "gt_nguyen_van_troi_com_tam",
     "preferredBranch": "B"
    },
    {
-    "padId": "pad_5",
+    "padId": "pad_13",
     "defId": "gt_don_kep_rac",
     "preferredBranch": "A"
    },
    {
-    "padId": "pad_6",
+    "padId": "pad_3",
     "defId": "gt_don_choi_tre",
+    "preferredBranch": "B"
+   },
+   {
+    "padId": "pad_6",
+    "defId": "gt_don_voi_xit",
+    "preferredBranch": "A"
+   },
+   {
+    "padId": "pad_14",
+    "defId": "gt_nguyen_van_troi_com_tam",
     "preferredBranch": "B"
    },
    {
     "padId": "pad_7",
-    "defId": "gt_don_voi_xit",
-    "preferredBranch": "A"
-   },
-   {
-    "padId": "pad_8",
-    "defId": "gt_nguyen_van_troi_com_tam",
-    "preferredBranch": "B"
-   },
-   {
-    "padId": "pad_9",
     "defId": "gt_don_kep_rac",
     "preferredBranch": "A"
    },
    {
-    "padId": "pad_10",
+    "padId": "pad_8",
     "defId": "gt_don_choi_tre",
     "preferredBranch": "B"
    },
    {
-    "padId": "pad_11",
+    "padId": "pad_16",
     "defId": "gt_don_voi_xit",
     "preferredBranch": "A"
+   },
+   {
+    "padId": "pad_15",
+    "defId": "gt_nguyen_van_troi_com_tam",
+    "preferredBranch": "B"
+   },
+   {
+    "padId": "pad_12",
+    "defId": "gt_don_kep_rac",
+    "preferredBranch": "A"
+   },
+   {
+    "padId": "pad_1",
+    "defId": "gt_don_choi_tre",
+    "preferredBranch": "B"
+   },
+   {
+    "padId": "pad_9",
+    "defId": "gt_don_voi_xit",
+    "preferredBranch": "A"
+   },
+   {
+    "padId": "pad_11",
+    "defId": "gt_nguyen_van_troi_com_tam",
+    "preferredBranch": "B"
    }
   ]
  },
  "shops": [
   {
-   "hpMultiplier": 1.5,
+   "hpMultiplier": 1.4,
    "balance": {
-    "randomWinWithExpectedGear": 0.6666666666666666,
+    "randomWinWithExpectedGear": 0.7083333333333334,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.65
@@ -848,31 +898,77 @@
        "y": 438
       },
       {
-       "x": 272,
+       "x": 88,
        "y": 438
       },
       {
-       "x": 272,
-       "y": 350
+       "x": 88,
+       "y": 316
+      },
+      {
+       "x": 180,
+       "y": 316
+      },
+      {
+       "x": 180,
+       "y": 270
       },
       {
        "x": 88,
-       "y": 350
+       "y": 270
       },
       {
        "x": 88,
-       "y": 262
-      },
-      {
-       "x": 272,
-       "y": 262
+       "y": 174
       },
       {
        "x": 272,
        "y": 174
       },
       {
+       "x": 180,
+       "y": 174
+      },
+      {
+       "x": 180,
+       "y": 148
+      }
+     ],
+     [
+      {
+       "x": 180,
+       "y": 520
+      },
+      {
+       "x": 180,
+       "y": 438
+      },
+      {
+       "x": 272,
+       "y": 438
+      },
+      {
+       "x": 272,
+       "y": 316
+      },
+      {
+       "x": 180,
+       "y": 316
+      },
+      {
+       "x": 180,
+       "y": 270
+      },
+      {
        "x": 88,
+       "y": 270
+      },
+      {
+       "x": 88,
+       "y": 174
+      },
+      {
+       "x": 272,
        "y": 174
       },
       {
@@ -888,63 +984,53 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 174,
-      "y": 220
+      "x": 179,
+      "y": 230
      },
      {
       "id": "pad_2",
-      "x": 219,
-      "y": 210
+      "x": 129,
+      "y": 225
      },
      {
       "id": "pad_3",
-      "x": 119,
-      "y": 220
+      "x": 224,
+      "y": 245
      },
      {
       "id": "pad_4",
-      "x": 174,
-      "y": 390
+      "x": 179,
+      "y": 370
      },
      {
       "id": "pad_5",
-      "x": 184,
-      "y": 300
+      "x": 134,
+      "y": 355
      },
      {
       "id": "pad_6",
-      "x": 224,
-      "y": 395
+      "x": 259,
+      "y": 215
      },
      {
       "id": "pad_7",
-      "x": 234,
-      "y": 300
+      "x": 224,
+      "y": 355
      },
      {
       "id": "pad_8",
-      "x": 139,
-      "y": 420
+      "x": 214,
+      "y": 400
      },
      {
       "id": "pad_9",
-      "x": 139,
-      "y": 310
+      "x": 144,
+      "y": 400
      },
      {
       "id": "pad_10",
-      "x": 279,
-      "y": 310
-     },
-     {
-      "id": "pad_11",
-      "x": 104,
-      "y": 390
-     },
-     {
-      "id": "pad_12",
-      "x": 99,
-      "y": 450
+      "x": 259,
+      "y": 275
      }
     ],
     "waves": [
@@ -963,7 +1049,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.5
+        "hpScale": 1.4
        }
       ]
      },
@@ -981,8 +1067,8 @@
         "count": 4,
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 1.73
+        "pathIndex": 1,
+        "hpScale": 1.61
        }
       ]
      },
@@ -1002,15 +1088,15 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.95
+        "hpScale": 1.82
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
         "count": 4,
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 1.95
+        "pathIndex": 1,
+        "hpScale": 1.82
        }
       ]
      },
@@ -1029,8 +1115,8 @@
         "count": 3,
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.17
+        "pathIndex": 1,
+        "hpScale": 2.03
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
@@ -1038,7 +1124,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.17
+        "hpScale": 2.03
        }
       ]
      },
@@ -1058,15 +1144,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.55
+        "hpScale": 2.38
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
         "count": 4,
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 2.55
+        "pathIndex": 1,
+        "hpScale": 2.38
        }
       ]
      },
@@ -1085,8 +1171,8 @@
         "count": 5,
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 3
+        "pathIndex": 1,
+        "hpScale": 2.8
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -1094,7 +1180,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3
+        "hpScale": 2.8
        }
       ]
      },
@@ -1114,15 +1200,15 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.6
+        "hpScale": 3.36
        },
        {
         "enemyId": "ge_nguyen_van_troi_2",
         "count": 4,
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 3.6
+        "pathIndex": 1,
+        "hpScale": 3.36
        }
       ]
      },
@@ -1143,8 +1229,8 @@
         "count": 4,
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 4.2
+        "pathIndex": 1,
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -1152,15 +1238,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
         "count": 5,
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 4.2
+        "pathIndex": 1,
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -1168,7 +1254,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 3.92
        }
       ]
      }
@@ -1329,22 +1415,12 @@
       "padId": "pad_10",
       "defId": "gt_pho_ca_phe_retro",
       "preferredBranch": "B"
-     },
-     {
-      "padId": "pad_11",
-      "defId": "gt_phan_dinh_phung_cafe_coc",
-      "preferredBranch": "A"
-     },
-     {
-      "padId": "pad_12",
-      "defId": "gt_pho_ca_phe_cafe_xua",
-      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.4,
+   "hpMultiplier": 1.3,
    "balance": {
     "randomWinWithExpectedGear": 0.6458333333333334,
     "botWinRate": 1,
@@ -1373,27 +1449,19 @@
        "y": 433
       },
       {
-       "x": 261,
-       "y": 345
-      },
-      {
        "x": 100,
-       "y": 345
-      },
-      {
-       "x": 100,
-       "y": 258
+       "y": 433
       },
       {
        "x": 261,
-       "y": 258
-      },
-      {
-       "x": 261,
-       "y": 170
+       "y": 302
       },
       {
        "x": 100,
+       "y": 302
+      },
+      {
+       "x": 261,
        "y": 170
       },
       {
@@ -1409,58 +1477,53 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 166,
-      "y": 216
-     },
-     {
-      "id": "pad_2",
       "x": 211,
-      "y": 206
-     },
-     {
-      "id": "pad_3",
-      "x": 116,
-      "y": 221
-     },
-     {
-      "id": "pad_4",
-      "x": 166,
-      "y": 386
-     },
-     {
-      "id": "pad_5",
-      "x": 196,
-      "y": 301
-     },
-     {
-      "id": "pad_6",
-      "x": 216,
       "y": 391
      },
      {
-      "id": "pad_7",
-      "x": 246,
-      "y": 296
+      "id": "pad_2",
+      "x": 226,
+      "y": 246
      },
      {
-      "id": "pad_8",
-      "x": 136,
-      "y": 421
+      "id": "pad_3",
+      "x": 156,
+      "y": 341
      },
      {
-      "id": "pad_9",
-      "x": 146,
-      "y": 301
+      "id": "pad_4",
+      "x": 151,
+      "y": 211
      },
      {
-      "id": "pad_10",
-      "x": 111,
+      "id": "pad_5",
+      "x": 256,
       "y": 381
      },
      {
-      "id": "pad_11",
-      "x": 96,
-      "y": 446
+      "id": "pad_6",
+      "x": 266,
+      "y": 216
+     },
+     {
+      "id": "pad_7",
+      "x": 116,
+      "y": 371
+     },
+     {
+      "id": "pad_8",
+      "x": 141,
+      "y": 166
+     },
+     {
+      "id": "pad_9",
+      "x": 106,
+      "y": 196
+     },
+     {
+      "id": "pad_10",
+      "x": 116,
+      "y": 241
      }
     ],
     "waves": [
@@ -1479,7 +1542,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.4
+        "hpScale": 1.3
        }
       ]
      },
@@ -1498,7 +1561,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.61
+        "hpScale": 1.5
        }
       ]
      },
@@ -1518,7 +1581,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.82
+        "hpScale": 1.69
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -1526,7 +1589,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.82
+        "hpScale": 1.69
        }
       ]
      },
@@ -1546,7 +1609,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.03
+        "hpScale": 1.89
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
@@ -1554,7 +1617,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.03
+        "hpScale": 1.89
        }
       ]
      },
@@ -1574,7 +1637,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.38
+        "hpScale": 2.21
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
@@ -1582,7 +1645,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.38
+        "hpScale": 2.21
        }
       ]
      },
@@ -1602,7 +1665,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.8
+        "hpScale": 2.6
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -1610,7 +1673,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.8
+        "hpScale": 2.6
        }
       ]
      },
@@ -1630,7 +1693,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.36
+        "hpScale": 3.12
        },
        {
         "enemyId": "ge_nguyen_van_troi_2",
@@ -1638,7 +1701,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.36
+        "hpScale": 3.12
        }
       ]
      },
@@ -1660,7 +1723,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.92
+        "hpScale": 3.64
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -1668,7 +1731,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.92
+        "hpScale": 3.64
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
@@ -1676,7 +1739,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.92
+        "hpScale": 3.64
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -1684,7 +1747,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.92
+        "hpScale": 3.64
        }
       ]
      }
@@ -1845,19 +1908,14 @@
       "padId": "pad_10",
       "defId": "gt_pho_ca_phe_retro",
       "preferredBranch": "B"
-     },
-     {
-      "padId": "pad_11",
-      "defId": "gt_nguyen_van_troi_kem_bo",
-      "preferredBranch": "A"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 2.2,
+   "hpMultiplier": 2,
    "balance": {
-    "randomWinWithExpectedGear": 0.6041666666666666,
+    "randomWinWithExpectedGear": 0.5833333333333334,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.5750000000000001
@@ -1904,10 +1962,6 @@
        "y": 159
       },
       {
-       "x": 88,
-       "y": 159
-      },
-      {
        "x": 179,
        "y": 159
       },
@@ -1925,58 +1979,58 @@
      },
      {
       "id": "pad_2",
-      "x": 219,
-      "y": 195
-     },
-     {
-      "id": "pad_3",
-      "x": 119,
-      "y": 210
-     },
-     {
-      "id": "pad_4",
       "x": 174,
       "y": 385
      },
      {
-      "id": "pad_5",
+      "id": "pad_3",
+      "x": 219,
+      "y": 195
+     },
+     {
+      "id": "pad_4",
       "x": 184,
       "y": 290
      },
      {
-      "id": "pad_6",
+      "id": "pad_5",
       "x": 219,
       "y": 395
      },
      {
+      "id": "pad_6",
+      "x": 119,
+      "y": 210
+     },
+     {
       "id": "pad_7",
+      "x": 144,
+      "y": 170
+     },
+     {
+      "id": "pad_8",
       "x": 234,
       "y": 290
      },
      {
-      "id": "pad_8",
+      "id": "pad_9",
       "x": 139,
       "y": 420
      },
      {
-      "id": "pad_9",
+      "id": "pad_10",
       "x": 139,
       "y": 300
      },
      {
-      "id": "pad_10",
+      "id": "pad_11",
       "x": 279,
       "y": 300
      },
      {
-      "id": "pad_11",
+      "id": "pad_12",
       "x": 114,
       "y": 380
-     },
-     {
-      "id": "pad_12",
-      "x": 89,
-      "y": 425
      }
     ],
     "waves": [
@@ -1995,7 +2049,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.2
+        "hpScale": 2
        }
       ]
      },
@@ -2014,7 +2068,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.53
+        "hpScale": 2.3
        }
       ]
      },
@@ -2034,7 +2088,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.86
+        "hpScale": 2.6
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
@@ -2042,7 +2096,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.86
+        "hpScale": 2.6
        }
       ]
      },
@@ -2062,7 +2116,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.19
+        "hpScale": 2.9
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -2070,7 +2124,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.19
+        "hpScale": 2.9
        }
       ]
      },
@@ -2090,7 +2144,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.74
+        "hpScale": 3.4
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -2098,7 +2152,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.74
+        "hpScale": 3.4
        }
       ]
      },
@@ -2118,7 +2172,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.4
+        "hpScale": 4
        },
        {
         "enemyId": "ge_nguyen_van_troi_6",
@@ -2126,7 +2180,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.4
+        "hpScale": 4
        }
       ]
      },
@@ -2146,7 +2200,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.28
+        "hpScale": 4.8
        },
        {
         "enemyId": "ge_nguyen_van_troi_1",
@@ -2154,7 +2208,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.28
+        "hpScale": 4.8
        }
       ]
      },
@@ -2176,7 +2230,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.6
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
@@ -2184,7 +2238,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.6
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -2192,7 +2246,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.6
        },
        {
         "enemyId": "ge_nguyen_van_troi_6",
@@ -2200,7 +2254,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.6
        }
       ]
      }
@@ -2371,9 +2425,9 @@
    }
   },
   {
-   "hpMultiplier": 1.5,
+   "hpMultiplier": 1.4,
    "balance": {
-    "randomWinWithExpectedGear": 0.5416666666666666,
+    "randomWinWithExpectedGear": 0.4791666666666667,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.5375000000000001
@@ -2400,27 +2454,19 @@
        "y": 412
       },
       {
-       "x": 246,
-       "y": 330
-      },
-      {
        "x": 115,
-       "y": 330
-      },
-      {
-       "x": 115,
-       "y": 248
+       "y": 412
       },
       {
        "x": 246,
-       "y": 248
-      },
-      {
-       "x": 246,
-       "y": 166
+       "y": 289
       },
       {
        "x": 115,
+       "y": 289
+      },
+      {
+       "x": 246,
        "y": 166
       },
       {
@@ -2436,53 +2482,48 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 151,
-      "y": 212
+      "x": 211,
+      "y": 372
      },
      {
       "id": "pad_2",
-      "x": 196,
-      "y": 207
+      "x": 216,
+      "y": 247
      },
      {
       "id": "pad_3",
-      "x": 216,
-      "y": 287
+      "x": 151,
+      "y": 327
      },
      {
       "id": "pad_4",
-      "x": 146,
-      "y": 367
+      "x": 151,
+      "y": 197
      },
      {
       "id": "pad_5",
-      "x": 106,
-      "y": 207
+      "x": 251,
+      "y": 212
      },
      {
       "id": "pad_6",
-      "x": 191,
-      "y": 367
+      "x": 246,
+      "y": 342
      },
      {
       "id": "pad_7",
-      "x": 171,
-      "y": 287
+      "x": 116,
+      "y": 357
      },
      {
       "id": "pad_8",
-      "x": 141,
-      "y": 412
+      "x": 116,
+      "y": 227
      },
      {
       "id": "pad_9",
-      "x": 106,
-      "y": 387
-     },
-     {
-      "id": "pad_10",
-      "x": 106,
-      "y": 437
+      "x": 126,
+      "y": 157
      }
     ],
     "waves": [
@@ -2501,7 +2542,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.5
+        "hpScale": 1.4
        }
       ]
      },
@@ -2520,7 +2561,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.73
+        "hpScale": 1.61
        }
       ]
      },
@@ -2540,7 +2581,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.95
+        "hpScale": 1.82
        },
        {
         "enemyId": "ge_nguyen_van_troi_2",
@@ -2548,7 +2589,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.95
+        "hpScale": 1.82
        }
       ]
      },
@@ -2567,7 +2608,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.17
+        "hpScale": 2.03
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -2575,7 +2616,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.17
+        "hpScale": 2.03
        }
       ]
      },
@@ -2594,7 +2635,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.55
+        "hpScale": 2.38
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -2602,7 +2643,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.55
+        "hpScale": 2.38
        }
       ]
      },
@@ -2622,7 +2663,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3
+        "hpScale": 2.8
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -2630,7 +2671,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3
+        "hpScale": 2.8
        },
        {
         "enemyId": "ge_nguyen_van_troi_6",
@@ -2638,7 +2679,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3
+        "hpScale": 2.8
        }
       ]
      },
@@ -2659,7 +2700,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.6
+        "hpScale": 3.36
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -2667,7 +2708,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.6
+        "hpScale": 3.36
        },
        {
         "enemyId": "ge_nguyen_van_troi_1",
@@ -2675,7 +2716,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.6
+        "hpScale": 3.36
        }
       ]
      },
@@ -2697,7 +2738,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_nguyen_van_troi_2",
@@ -2705,7 +2746,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -2713,7 +2754,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -2721,7 +2762,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_nguyen_van_troi_6",
@@ -2729,7 +2770,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 3.92
        }
       ]
      }
@@ -2879,21 +2920,16 @@
       "padId": "pad_9",
       "defId": "gt_hoang_dieu_lau_hem",
       "preferredBranch": "A"
-     },
-     {
-      "padId": "pad_10",
-      "defId": "gt_don_bao_cat",
-      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 2.9,
+   "hpMultiplier": 2.7,
    "balance": {
-    "randomWinWithExpectedGear": 0.4791666666666667,
+    "randomWinWithExpectedGear": 0.5416666666666666,
     "botWinRate": 1,
-    "botLivesAvg": 20.333333333333332,
+    "botLivesAvg": 21,
     "target": 0.5
    },
    "stage": {
@@ -2914,31 +2950,77 @@
        "y": 430
       },
       {
-       "x": 248,
+       "x": 102,
        "y": 430
       },
       {
-       "x": 248,
-       "y": 341
+       "x": 102,
+       "y": 307
+      },
+      {
+       "x": 175,
+       "y": 307
+      },
+      {
+       "x": 175,
+       "y": 261
       },
       {
        "x": 102,
-       "y": 341
+       "y": 261
       },
       {
        "x": 102,
-       "y": 253
-      },
-      {
-       "x": 248,
-       "y": 253
+       "y": 164
       },
       {
        "x": 248,
        "y": 164
       },
       {
+       "x": 175,
+       "y": 164
+      },
+      {
+       "x": 175,
+       "y": 138
+      }
+     ],
+     [
+      {
+       "x": 175,
+       "y": 520
+      },
+      {
+       "x": 175,
+       "y": 430
+      },
+      {
+       "x": 248,
+       "y": 430
+      },
+      {
+       "x": 248,
+       "y": 307
+      },
+      {
+       "x": 175,
+       "y": 307
+      },
+      {
+       "x": 175,
+       "y": 261
+      },
+      {
        "x": 102,
+       "y": 261
+      },
+      {
+       "x": 102,
+       "y": 164
+      },
+      {
+       "x": 248,
        "y": 164
       },
       {
@@ -2954,58 +3036,48 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 153,
-      "y": 210
+      "x": 168,
+      "y": 225
      },
      {
       "id": "pad_2",
-      "x": 198,
-      "y": 200
+      "x": 208,
+      "y": 245
      },
      {
       "id": "pad_3",
-      "x": 153,
-      "y": 380
+      "x": 208,
+      "y": 200
      },
      {
       "id": "pad_4",
-      "x": 103,
-      "y": 215
+      "x": 163,
+      "y": 350
      },
      {
       "id": "pad_5",
-      "x": 198,
-      "y": 290
+      "x": 248,
+      "y": 225
      },
      {
       "id": "pad_6",
-      "x": 198,
-      "y": 390
+      "x": 208,
+      "y": 345
      },
      {
       "id": "pad_7",
-      "x": 153,
-      "y": 305
-     },
-     {
-      "id": "pad_8",
-      "x": 243,
-      "y": 300
-     },
-     {
-      "id": "pad_9",
-      "x": 138,
-      "y": 425
-     },
-     {
-      "id": "pad_10",
-      "x": 108,
+      "x": 183,
       "y": 390
      },
      {
-      "id": "pad_11",
-      "x": 93,
-      "y": 435
+      "id": "pad_8",
+      "x": 138,
+      "y": 390
+     },
+     {
+      "id": "pad_9",
+      "x": 248,
+      "y": 270
      }
     ],
     "waves": [
@@ -3024,7 +3096,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.9
+        "hpScale": 2.7
        }
       ]
      },
@@ -3042,8 +3114,8 @@
         "count": 2,
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 3.33
+        "pathIndex": 1,
+        "hpScale": 3.11
        }
       ]
      },
@@ -3063,15 +3135,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.77
+        "hpScale": 3.51
        },
        {
         "enemyId": "ge_nguyen_van_troi_2",
         "count": 2,
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 3.77
+        "pathIndex": 1,
+        "hpScale": 3.51
        }
       ]
      },
@@ -3089,8 +3161,8 @@
         "count": 7,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 4.21
+        "pathIndex": 1,
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -3098,7 +3170,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.21
+        "hpScale": 3.92
        }
       ]
      },
@@ -3117,15 +3189,15 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.93
+        "hpScale": 4.59
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
         "count": 5,
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 4.93
+        "pathIndex": 1,
+        "hpScale": 4.59
        }
       ]
      },
@@ -3144,8 +3216,8 @@
         "count": 8,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 5.8
+        "pathIndex": 1,
+        "hpScale": 5.4
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -3153,15 +3225,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.8
+        "hpScale": 5.4
        },
        {
         "enemyId": "ge_nguyen_van_troi_6",
         "count": 2,
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 5.8
+        "pathIndex": 1,
+        "hpScale": 5.4
        }
       ]
      },
@@ -3182,15 +3254,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 6.96
+        "hpScale": 6.48
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
         "count": 5,
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 6.96
+        "pathIndex": 1,
+        "hpScale": 6.48
        },
        {
         "enemyId": "ge_nguyen_van_troi_1",
@@ -3198,7 +3270,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.96
+        "hpScale": 6.48
        }
       ]
      },
@@ -3219,8 +3291,8 @@
         "count": 9,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 8.12
+        "pathIndex": 1,
+        "hpScale": 7.56
        },
        {
         "enemyId": "ge_nguyen_van_troi_2",
@@ -3228,15 +3300,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 8.12
+        "hpScale": 7.56
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
         "count": 6,
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 8.12
+        "pathIndex": 1,
+        "hpScale": 7.56
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
@@ -3244,15 +3316,15 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 8.12
+        "hpScale": 7.56
        },
        {
         "enemyId": "ge_nguyen_van_troi_6",
         "count": 2,
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 8.12
+        "pathIndex": 1,
+        "hpScale": 7.56
        }
       ]
      }
@@ -3402,24 +3474,14 @@
       "padId": "pad_9",
       "defId": "gt_hoang_dieu_lau_hem",
       "preferredBranch": "A"
-     },
-     {
-      "padId": "pad_10",
-      "defId": "gt_nguyen_van_troi_pho",
-      "preferredBranch": "B"
-     },
-     {
-      "padId": "pad_11",
-      "defId": "gt_nguyen_van_troi_lau_ga",
-      "preferredBranch": "A"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 2,
+   "hpMultiplier": 1.7,
    "balance": {
-    "randomWinWithExpectedGear": 0.5,
+    "randomWinWithExpectedGear": 0.4583333333333333,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.4625
@@ -3446,32 +3508,16 @@
        "y": 447
       },
       {
-       "x": 253,
-       "y": 371
-      },
-      {
        "x": 106,
-       "y": 371
-      },
-      {
-       "x": 106,
-       "y": 294
+       "y": 447
       },
       {
        "x": 253,
        "y": 294
       },
       {
-       "x": 253,
-       "y": 218
-      },
-      {
        "x": 106,
-       "y": 218
-      },
-      {
-       "x": 106,
-       "y": 142
+       "y": 294
       },
       {
        "x": 253,
@@ -3490,63 +3536,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 197,
-      "y": 178
+      "x": 212,
+      "y": 393
      },
      {
       "id": "pad_2",
-      "x": 142,
-      "y": 178
+      "x": 217,
+      "y": 233
      },
      {
       "id": "pad_3",
-      "x": 152,
-      "y": 408
+      "x": 147,
+      "y": 198
      },
      {
       "id": "pad_4",
-      "x": 207,
-      "y": 333
+      "x": 147,
+      "y": 348
      },
      {
       "id": "pad_5",
-      "x": 152,
-      "y": 258
+      "x": 252,
+      "y": 198
      },
      {
       "id": "pad_6",
-      "x": 247,
-      "y": 178
+      "x": 242,
+      "y": 358
      },
      {
       "id": "pad_7",
-      "x": 202,
-      "y": 408
+      "x": 257,
+      "y": 403
      },
      {
       "id": "pad_8",
-      "x": 202,
-      "y": 258
+      "x": 117,
+      "y": 383
      },
      {
       "id": "pad_9",
-      "x": 157,
-      "y": 333
+      "x": 137,
+      "y": 143
      },
      {
       "id": "pad_10",
-      "x": 97,
-      "y": 258
+      "x": 102,
+      "y": 188
      },
      {
       "id": "pad_11",
-      "x": 257,
-      "y": 333
+      "x": 262,
+      "y": 243
      },
      {
       "id": "pad_12",
-      "x": 137,
-      "y": 453
+      "x": 102,
+      "y": 338
      }
     ],
     "waves": [
@@ -3565,7 +3611,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2
+        "hpScale": 1.7
        }
       ]
      },
@@ -3584,7 +3630,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.3
+        "hpScale": 1.95
        }
       ]
      },
@@ -3604,7 +3650,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.6
+        "hpScale": 2.21
        },
        {
         "enemyId": "ge_nguyen_van_troi_2",
@@ -3612,7 +3658,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.6
+        "hpScale": 2.21
        }
       ]
      },
@@ -3631,7 +3677,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.9
+        "hpScale": 2.47
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -3639,7 +3685,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.9
+        "hpScale": 2.47
        }
       ]
      },
@@ -3658,7 +3704,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.4
+        "hpScale": 2.89
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -3666,7 +3712,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.4
+        "hpScale": 2.89
        }
       ]
      },
@@ -3686,7 +3732,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4
+        "hpScale": 3.4
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -3694,7 +3740,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4
+        "hpScale": 3.4
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -3702,7 +3748,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4
+        "hpScale": 3.4
        }
       ]
      },
@@ -3723,7 +3769,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.8
+        "hpScale": 4.08
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
@@ -3731,7 +3777,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.8
+        "hpScale": 4.08
        },
        {
         "enemyId": "ge_nguyen_van_troi_1",
@@ -3739,7 +3785,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.8
+        "hpScale": 4.08
        }
       ]
      },
@@ -3761,7 +3807,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_nguyen_van_troi_2",
@@ -3769,7 +3815,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -3777,7 +3823,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
@@ -3785,7 +3831,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -3793,7 +3839,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 4.76
        }
       ]
      }
@@ -3963,11 +4009,11 @@
    }
   },
   {
-   "hpMultiplier": 2.3,
+   "hpMultiplier": 2.2,
    "balance": {
-    "randomWinWithExpectedGear": 0.375,
+    "randomWinWithExpectedGear": 0.3958333333333333,
     "botWinRate": 1,
-    "botLivesAvg": 21,
+    "botLivesAvg": 20.666666666666668,
     "target": 0.42500000000000004
    },
    "stage": {
@@ -3993,15 +4039,19 @@
       },
       {
        "x": 262,
-       "y": 305
+       "y": 347
       },
       {
        "x": 100,
-       "y": 305
+       "y": 347
       },
       {
        "x": 100,
-       "y": 180
+       "y": 263
+      },
+      {
+       "x": 262,
+       "y": 263
       },
       {
        "x": 262,
@@ -4020,62 +4070,62 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 186,
-      "y": 241
+      "x": 166,
+      "y": 226
      },
      {
       "id": "pad_2",
-      "x": 146,
-      "y": 216
+      "x": 166,
+      "y": 386
      },
      {
       "id": "pad_3",
-      "x": 231,
-      "y": 251
+      "x": 196,
+      "y": 301
      },
      {
       "id": "pad_4",
-      "x": 146,
-      "y": 266
+      "x": 211,
+      "y": 216
      },
      {
       "id": "pad_5",
-      "x": 176,
-      "y": 366
-     },
-     {
-      "id": "pad_6",
       "x": 216,
       "y": 391
      },
      {
+      "id": "pad_6",
+      "x": 121,
+      "y": 216
+     },
+     {
       "id": "pad_7",
-      "x": 266,
-      "y": 221
+      "x": 246,
+      "y": 301
      },
      {
       "id": "pad_8",
-      "x": 216,
-      "y": 341
+      "x": 146,
+      "y": 301
      },
      {
       "id": "pad_9",
-      "x": 146,
-      "y": 401
+      "x": 131,
+      "y": 416
      },
      {
       "id": "pad_10",
-      "x": 131,
-      "y": 351
+      "x": 141,
+      "y": 171
      },
      {
       "id": "pad_11",
-      "x": 141,
-      "y": 451
+      "x": 91,
+      "y": 181
      },
      {
       "id": "pad_12",
-      "x": 101,
+      "x": 96,
       "y": 386
      }
     ],
@@ -4095,7 +4145,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.3
+        "hpScale": 2.2
        }
       ]
      },
@@ -4114,7 +4164,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.64
+        "hpScale": 2.53
        }
       ]
      },
@@ -4134,7 +4184,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.99
+        "hpScale": 2.86
        },
        {
         "enemyId": "ge_nguyen_van_troi_2",
@@ -4142,7 +4192,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.99
+        "hpScale": 2.86
        }
       ]
      },
@@ -4161,7 +4211,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.33
+        "hpScale": 3.19
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -4169,7 +4219,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.33
+        "hpScale": 3.19
        }
       ]
      },
@@ -4188,7 +4238,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.91
+        "hpScale": 3.74
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -4196,7 +4246,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.91
+        "hpScale": 3.74
        }
       ]
      },
@@ -4216,7 +4266,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.6
+        "hpScale": 4.4
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -4224,7 +4274,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.6
+        "hpScale": 4.4
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -4232,7 +4282,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.6
+        "hpScale": 4.4
        }
       ]
      },
@@ -4253,7 +4303,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.52
+        "hpScale": 5.28
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
@@ -4261,7 +4311,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.52
+        "hpScale": 5.28
        },
        {
         "enemyId": "ge_nguyen_van_troi_1",
@@ -4269,7 +4319,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.52
+        "hpScale": 5.28
        }
       ]
      },
@@ -4292,7 +4342,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_nguyen_van_troi_2",
@@ -4300,7 +4350,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -4308,7 +4358,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
@@ -4316,7 +4366,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -4324,7 +4374,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_nguyen_van_troi_6",
@@ -4332,7 +4382,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 6.16
        }
       ]
      }
@@ -4502,11 +4552,11 @@
    }
   },
   {
-   "hpMultiplier": 1.8,
+   "hpMultiplier": 1.9,
    "balance": {
-    "randomWinWithExpectedGear": 0.4166666666666667,
+    "randomWinWithExpectedGear": 0.3333333333333333,
     "botWinRate": 1,
-    "botLivesAvg": 20.666666666666668,
+    "botLivesAvg": 21,
     "target": 0.3875
    },
    "stage": {
@@ -4532,23 +4582,27 @@
       },
       {
        "x": 262,
-       "y": 304
-      },
-      {
-       "x": 95,
-       "y": 304
-      },
-      {
-       "x": 95,
-       "y": 196
-      },
-      {
-       "x": 262,
-       "y": 196
+       "y": 228
       },
       {
        "x": 178,
-       "y": 196
+       "y": 228
+      },
+      {
+       "x": 178,
+       "y": 356
+      },
+      {
+       "x": 95,
+       "y": 356
+      },
+      {
+       "x": 95,
+       "y": 182
+      },
+      {
+       "x": 178,
+       "y": 182
       },
       {
        "x": 178,
@@ -4559,38 +4613,38 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 186,
+      "x": 141,
       "y": 257
      },
      {
       "id": "pad_2",
-      "x": 146,
-      "y": 232
+      "x": 216,
+      "y": 322
      },
      {
       "id": "pad_3",
-      "x": 236,
-      "y": 252
+      "x": 216,
+      "y": 267
      },
      {
       "id": "pad_4",
-      "x": 171,
-      "y": 357
+      "x": 211,
+      "y": 372
      },
      {
       "id": "pad_5",
       "x": 216,
-      "y": 367
+      "y": 192
      },
      {
       "id": "pad_6",
       "x": 141,
-      "y": 392
+      "y": 312
      },
      {
       "id": "pad_7",
-      "x": 126,
-      "y": 342
+      "x": 146,
+      "y": 392
      },
      {
       "id": "pad_8",
@@ -4599,8 +4653,13 @@
      },
      {
       "id": "pad_9",
-      "x": 96,
-      "y": 377
+      "x": 266,
+      "y": 192
+     },
+     {
+      "id": "pad_10",
+      "x": 101,
+      "y": 402
      }
     ],
     "waves": [
@@ -4619,7 +4678,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.8
+        "hpScale": 1.9
        }
       ]
      },
@@ -4638,7 +4697,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.07
+        "hpScale": 2.18
        }
       ]
      },
@@ -4658,7 +4717,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.34
+        "hpScale": 2.47
        },
        {
         "enemyId": "ge_nguyen_van_troi_2",
@@ -4666,7 +4725,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.34
+        "hpScale": 2.47
        }
       ]
      },
@@ -4685,7 +4744,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.61
+        "hpScale": 2.76
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -4693,7 +4752,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.61
+        "hpScale": 2.76
        }
       ]
      },
@@ -4712,7 +4771,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.06
+        "hpScale": 3.23
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -4720,7 +4779,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.06
+        "hpScale": 3.23
        }
       ]
      },
@@ -4740,7 +4799,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.6
+        "hpScale": 3.8
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -4748,7 +4807,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.6
+        "hpScale": 3.8
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -4756,7 +4815,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.6
+        "hpScale": 3.8
        }
       ]
      },
@@ -4777,7 +4836,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.32
+        "hpScale": 4.56
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
@@ -4785,7 +4844,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.32
+        "hpScale": 4.56
        },
        {
         "enemyId": "ge_nguyen_van_troi_1",
@@ -4793,7 +4852,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.32
+        "hpScale": 4.56
        }
       ]
      },
@@ -4816,7 +4875,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 5.32
        },
        {
         "enemyId": "ge_nguyen_van_troi_2",
@@ -4824,7 +4883,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 5.32
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -4832,7 +4891,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 5.32
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
@@ -4840,7 +4899,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 5.32
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
@@ -4848,7 +4907,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 5.32
        },
        {
         "enemyId": "ge_nguyen_van_troi_6",
@@ -4856,7 +4915,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 5.32
        }
       ]
      }
@@ -5002,16 +5061,21 @@
       "padId": "pad_9",
       "defId": "gt_nguyen_van_troi_banh_mi",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_hoang_dieu_chao_gang",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 3,
+   "hpMultiplier": 2.5,
    "balance": {
-    "randomWinWithExpectedGear": 0.3333333333333333,
+    "randomWinWithExpectedGear": 0.375,
     "botWinRate": 1,
-    "botLivesAvg": 20.333333333333332,
+    "botLivesAvg": 20,
     "target": 0.35000000000000003
    },
    "stage": {
@@ -5032,39 +5096,77 @@
        "y": 448
       },
       {
-       "x": 254,
+       "x": 104,
        "y": 448
       },
       {
-       "x": 254,
-       "y": 374
-      },
-      {
        "x": 104,
-       "y": 374
+       "y": 309
       },
       {
-       "x": 104,
-       "y": 299
+       "x": 179,
+       "y": 309
       },
       {
-       "x": 254,
-       "y": 299
+       "x": 179,
+       "y": 263
       },
       {
        "x": 254,
-       "y": 224
+       "y": 263
       },
       {
-       "x": 104,
-       "y": 224
+       "x": 254,
+       "y": 150
       },
       {
        "x": 104,
        "y": 150
       },
       {
+       "x": 179,
+       "y": 150
+      },
+      {
+       "x": 179,
+       "y": 124
+      }
+     ],
+     [
+      {
+       "x": 179,
+       "y": 520
+      },
+      {
+       "x": 179,
+       "y": 448
+      },
+      {
        "x": 254,
+       "y": 448
+      },
+      {
+       "x": 254,
+       "y": 309
+      },
+      {
+       "x": 179,
+       "y": 309
+      },
+      {
+       "x": 179,
+       "y": 263
+      },
+      {
+       "x": 254,
+       "y": 263
+      },
+      {
+       "x": 254,
+       "y": 150
+      },
+      {
+       "x": 104,
        "y": 150
       },
       {
@@ -5080,63 +5182,48 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 205,
-      "y": 186
+      "x": 175,
+      "y": 226
      },
      {
       "id": "pad_2",
-      "x": 155,
-      "y": 186
+      "x": 215,
+      "y": 201
      },
      {
       "id": "pad_3",
-      "x": 155,
-      "y": 411
+      "x": 125,
+      "y": 216
      },
      {
       "id": "pad_4",
-      "x": 205,
-      "y": 336
+      "x": 200,
+      "y": 356
      },
      {
       "id": "pad_5",
-      "x": 155,
-      "y": 261
+      "x": 170,
+      "y": 391
      },
      {
       "id": "pad_6",
-      "x": 255,
-      "y": 186
+      "x": 155,
+      "y": 346
      },
      {
       "id": "pad_7",
-      "x": 205,
-      "y": 411
+      "x": 215,
+      "y": 401
      },
      {
       "id": "pad_8",
-      "x": 155,
-      "y": 336
+      "x": 140,
+      "y": 266
      },
      {
       "id": "pad_9",
-      "x": 205,
-      "y": 261
-     },
-     {
-      "id": "pad_10",
       "x": 95,
-      "y": 261
-     },
-     {
-      "id": "pad_11",
-      "x": 255,
-      "y": 336
-     },
-     {
-      "id": "pad_12",
-      "x": 110,
-      "y": 421
+      "y": 251
      }
     ],
     "waves": [
@@ -5155,7 +5242,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3
+        "hpScale": 2.5
        }
       ]
      },
@@ -5173,8 +5260,8 @@
         "count": 2,
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 3.45
+        "pathIndex": 1,
+        "hpScale": 2.88
        }
       ]
      },
@@ -5194,15 +5281,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.9
+        "hpScale": 3.25
        },
        {
         "enemyId": "ge_nguyen_van_troi_2",
         "count": 2,
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 3.9
+        "pathIndex": 1,
+        "hpScale": 3.25
        }
       ]
      },
@@ -5220,8 +5307,8 @@
         "count": 7,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 4.35
+        "pathIndex": 1,
+        "hpScale": 3.63
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -5229,7 +5316,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.35
+        "hpScale": 3.63
        }
       ]
      },
@@ -5248,15 +5335,15 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.1
+        "hpScale": 4.25
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
         "count": 5,
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 5.1
+        "pathIndex": 1,
+        "hpScale": 4.25
        }
       ]
      },
@@ -5275,8 +5362,8 @@
         "count": 8,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 6
+        "pathIndex": 1,
+        "hpScale": 5
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
@@ -5284,15 +5371,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6
+        "hpScale": 5
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
         "count": 3,
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 6
+        "pathIndex": 1,
+        "hpScale": 5
        }
       ]
      },
@@ -5313,15 +5400,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 7.2
+        "hpScale": 6
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
         "count": 5,
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 7.2
+        "pathIndex": 1,
+        "hpScale": 6
        },
        {
         "enemyId": "ge_nguyen_van_troi_1",
@@ -5329,7 +5416,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 7.2
+        "hpScale": 6
        }
       ]
      },
@@ -5351,8 +5438,8 @@
         "count": 9,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 8.4
+        "pathIndex": 1,
+        "hpScale": 7
        },
        {
         "enemyId": "ge_nguyen_van_troi_2",
@@ -5360,15 +5447,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 8.4
+        "hpScale": 7
        },
        {
         "enemyId": "ge_nguyen_van_troi_3",
         "count": 6,
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 8.4
+        "pathIndex": 1,
+        "hpScale": 7
        },
        {
         "enemyId": "ge_nguyen_van_troi_4",
@@ -5376,15 +5463,15 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 8.4
+        "hpScale": 7
        },
        {
         "enemyId": "ge_nguyen_van_troi_5",
         "count": 3,
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 8.4
+        "pathIndex": 1,
+        "hpScale": 7
        },
        {
         "enemyId": "ge_nguyen_van_troi_6",
@@ -5392,7 +5479,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 8.4
+        "hpScale": 7
        }
       ]
      }
@@ -5538,21 +5625,6 @@
       "padId": "pad_9",
       "defId": "gt_nguyen_van_troi_homestay",
       "preferredBranch": "A"
-     },
-     {
-      "padId": "pad_10",
-      "defId": "gt_tang_bat_ho_thue_xe",
-      "preferredBranch": "B"
-     },
-     {
-      "padId": "pad_11",
-      "defId": "gt_hoang_dieu_khach_san",
-      "preferredBranch": "A"
-     },
-     {
-      "padId": "pad_12",
-      "defId": "gt_don_voi_xit",
-      "preferredBranch": "B"
      }
     ]
    }

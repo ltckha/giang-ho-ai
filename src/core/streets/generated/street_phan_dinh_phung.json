@@ -1,8 +1,8 @@
 {
  "generatedBy": "tools/level-maker/make-street.ts",
- "hpMultiplier": 1.5,
+ "hpMultiplier": 1.6,
  "balance": {
-  "randomWinWithExpectedGear": 0.2708333333333333,
+  "randomWinWithExpectedGear": 0.2916666666666667,
   "botWinRate": 1,
   "botLivesAvg": 16.666666666666668,
   "gearTier": "after_street_1"
@@ -17,118 +17,187 @@
   "paths": [
    [
     {
-     "x": 35,
-     "y": 31
+     "x": 40,
+     "y": 30
     },
     {
-     "x": 68,
-     "y": 32
+     "x": 38,
+     "y": 69
     },
     {
-     "x": 93,
-     "y": 44
+     "x": 65,
+     "y": 67
+    },
+    {
+     "x": 89,
+     "y": 76
+    },
+    {
+     "x": 103,
+     "y": 47
     },
     {
      "x": 133,
-     "y": 68
+     "y": 64
     },
     {
-     "x": 149,
-     "y": 97
+     "x": 142,
+     "y": 82
     },
     {
-     "x": 184,
-     "y": 97
+     "x": 128,
+     "y": 96
     },
     {
-     "x": 192,
-     "y": 101
+     "x": 135,
+     "y": 104
     },
     {
-     "x": 214,
-     "y": 135
+     "x": 147,
+     "y": 108
     },
     {
-     "x": 273,
-     "y": 147
+     "x": 220,
+     "y": 177
     },
     {
-     "x": 282,
-     "y": 155
+     "x": 232,
+     "y": 161
     },
     {
-     "x": 310,
-     "y": 227
+     "x": 235,
+     "y": 137
     },
     {
-     "x": 294,
-     "y": 285
+     "x": 276,
+     "y": 145
+    },
+    {
+     "x": 281,
+     "y": 151
+    },
+    {
+     "x": 309,
+     "y": 229
+    },
+    {
+     "x": 293,
+     "y": 279
+    },
+    {
+     "x": 290,
+     "y": 370
+    },
+    {
+     "x": 260,
+     "y": 368
+    },
+    {
+     "x": 269,
+     "y": 384
+    },
+    {
+     "x": 269,
+     "y": 419
+    },
+    {
+     "x": 278,
+     "y": 462
     },
     {
      "x": 291,
-     "y": 413
+     "y": 490
     },
     {
-     "x": 325,
-     "y": 490
+     "x": 322,
+     "y": 484
+    },
+    {
+     "x": 323,
+     "y": 479
     }
    ]
   ],
   "pads": [
    {
     "id": "pad_1",
-    "x": 114,
-    "y": 114
+    "x": 54,
+    "y": 108
    },
    {
     "id": "pad_2",
-    "x": 222,
-    "y": 66
+    "x": 24,
+    "y": 144
    },
    {
     "id": "pad_3",
-    "x": 162,
-    "y": 42
+    "x": 180,
+    "y": 66
    },
    {
     "id": "pad_4",
-    "x": 174,
-    "y": 150
+    "x": 96,
+    "y": 132
    },
    {
     "id": "pad_5",
-    "x": 234,
-    "y": 186
+    "x": 138,
+    "y": 156
    },
    {
     "id": "pad_6",
-    "x": 282,
-    "y": 102
+    "x": 216,
+    "y": 228
    },
    {
     "id": "pad_7",
-    "x": 54,
-    "y": 90
+    "x": 210,
+    "y": 102
    },
    {
     "id": "pad_8",
-    "x": 258,
-    "y": 246
+    "x": 234,
+    "y": 60
    },
    {
     "id": "pad_9",
-    "x": 330,
-    "y": 162
+    "x": 264,
+    "y": 228
    },
    {
     "id": "pad_10",
-    "x": 330,
-    "y": 378
+    "x": 252,
+    "y": 276
    },
    {
     "id": "pad_11",
     "x": 246,
-    "y": 318
+    "y": 324
+   },
+   {
+    "id": "pad_12",
+    "x": 330,
+    "y": 390
+   },
+   {
+    "id": "pad_13",
+    "x": 222,
+    "y": 390
+   },
+   {
+    "id": "pad_14",
+    "x": 228,
+    "y": 438
+   },
+   {
+    "id": "pad_15",
+    "x": 318,
+    "y": 438
+   },
+   {
+    "id": "pad_16",
+    "x": 168,
+    "y": 192
    }
   ],
   "waves": [
@@ -147,7 +216,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 1.5
+      "hpScale": 1.6
      }
     ]
    },
@@ -166,7 +235,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 1.73
+      "hpScale": 1.84
      }
     ]
    },
@@ -186,7 +255,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 1.95
+      "hpScale": 2.08
      },
      {
       "enemyId": "ge_phan_dinh_phung_p2",
@@ -194,7 +263,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 1.95
+      "hpScale": 2.08
      }
     ]
    },
@@ -214,7 +283,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 2.17
+      "hpScale": 2.32
      },
      {
       "enemyId": "ge_phan_dinh_phung_p3",
@@ -222,7 +291,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 2.17
+      "hpScale": 2.32
      }
     ]
    },
@@ -242,7 +311,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 2.55
+      "hpScale": 2.72
      },
      {
       "enemyId": "ge_phan_dinh_phung_p3",
@@ -250,7 +319,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 2.55
+      "hpScale": 2.72
      }
     ]
    },
@@ -271,7 +340,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 3
+      "hpScale": 3.2
      },
      {
       "enemyId": "ge_phan_dinh_phung_p3",
@@ -279,7 +348,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3
+      "hpScale": 3.2
      },
      {
       "enemyId": "ge_phan_dinh_phung_p5",
@@ -287,7 +356,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3
+      "hpScale": 3.2
      }
     ]
    },
@@ -308,7 +377,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 3.6
+      "hpScale": 3.84
      },
      {
       "enemyId": "ge_phan_dinh_phung_p4",
@@ -316,7 +385,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3.6
+      "hpScale": 3.84
      },
      {
       "enemyId": "ge_phan_dinh_phung_p1",
@@ -324,7 +393,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3.6
+      "hpScale": 3.84
      }
     ]
    },
@@ -345,7 +414,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 4.2
+      "hpScale": 4.48
      },
      {
       "enemyId": "ge_phan_dinh_phung_p4",
@@ -353,7 +422,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 4.2
+      "hpScale": 4.48
      },
      {
       "enemyId": "ge_phan_dinh_phung_p6",
@@ -361,7 +430,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 4.2
+      "hpScale": 4.48
      }
     ]
    },
@@ -382,7 +451,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 4.8
+      "hpScale": 5.12
      },
      {
       "enemyId": "ge_phan_dinh_phung_p5",
@@ -390,7 +459,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 4.8
+      "hpScale": 5.12
      },
      {
       "enemyId": "ge_phan_dinh_phung_p1",
@@ -398,7 +467,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 4.8
+      "hpScale": 5.12
      }
     ]
    },
@@ -419,7 +488,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 5.4
+      "hpScale": 5.76
      },
      {
       "enemyId": "ge_phan_dinh_phung_p6",
@@ -427,7 +496,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 5.4
+      "hpScale": 5.76
      },
      {
       "enemyId": "ge_phan_dinh_phung_p2",
@@ -435,7 +504,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 5.4
+      "hpScale": 5.76
      }
     ]
    },
@@ -456,7 +525,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 6
+      "hpScale": 6.4
      },
      {
       "enemyId": "ge_phan_dinh_phung_p1",
@@ -464,7 +533,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6
+      "hpScale": 6.4
      },
      {
       "enemyId": "ge_phan_dinh_phung_p3",
@@ -472,7 +541,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6
+      "hpScale": 6.4
      }
     ]
    },
@@ -495,7 +564,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 6.45
+      "hpScale": 6.88
      },
      {
       "enemyId": "ge_phan_dinh_phung_p2",
@@ -503,7 +572,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.45
+      "hpScale": 6.88
      },
      {
       "enemyId": "ge_phan_dinh_phung_p3",
@@ -511,7 +580,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.45
+      "hpScale": 6.88
      },
      {
       "enemyId": "ge_phan_dinh_phung_p4",
@@ -519,7 +588,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.45
+      "hpScale": 6.88
      },
      {
       "enemyId": "ge_phan_dinh_phung_p5",
@@ -527,7 +596,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.45
+      "hpScale": 6.88
      },
      {
       "enemyId": "ge_phan_dinh_phung_p6",
@@ -535,7 +604,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.45
+      "hpScale": 6.88
      },
      {
       "enemyId": "ge_phan_dinh_phung_trum",
@@ -543,7 +612,7 @@
       "intervalSec": 1,
       "delayBeforeSec": 3,
       "pathIndex": 0,
-      "hpScale": 0.9
+      "hpScale": 0.96
      }
     ]
    }
@@ -643,27 +712,47 @@
   "maxShopTowers": 2,
   "botPlan": [
    {
+    "padId": "pad_7",
+    "defId": "gt_don_kep_rac",
+    "preferredBranch": "A"
+   },
+   {
+    "padId": "pad_5",
+    "defId": "gt_don_choi_tre",
+    "preferredBranch": "B"
+   },
+   {
+    "padId": "pad_4",
+    "defId": "gt_don_den_duong",
+    "preferredBranch": "A"
+   },
+   {
+    "padId": "pad_3",
+    "defId": "gt_phan_dinh_phung_tiem_toc",
+    "preferredBranch": "B"
+   },
+   {
     "padId": "pad_1",
     "defId": "gt_don_kep_rac",
     "preferredBranch": "A"
    },
    {
-    "padId": "pad_2",
+    "padId": "pad_8",
     "defId": "gt_don_choi_tre",
     "preferredBranch": "B"
    },
    {
-    "padId": "pad_3",
-    "defId": "gt_don_den_duong",
+    "padId": "pad_12",
+    "defId": "gt_don_voi_xit",
     "preferredBranch": "A"
    },
    {
-    "padId": "pad_4",
+    "padId": "pad_15",
     "defId": "gt_phan_dinh_phung_tiem_toc",
     "preferredBranch": "B"
    },
    {
-    "padId": "pad_5",
+    "padId": "pad_14",
     "defId": "gt_don_kep_rac",
     "preferredBranch": "A"
    },
@@ -673,22 +762,22 @@
     "preferredBranch": "B"
    },
    {
-    "padId": "pad_7",
+    "padId": "pad_9",
     "defId": "gt_don_voi_xit",
     "preferredBranch": "A"
    },
    {
-    "padId": "pad_8",
+    "padId": "pad_16",
     "defId": "gt_phan_dinh_phung_tiem_toc",
     "preferredBranch": "B"
    },
    {
-    "padId": "pad_9",
+    "padId": "pad_10",
     "defId": "gt_don_kep_rac",
     "preferredBranch": "A"
    },
    {
-    "padId": "pad_10",
+    "padId": "pad_13",
     "defId": "gt_don_choi_tre",
     "preferredBranch": "B"
    },
@@ -696,16 +785,21 @@
     "padId": "pad_11",
     "defId": "gt_don_voi_xit",
     "preferredBranch": "A"
+   },
+   {
+    "padId": "pad_2",
+    "defId": "gt_phan_dinh_phung_tiem_toc",
+    "preferredBranch": "B"
    }
   ]
  },
  "shops": [
   {
-   "hpMultiplier": 1.8,
+   "hpMultiplier": 1.7,
    "balance": {
-    "randomWinWithExpectedGear": 0.625,
+    "randomWinWithExpectedGear": 0.6666666666666666,
     "botWinRate": 1,
-    "botLivesAvg": 20.666666666666668,
+    "botLivesAvg": 21,
     "target": 0.65
    },
    "stage": {
@@ -731,11 +825,65 @@
       },
       {
        "x": 94,
-       "y": 293
+       "y": 303
+      },
+      {
+       "x": 179,
+       "y": 303
+      },
+      {
+       "x": 179,
+       "y": 257
       },
       {
        "x": 265,
-       "y": 293
+       "y": 257
+      },
+      {
+       "x": 265,
+       "y": 183
+      },
+      {
+       "x": 94,
+       "y": 183
+      },
+      {
+       "x": 179,
+       "y": 183
+      },
+      {
+       "x": 179,
+       "y": 157
+      }
+     ],
+     [
+      {
+       "x": 179,
+       "y": 520
+      },
+      {
+       "x": 179,
+       "y": 403
+      },
+      {
+       "x": 265,
+       "y": 403
+      },
+      {
+       "x": 265,
+       "y": 303
+      },
+      {
+       "x": 179,
+       "y": 303
+      },
+      {
+       "x": 179,
+       "y": 257
+      },
+      {
+       "x": 265,
+       "y": 257
       },
       {
        "x": 265,
@@ -758,18 +906,18 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 175,
-      "y": 244
+      "x": 165,
+      "y": 219
      },
      {
       "id": "pad_2",
-      "x": 215,
+      "x": 210,
       "y": 219
      },
      {
       "id": "pad_3",
-      "x": 130,
-      "y": 254
+      "x": 140,
+      "y": 259
      },
      {
       "id": "pad_4",
@@ -778,38 +926,23 @@
      },
      {
       "id": "pad_5",
-      "x": 100,
+      "x": 120,
       "y": 219
      },
      {
       "id": "pad_6",
-      "x": 140,
-      "y": 354
+      "x": 225,
+      "y": 359
      },
      {
       "id": "pad_7",
-      "x": 210,
-      "y": 384
+      "x": 140,
+      "y": 344
      },
      {
       "id": "pad_8",
-      "x": 230,
-      "y": 329
-     },
-     {
-      "id": "pad_9",
-      "x": 220,
-      "y": 429
-     },
-     {
-      "id": "pad_10",
-      "x": 255,
-      "y": 369
-     },
-     {
-      "id": "pad_11",
-      "x": 265,
-      "y": 419
+      "x": 95,
+      "y": 254
      }
     ],
     "waves": [
@@ -828,7 +961,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.8
+        "hpScale": 1.7
        }
       ]
      },
@@ -846,8 +979,8 @@
         "count": 4,
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.07
+        "pathIndex": 1,
+        "hpScale": 1.95
        }
       ]
      },
@@ -867,15 +1000,15 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.34
+        "hpScale": 2.21
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
         "count": 4,
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 2.34
+        "pathIndex": 1,
+        "hpScale": 2.21
        }
       ]
      },
@@ -894,8 +1027,8 @@
         "count": 3,
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.61
+        "pathIndex": 1,
+        "hpScale": 2.47
        },
        {
         "enemyId": "ge_phan_dinh_phung_4",
@@ -903,7 +1036,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.61
+        "hpScale": 2.47
        }
       ]
      },
@@ -923,15 +1056,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.06
+        "hpScale": 2.89
        },
        {
         "enemyId": "ge_phan_dinh_phung_4",
         "count": 4,
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 3.06
+        "pathIndex": 1,
+        "hpScale": 2.89
        }
       ]
      },
@@ -950,8 +1083,8 @@
         "count": 5,
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 3.6
+        "pathIndex": 1,
+        "hpScale": 3.4
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -959,7 +1092,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.6
+        "hpScale": 3.4
        }
       ]
      },
@@ -979,15 +1112,15 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.32
+        "hpScale": 4.08
        },
        {
         "enemyId": "ge_phan_dinh_phung_2",
         "count": 4,
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 4.32
+        "pathIndex": 1,
+        "hpScale": 4.08
        }
       ]
      },
@@ -1008,8 +1141,8 @@
         "count": 4,
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 5.04
+        "pathIndex": 1,
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -1017,15 +1150,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_phan_dinh_phung_4",
         "count": 5,
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 5.04
+        "pathIndex": 1,
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -1033,7 +1166,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 4.76
        }
       ]
      }
@@ -1161,29 +1294,14 @@
       "padId": "pad_8",
       "defId": "gt_don_bao_cat",
       "preferredBranch": "B"
-     },
-     {
-      "padId": "pad_9",
-      "defId": "gt_don_kep_rac",
-      "preferredBranch": "A"
-     },
-     {
-      "padId": "pad_10",
-      "defId": "gt_don_choi_tre",
-      "preferredBranch": "B"
-     },
-     {
-      "padId": "pad_11",
-      "defId": "gt_don_voi_xit",
-      "preferredBranch": "A"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.6,
+   "hpMultiplier": 1.4,
    "balance": {
-    "randomWinWithExpectedGear": 0.625,
+    "randomWinWithExpectedGear": 0.5625,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.6071428571428572
@@ -1206,28 +1324,20 @@
        "y": 418
       },
       {
-       "x": 116,
+       "x": 244,
        "y": 418
       },
       {
        "x": 116,
-       "y": 332
+       "y": 418
       },
       {
        "x": 244,
-       "y": 332
-      },
-      {
-       "x": 244,
-       "y": 245
+       "y": 288
       },
       {
        "x": 116,
-       "y": 245
-      },
-      {
-       "x": 116,
-       "y": 159
+       "y": 288
       },
       {
        "x": 244,
@@ -1246,48 +1356,53 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 202,
-      "y": 205
-     },
-     {
-      "id": "pad_2",
-      "x": 157,
-      "y": 205
-     },
-     {
-      "id": "pad_3",
-      "x": 147,
-      "y": 290
-     },
-     {
-      "id": "pad_4",
       "x": 212,
       "y": 375
      },
      {
+      "id": "pad_2",
+      "x": 222,
+      "y": 235
+     },
+     {
+      "id": "pad_3",
+      "x": 147,
+      "y": 335
+     },
+     {
+      "id": "pad_4",
+      "x": 147,
+      "y": 205
+     },
+     {
       "id": "pad_5",
-      "x": 247,
+      "x": 252,
       "y": 205
      },
      {
       "id": "pad_6",
-      "x": 167,
-      "y": 370
+      "x": 242,
+      "y": 345
      },
      {
       "id": "pad_7",
-      "x": 192,
-      "y": 290
+      "x": 117,
+      "y": 365
      },
      {
       "id": "pad_8",
-      "x": 217,
-      "y": 420
+      "x": 137,
+      "y": 155
      },
      {
       "id": "pad_9",
-      "x": 252,
-      "y": 390
+      "x": 107,
+      "y": 190
+     },
+     {
+      "id": "pad_10",
+      "x": 117,
+      "y": 235
      }
     ],
     "waves": [
@@ -1306,7 +1421,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.6
+        "hpScale": 1.4
        }
       ]
      },
@@ -1325,7 +1440,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.84
+        "hpScale": 1.61
        }
       ]
      },
@@ -1345,7 +1460,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.08
+        "hpScale": 1.82
        },
        {
         "enemyId": "ge_phan_dinh_phung_4",
@@ -1353,7 +1468,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.08
+        "hpScale": 1.82
        }
       ]
      },
@@ -1373,7 +1488,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.32
+        "hpScale": 2.03
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -1381,7 +1496,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.32
+        "hpScale": 2.03
        }
       ]
      },
@@ -1401,7 +1516,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.72
+        "hpScale": 2.38
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -1409,7 +1524,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.72
+        "hpScale": 2.38
        }
       ]
      },
@@ -1429,7 +1544,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.2
+        "hpScale": 2.8
        },
        {
         "enemyId": "ge_phan_dinh_phung_6",
@@ -1437,7 +1552,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.2
+        "hpScale": 2.8
        }
       ]
      },
@@ -1457,7 +1572,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.84
+        "hpScale": 3.36
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -1465,7 +1580,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.84
+        "hpScale": 3.36
        }
       ]
      },
@@ -1486,7 +1601,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_phan_dinh_phung_4",
@@ -1494,7 +1609,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -1502,7 +1617,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_phan_dinh_phung_6",
@@ -1510,7 +1625,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 3.92
        }
       ]
      }
@@ -1643,14 +1758,19 @@
       "padId": "pad_9",
       "defId": "gt_don_voi_xit",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_don_bao_cat",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.6,
+   "hpMultiplier": 1.4,
    "balance": {
-    "randomWinWithExpectedGear": 0.6041666666666666,
+    "randomWinWithExpectedGear": 0.5208333333333334,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.5642857142857143
@@ -1705,10 +1825,6 @@
        "y": 124
       },
       {
-       "x": 271,
-       "y": 124
-      },
-      {
        "x": 179,
        "y": 124
       },
@@ -1726,38 +1842,38 @@
      },
      {
       "id": "pad_2",
-      "x": 244,
-      "y": 165
-     },
-     {
-      "id": "pad_3",
-      "x": 134,
-      "y": 160
-     },
-     {
-      "id": "pad_4",
       "x": 169,
       "y": 395
      },
      {
-      "id": "pad_5",
+      "id": "pad_3",
       "x": 169,
       "y": 240
      },
      {
-      "id": "pad_6",
+      "id": "pad_4",
       "x": 189,
       "y": 315
      },
      {
-      "id": "pad_7",
+      "id": "pad_5",
+      "x": 134,
+      "y": 160
+     },
+     {
+      "id": "pad_6",
       "x": 219,
       "y": 395
      },
      {
-      "id": "pad_8",
+      "id": "pad_7",
       "x": 244,
       "y": 315
+     },
+     {
+      "id": "pad_8",
+      "x": 244,
+      "y": 165
      },
      {
       "id": "pad_9",
@@ -1772,12 +1888,12 @@
      {
       "id": "pad_11",
       "x": 219,
-      "y": 240
+      "y": 125
      },
      {
       "id": "pad_12",
-      "x": 134,
-      "y": 315
+      "x": 219,
+      "y": 240
      }
     ],
     "waves": [
@@ -1796,7 +1912,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.6
+        "hpScale": 1.4
        }
       ]
      },
@@ -1815,7 +1931,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.84
+        "hpScale": 1.61
        }
       ]
      },
@@ -1835,7 +1951,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.08
+        "hpScale": 1.82
        },
        {
         "enemyId": "ge_phan_dinh_phung_4",
@@ -1843,7 +1959,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.08
+        "hpScale": 1.82
        }
       ]
      },
@@ -1863,7 +1979,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.32
+        "hpScale": 2.03
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -1871,7 +1987,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.32
+        "hpScale": 2.03
        }
       ]
      },
@@ -1891,7 +2007,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.72
+        "hpScale": 2.38
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -1899,7 +2015,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.72
+        "hpScale": 2.38
        }
       ]
      },
@@ -1919,7 +2035,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.2
+        "hpScale": 2.8
        },
        {
         "enemyId": "ge_phan_dinh_phung_6",
@@ -1927,7 +2043,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.2
+        "hpScale": 2.8
        }
       ]
      },
@@ -1947,7 +2063,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.84
+        "hpScale": 3.36
        },
        {
         "enemyId": "ge_phan_dinh_phung_2",
@@ -1955,7 +2071,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.84
+        "hpScale": 3.36
        }
       ]
      },
@@ -1977,7 +2093,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_phan_dinh_phung_4",
@@ -1985,7 +2101,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -1993,7 +2109,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_phan_dinh_phung_6",
@@ -2001,7 +2117,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 3.92
        }
       ]
      }
@@ -2154,9 +2270,9 @@
    }
   },
   {
-   "hpMultiplier": 2.2,
+   "hpMultiplier": 2,
    "balance": {
-    "randomWinWithExpectedGear": 0.4791666666666667,
+    "randomWinWithExpectedGear": 0.5833333333333334,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.5214285714285715
@@ -2179,31 +2295,77 @@
        "y": 465
       },
       {
-       "x": 250,
+       "x": 108,
        "y": 465
       },
       {
-       "x": 250,
-       "y": 367
+       "x": 108,
+       "y": 328
+      },
+      {
+       "x": 179,
+       "y": 328
+      },
+      {
+       "x": 179,
+       "y": 282
       },
       {
        "x": 108,
-       "y": 367
+       "y": 282
       },
       {
        "x": 108,
-       "y": 270
-      },
-      {
-       "x": 250,
-       "y": 270
+       "y": 172
       },
       {
        "x": 250,
        "y": 172
       },
       {
+       "x": 179,
+       "y": 172
+      },
+      {
+       "x": 179,
+       "y": 146
+      }
+     ],
+     [
+      {
+       "x": 179,
+       "y": 520
+      },
+      {
+       "x": 179,
+       "y": 465
+      },
+      {
+       "x": 250,
+       "y": 465
+      },
+      {
+       "x": 250,
+       "y": 328
+      },
+      {
+       "x": 179,
+       "y": 328
+      },
+      {
+       "x": 179,
+       "y": 282
+      },
+      {
        "x": 108,
+       "y": 282
+      },
+      {
+       "x": 108,
+       "y": 172
+      },
+      {
+       "x": 250,
        "y": 172
       },
       {
@@ -2219,58 +2381,48 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 159,
-      "y": 233
+      "x": 174,
+      "y": 243
      },
      {
       "id": "pad_2",
-      "x": 204,
-      "y": 218
+      "x": 144,
+      "y": 208
      },
      {
       "id": "pad_3",
-      "x": 154,
-      "y": 413
+      "x": 214,
+      "y": 268
      },
      {
       "id": "pad_4",
-      "x": 114,
-      "y": 223
+      "x": 204,
+      "y": 208
      },
      {
       "id": "pad_5",
-      "x": 204,
-      "y": 318
+      "x": 164,
+      "y": 373
      },
      {
       "id": "pad_6",
-      "x": 199,
-      "y": 403
+      "x": 244,
+      "y": 233
      },
      {
       "id": "pad_7",
-      "x": 159,
-      "y": 308
+      "x": 194,
+      "y": 408
      },
      {
       "id": "pad_8",
-      "x": 129,
-      "y": 453
+      "x": 149,
+      "y": 418
      },
      {
       "id": "pad_9",
-      "x": 249,
-      "y": 308
-     },
-     {
-      "id": "pad_10",
-      "x": 109,
-      "y": 403
-     },
-     {
-      "id": "pad_11",
-      "x": 104,
-      "y": 493
+      "x": 259,
+      "y": 278
      }
     ],
     "waves": [
@@ -2289,7 +2441,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.2
+        "hpScale": 2
        }
       ]
      },
@@ -2307,8 +2459,8 @@
         "count": 2,
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.53
+        "pathIndex": 1,
+        "hpScale": 2.3
        }
       ]
      },
@@ -2328,15 +2480,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.86
+        "hpScale": 2.6
        },
        {
         "enemyId": "ge_phan_dinh_phung_2",
         "count": 2,
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 2.86
+        "pathIndex": 1,
+        "hpScale": 2.6
        }
       ]
      },
@@ -2355,8 +2507,8 @@
         "count": 7,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 3.19
+        "pathIndex": 1,
+        "hpScale": 2.9
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -2364,7 +2516,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.19
+        "hpScale": 2.9
        }
       ]
      },
@@ -2384,15 +2536,15 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.74
+        "hpScale": 3.4
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
         "count": 5,
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 3.74
+        "pathIndex": 1,
+        "hpScale": 3.4
        }
       ]
      },
@@ -2411,8 +2563,8 @@
         "count": 8,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 4.4
+        "pathIndex": 1,
+        "hpScale": 4
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -2420,15 +2572,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.4
+        "hpScale": 4
        },
        {
         "enemyId": "ge_phan_dinh_phung_6",
         "count": 2,
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 4.4
+        "pathIndex": 1,
+        "hpScale": 4
        }
       ]
      },
@@ -2449,15 +2601,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.28
+        "hpScale": 4.8
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
         "count": 3,
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 5.28
+        "pathIndex": 1,
+        "hpScale": 4.8
        },
        {
         "enemyId": "ge_phan_dinh_phung_1",
@@ -2465,7 +2617,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.28
+        "hpScale": 4.8
        }
       ]
      },
@@ -2486,8 +2638,8 @@
         "count": 9,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 6.16
+        "pathIndex": 1,
+        "hpScale": 5.6
        },
        {
         "enemyId": "ge_phan_dinh_phung_2",
@@ -2495,15 +2647,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.6
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
         "count": 6,
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 6.16
+        "pathIndex": 1,
+        "hpScale": 5.6
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -2511,15 +2663,15 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.6
        },
        {
         "enemyId": "ge_phan_dinh_phung_6",
         "count": 2,
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 6.16
+        "pathIndex": 1,
+        "hpScale": 5.6
        }
       ]
      }
@@ -2652,26 +2804,16 @@
       "padId": "pad_9",
       "defId": "gt_don_voi_xit",
       "preferredBranch": "A"
-     },
-     {
-      "padId": "pad_10",
-      "defId": "gt_don_bao_cat",
-      "preferredBranch": "B"
-     },
-     {
-      "padId": "pad_11",
-      "defId": "gt_phan_dinh_phung_studio",
-      "preferredBranch": "A"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 2,
+   "hpMultiplier": 1.7,
    "balance": {
-    "randomWinWithExpectedGear": 0.3958333333333333,
+    "randomWinWithExpectedGear": 0.375,
     "botWinRate": 1,
-    "botLivesAvg": 19,
+    "botLivesAvg": 21,
     "target": 0.4785714285714286
    },
    "stage": {
@@ -2697,23 +2839,11 @@
       },
       {
        "x": 246,
-       "y": 330
+       "y": 289
       },
       {
        "x": 115,
-       "y": 330
-      },
-      {
-       "x": 115,
-       "y": 248
-      },
-      {
-       "x": 246,
-       "y": 248
-      },
-      {
-       "x": 246,
-       "y": 166
+       "y": 289
       },
       {
        "x": 115,
@@ -2732,53 +2862,58 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 151,
-      "y": 212
+      "x": 186,
+      "y": 247
      },
      {
       "id": "pad_2",
-      "x": 196,
-      "y": 207
+      "x": 166,
+      "y": 202
      },
      {
       "id": "pad_3",
-      "x": 216,
-      "y": 287
+      "x": 166,
+      "y": 337
      },
      {
       "id": "pad_4",
-      "x": 146,
-      "y": 367
+      "x": 216,
+      "y": 212
      },
      {
       "id": "pad_5",
-      "x": 106,
-      "y": 207
+      "x": 196,
+      "y": 372
      },
      {
       "id": "pad_6",
-      "x": 191,
-      "y": 367
+      "x": 151,
+      "y": 382
      },
      {
       "id": "pad_7",
-      "x": 171,
-      "y": 287
+      "x": 216,
+      "y": 162
      },
      {
       "id": "pad_8",
       "x": 141,
-      "y": 412
+      "y": 427
      },
      {
       "id": "pad_9",
-      "x": 106,
-      "y": 387
+      "x": 121,
+      "y": 347
      },
      {
       "id": "pad_10",
+      "x": 251,
+      "y": 242
+     },
+     {
+      "id": "pad_11",
       "x": 106,
-      "y": 437
+      "y": 392
      }
     ],
     "waves": [
@@ -2797,7 +2932,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2
+        "hpScale": 1.7
        }
       ]
      },
@@ -2816,7 +2951,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.3
+        "hpScale": 1.95
        }
       ]
      },
@@ -2836,7 +2971,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.6
+        "hpScale": 2.21
        },
        {
         "enemyId": "ge_phan_dinh_phung_2",
@@ -2844,7 +2979,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.6
+        "hpScale": 2.21
        }
       ]
      },
@@ -2864,7 +2999,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.9
+        "hpScale": 2.47
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -2872,7 +3007,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.9
+        "hpScale": 2.47
        }
       ]
      },
@@ -2892,7 +3027,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.4
+        "hpScale": 2.89
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -2900,7 +3035,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.4
+        "hpScale": 2.89
        }
       ]
      },
@@ -2920,7 +3055,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4
+        "hpScale": 3.4
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -2928,7 +3063,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4
+        "hpScale": 3.4
        },
        {
         "enemyId": "ge_phan_dinh_phung_6",
@@ -2936,7 +3071,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4
+        "hpScale": 3.4
        }
       ]
      },
@@ -2957,7 +3092,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.8
+        "hpScale": 4.08
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -2965,7 +3100,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.8
+        "hpScale": 4.08
        },
        {
         "enemyId": "ge_phan_dinh_phung_1",
@@ -2973,7 +3108,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.8
+        "hpScale": 4.08
        }
       ]
      },
@@ -2995,7 +3130,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_phan_dinh_phung_2",
@@ -3003,7 +3138,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -3011,7 +3146,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -3019,7 +3154,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_phan_dinh_phung_6",
@@ -3027,7 +3162,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 4.76
        }
       ]
      }
@@ -3176,16 +3311,21 @@
       "padId": "pad_10",
       "defId": "gt_nguyen_van_troi_pho",
       "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_phan_dinh_phung_pho",
+      "preferredBranch": "A"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 2.8,
+   "hpMultiplier": 2.4,
    "balance": {
-    "randomWinWithExpectedGear": 0.4166666666666667,
+    "randomWinWithExpectedGear": 0.3958333333333333,
     "botWinRate": 1,
-    "botLivesAvg": 19,
+    "botLivesAvg": 18,
     "target": 0.4357142857142857
    },
    "stage": {
@@ -3206,28 +3346,20 @@
        "y": 439
       },
       {
-       "x": 88,
+       "x": 271,
        "y": 439
       },
       {
        "x": 88,
-       "y": 348
+       "y": 439
       },
       {
        "x": 271,
-       "y": 348
-      },
-      {
-       "x": 271,
-       "y": 258
+       "y": 303
       },
       {
        "x": 88,
-       "y": 258
-      },
-      {
-       "x": 88,
-       "y": 167
+       "y": 303
       },
       {
        "x": 271,
@@ -3246,63 +3378,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 184,
-      "y": 218
+      "x": 204,
+      "y": 398
      },
      {
       "id": "pad_2",
-      "x": 139,
-      "y": 208
+      "x": 219,
+      "y": 253
      },
      {
       "id": "pad_3",
-      "x": 234,
-      "y": 218
+      "x": 149,
+      "y": 348
      },
      {
       "id": "pad_4",
-      "x": 184,
+      "x": 249,
       "y": 388
      },
      {
       "id": "pad_5",
-      "x": 174,
-      "y": 298
-     },
-     {
-      "id": "pad_6",
-      "x": 139,
-      "y": 398
-     },
-     {
-      "id": "pad_7",
-      "x": 279,
+      "x": 159,
       "y": 203
      },
      {
-      "id": "pad_8",
+      "id": "pad_6",
+      "x": 259,
+      "y": 223
+     },
+     {
+      "id": "pad_7",
       "x": 119,
-      "y": 298
+      "y": 228
+     },
+     {
+      "id": "pad_8",
+      "x": 109,
+      "y": 378
      },
      {
       "id": "pad_9",
-      "x": 214,
-      "y": 423
+      "x": 134,
+      "y": 158
      },
      {
       "id": "pad_10",
-      "x": 224,
-      "y": 303
+      "x": 274,
+      "y": 348
      },
      {
       "id": "pad_11",
-      "x": 244,
-      "y": 388
+      "x": 94,
+      "y": 188
      },
      {
       "id": "pad_12",
-      "x": 259,
-      "y": 438
+      "x": 79,
+      "y": 343
      }
     ],
     "waves": [
@@ -3321,7 +3453,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.8
+        "hpScale": 2.4
        }
       ]
      },
@@ -3340,7 +3472,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.22
+        "hpScale": 2.76
        }
       ]
      },
@@ -3360,7 +3492,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.64
+        "hpScale": 3.12
        },
        {
         "enemyId": "ge_phan_dinh_phung_2",
@@ -3368,7 +3500,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.64
+        "hpScale": 3.12
        }
       ]
      },
@@ -3388,7 +3520,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.06
+        "hpScale": 3.48
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -3396,7 +3528,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.06
+        "hpScale": 3.48
        }
       ]
      },
@@ -3416,7 +3548,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 4.08
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -3424,7 +3556,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 4.08
        }
       ]
      },
@@ -3445,7 +3577,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 4.8
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -3453,7 +3585,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 4.8
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -3461,7 +3593,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 4.8
        }
       ]
      },
@@ -3482,7 +3614,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 6.72
+        "hpScale": 5.76
        },
        {
         "enemyId": "ge_phan_dinh_phung_4",
@@ -3490,7 +3622,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.72
+        "hpScale": 5.76
        },
        {
         "enemyId": "ge_phan_dinh_phung_1",
@@ -3498,7 +3630,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.72
+        "hpScale": 5.76
        }
       ]
      },
@@ -3521,7 +3653,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 7.84
+        "hpScale": 6.72
        },
        {
         "enemyId": "ge_phan_dinh_phung_2",
@@ -3529,7 +3661,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 7.84
+        "hpScale": 6.72
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -3537,7 +3669,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 7.84
+        "hpScale": 6.72
        },
        {
         "enemyId": "ge_phan_dinh_phung_4",
@@ -3545,7 +3677,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 7.84
+        "hpScale": 6.72
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -3553,7 +3685,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 7.84
+        "hpScale": 6.72
        }
       ]
      }
@@ -3706,11 +3838,11 @@
    }
   },
   {
-   "hpMultiplier": 2.3,
+   "hpMultiplier": 2.1,
    "balance": {
-    "randomWinWithExpectedGear": 0.4166666666666667,
+    "randomWinWithExpectedGear": 0.375,
     "botWinRate": 1,
-    "botLivesAvg": 21,
+    "botLivesAvg": 17,
     "target": 0.3928571428571429
    },
    "stage": {
@@ -3755,10 +3887,6 @@
        "y": 143
       },
       {
-       "x": 88,
-       "y": 143
-      },
-      {
        "x": 179,
        "y": 143
       },
@@ -3776,28 +3904,28 @@
      },
      {
       "id": "pad_2",
-      "x": 219,
-      "y": 179
-     },
-     {
-      "id": "pad_3",
-      "x": 119,
-      "y": 194
-     },
-     {
-      "id": "pad_4",
       "x": 179,
       "y": 379
      },
      {
-      "id": "pad_5",
+      "id": "pad_3",
+      "x": 219,
+      "y": 184
+     },
+     {
+      "id": "pad_4",
       "x": 224,
       "y": 399
      },
      {
-      "id": "pad_6",
+      "id": "pad_5",
       "x": 179,
       "y": 279
+     },
+     {
+      "id": "pad_6",
+      "x": 119,
+      "y": 194
      },
      {
       "id": "pad_7",
@@ -3811,23 +3939,23 @@
      },
      {
       "id": "pad_9",
+      "x": 144,
+      "y": 154
+     },
+     {
+      "id": "pad_10",
       "x": 134,
       "y": 294
      },
      {
-      "id": "pad_10",
+      "id": "pad_11",
       "x": 279,
       "y": 299
      },
      {
-      "id": "pad_11",
+      "id": "pad_12",
       "x": 129,
       "y": 374
-     },
-     {
-      "id": "pad_12",
-      "x": 94,
-      "y": 404
      }
     ],
     "waves": [
@@ -3846,7 +3974,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.3
+        "hpScale": 2.1
        }
       ]
      },
@@ -3865,7 +3993,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.64
+        "hpScale": 2.42
        }
       ]
      },
@@ -3885,7 +4013,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.99
+        "hpScale": 2.73
        },
        {
         "enemyId": "ge_phan_dinh_phung_2",
@@ -3893,7 +4021,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.99
+        "hpScale": 2.73
        }
       ]
      },
@@ -3913,7 +4041,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.33
+        "hpScale": 3.05
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -3921,7 +4049,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.33
+        "hpScale": 3.05
        }
       ]
      },
@@ -3941,7 +4069,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.91
+        "hpScale": 3.57
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -3949,7 +4077,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.91
+        "hpScale": 3.57
        }
       ]
      },
@@ -3970,7 +4098,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.6
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -3978,7 +4106,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.6
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -3986,7 +4114,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.6
+        "hpScale": 4.2
        }
       ]
      },
@@ -4007,7 +4135,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.52
+        "hpScale": 5.04
        },
        {
         "enemyId": "ge_phan_dinh_phung_4",
@@ -4015,7 +4143,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.52
+        "hpScale": 5.04
        },
        {
         "enemyId": "ge_phan_dinh_phung_1",
@@ -4023,7 +4151,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.52
+        "hpScale": 5.04
        }
       ]
      },
@@ -4046,7 +4174,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 5.88
        },
        {
         "enemyId": "ge_phan_dinh_phung_2",
@@ -4054,7 +4182,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 5.88
        },
        {
         "enemyId": "ge_phan_dinh_phung_3",
@@ -4062,7 +4190,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 5.88
        },
        {
         "enemyId": "ge_phan_dinh_phung_4",
@@ -4070,7 +4198,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 5.88
        },
        {
         "enemyId": "ge_phan_dinh_phung_5",
@@ -4078,7 +4206,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 5.88
        },
        {
         "enemyId": "ge_phan_dinh_phung_6",
@@ -4086,7 +4214,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 5.88
        }
       ]
      }
@@ -4241,9 +4369,9 @@
   {
    "hpMultiplier": 2.1,
    "balance": {
-    "randomWinWithExpectedGear": 0.375,
+    "randomWinWithExpectedGear": 0.3333333333333333,
     "botWinRate": 1,
-    "botLivesAvg": 18.666666666666668,
+    "botLivesAvg": 15.666666666666666,
     "target": 0.35000000000000003
    },
    "stage": {
@@ -4269,39 +4397,27 @@
       },
       {
        "x": 271,
-       "y": 392
+       "y": 163
+      },
+      {
+       "x": 180,
+       "y": 163
+      },
+      {
+       "x": 180,
+       "y": 423
       },
       {
        "x": 88,
-       "y": 392
+       "y": 423
       },
       {
        "x": 88,
-       "y": 305
-      },
-      {
-       "x": 271,
-       "y": 305
-      },
-      {
-       "x": 271,
-       "y": 218
-      },
-      {
-       "x": 88,
-       "y": 218
-      },
-      {
-       "x": 88,
-       "y": 131
-      },
-      {
-       "x": 271,
-       "y": 131
+       "y": 117
       },
       {
        "x": 179,
-       "y": 131
+       "y": 117
       },
       {
        "x": 179,
@@ -4312,63 +4428,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 184,
-      "y": 177
+      "x": 144,
+      "y": 207
      },
      {
       "id": "pad_2",
-      "x": 174,
-      "y": 432
+      "x": 144,
+      "y": 157
      },
      {
       "id": "pad_3",
-      "x": 139,
-      "y": 167
+      "x": 219,
+      "y": 417
      },
      {
       "id": "pad_4",
-      "x": 234,
-      "y": 177
+      "x": 219,
+      "y": 202
      },
      {
       "id": "pad_5",
-      "x": 224,
-      "y": 432
+      "x": 214,
+      "y": 127
      },
      {
       "id": "pad_6",
-      "x": 169,
-      "y": 257
+      "x": 144,
+      "y": 462
      },
      {
       "id": "pad_7",
-      "x": 184,
-      "y": 352
+      "x": 129,
+      "y": 507
      },
      {
       "id": "pad_8",
-      "x": 279,
-      "y": 167
+      "x": 264,
+      "y": 122
      },
      {
       "id": "pad_9",
-      "x": 119,
-      "y": 262
+      "x": 94,
+      "y": 462
      },
      {
       "id": "pad_10",
-      "x": 119,
-      "y": 432
+      "x": 139,
+      "y": 387
      },
      {
       "id": "pad_11",
-      "x": 234,
-      "y": 342
+      "x": 229,
+      "y": 252
      },
      {
       "id": "pad_12",
-      "x": 219,
-      "y": 257
+      "x": 129,
+      "y": 327
      }
     ],
     "waves": [

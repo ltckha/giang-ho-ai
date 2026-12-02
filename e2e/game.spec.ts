@@ -1190,7 +1190,7 @@ test.describe('Gọn Phố — Kiểm thử trình duyệt (Điện thoại cầ
     });
     const chainRow = page.getByTestId('td-upgrade-synergy-chain');
     await expect(chainRow).toBeVisible();
-    await expect(chainRow).toContainText('Chuỗi tương sinh 5 món +40%');
+    await expect(chainRow).toContainText('5 món +40%');
     await page.waitForTimeout(150);
     await page.screenshot({ path: 'docs/screenshots/v7_upgrade_chain.png' });
 

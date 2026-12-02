@@ -24,6 +24,8 @@ OK_HW = {'primary', 'secondary', 'tertiary', 'unclassified', 'residential', 'liv
          'footway', 'path', 'steps', 'track', 'primary_link', 'secondary_link', 'tertiary_link', 'road'}
 SEP = 80           # 2 khúc đường không kề nhau phải cách nhau ≥ SEP đơn vị (đường 40 + vỉa hè)
 TARGET = (1.4, 1.8)
+# soát cảnh phố 02/12: đường vòng chỉ dài thêm ~11% mà làm rối khúc đầu (2 lối vào chạy sát nhau) → giữ tuyến cũ
+SKIP = {'pho_nguyen_van_troi'}
 
 
 def compact(osm_path, out_path):
@@ -301,7 +303,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     only = [a for a in sys.argv[1:] if not a.startswith('--')]
     for sid, routes in R.items():
-        if not os.path.exists(os.path.join(HEM, f'{sid}.json')) or (only and sid not in only):
+        if sid in SKIP or not os.path.exists(os.path.join(HEM, f'{sid}.json')) or (only and sid not in only):
             continue
         p = plan(sid, [[tuple(x) for x in r] for r in routes])
         if p:

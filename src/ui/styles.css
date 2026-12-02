@@ -4399,3 +4399,45 @@ html[lang='en'] .td-home-head .td-title-heading { white-space: normal; font-size
 .td-dchip.td-dchip-up { background: #e9f7df; color: #2f6b1f; border-color: #a9d68f; }
 .td-cur-stats.td-cur-stats-slim { padding: 4px 8px; min-height: 0; }
 .td-shoebox-panel .td-sell-btn { align-self: flex-end; width: auto; min-width: 0; font-size: 13px; padding: 5px 12px; background: transparent; border-style: dashed; }
+
+/* Vòng nút quanh ô (anh Kha 02/12: "bảng to chà bá là chưa gọn") — thay bảng đặt / nâng món */
+.td-modal-holder.td-ring-mode { inset: 0; bottom: 0; display: block; padding: 0; }
+.td-modal-holder.td-ring-mode > .td-ring { zoom: 1; }
+.td-ring { position: absolute; width: 2px; height: 2px; margin: -1px 0 0 -1px; pointer-events: none; animation: tdRingIn 0.16s ease-out both; }
+@keyframes tdRingIn { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.td-ring-btn {
+  pointer-events: auto; position: absolute; width: 50px; height: 50px; margin: -25px 0 0 -25px; padding: 0;
+  border-radius: 50%; border: 3px solid var(--ring-el, #8a5a2b); background: #fff8e7;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.45); display: flex; align-items: center; justify-content: center; cursor: pointer;
+}
+.td-ring-btn:active { transform: scale(0.92); }
+.td-ring-btn.disabled { filter: grayscale(0.85); opacity: 0.6; }
+.td-ring-sprite { width: 40px; height: 40px; object-fit: contain; pointer-events: none; }
+.td-ring-sprite.small { width: 28px; height: 28px; }
+.td-ring-emblem { font-size: 24px; line-height: 1; }
+.td-ring-price {
+  position: absolute; left: 50%; bottom: -11px; transform: translateX(-50%); white-space: nowrap;
+  background: #3a2414; color: #ffe8a8; font-size: 11px; font-weight: 800; line-height: 1; padding: 3px 6px; border-radius: 9px;
+  display: inline-flex; align-items: center; gap: 2px;
+}
+.td-ring-price .td-inline-coin { width: 11px; height: 11px; }
+.td-ring-btn.disabled .td-ring-price { color: #ff9a8a; }
+.td-ring-badge {
+  position: absolute; top: -9px; right: -12px; white-space: nowrap; background: #fff3d6; color: #5a3416;
+  border: 1.5px solid #c8892e; font-size: 10px; font-weight: 800; line-height: 1; padding: 2px 4px; border-radius: 8px;
+}
+.td-ring-badge.up { background: #e9f7df; color: #2f6b1f; border-color: #79b85a; }
+.td-ring-sell { width: 40px; height: 40px; margin: -20px 0 0 -20px; border-color: #b0563b; background: #fdeee6; }
+.td-ring-sell.armed { background: #c92a2a; }
+.td-ring-close {
+  pointer-events: auto; position: absolute; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%;
+  border: 2px solid #8a5a2b; background: rgba(255, 248, 231, 0.92); color: #5a3416; font-size: 12px; font-weight: 900; padding: 0;
+}
+.td-ring-label {
+  pointer-events: auto; position: absolute; left: 0; transform: translateX(-50%); white-space: nowrap;
+  background: rgba(34, 20, 12, 0.88); color: #fff3d6; font-size: 11.5px; font-weight: 800; padding: 4px 9px; border-radius: 10px;
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+}
+.td-ring-label .td-tier-dots { color: #ffcf6a; }
+.td-ring-label .td-synergy-chain-inline, .td-ring-label .td-synergy-badge-inline { font-size: 10.5px; padding: 0; margin: 0; background: none; border: 0; color: #b7f0a0; }
+.td-ring-label.above { transform: translate(-50%, -100%); }

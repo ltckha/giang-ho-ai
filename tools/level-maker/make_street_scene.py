@@ -117,14 +117,14 @@ def draw(g, out):
     for r in paths + [[pp[-1]] for pp in paths]:
         sx, sy = min(max(r[0][0], 0), W), min(max(r[0][1], 0), H)
         # vòng đá nhỏ lại nếu có ô đặt món sát bên (kiểm tra 26/11: ô nằm trên vòng đá cuối đường)
-        rr = max(18, min(34, min((math.hypot(sx - px, sy - py) - 24 for px, py in pads), default=34)))
+        rr = max(18, min(34, min((math.hypot(sx - px, sy - py) - 20 for px, py in pads), default=34)))
         m = Image.new('L', size, 0)
         ImageDraw.Draw(m).ellipse([(sx - rr) * S, (sy - rr * 0.88) * S, (sx + rr) * S, (sy + rr * 0.88) * S], fill=255)
         im.paste(cobble, (0, 0), m)
 
     # 4b. đế đá dưới mỗi ô đặt món: trước đây chỉ có vòng trắng mảnh trên cỏ, khó thấy (kiểm tra thực tế 24/11)
     for px_, py_ in pads:
-        R = 21 * S
+        R = (21 if g['stage']['id'] == 'stage_4' else 17) * S   # phố thật ô nhỏ (anh Kha 02/12: đế 15); Phố Dốc giữ đế cũ
         d.ellipse([px_ * S - R - 3, py_ * S - R * 0.86 + 6, px_ * S + R + 3, py_ * S + R * 0.86 + 10], fill=(70, 56, 44))
         d.ellipse([px_ * S - R, py_ * S - R * 0.86, px_ * S + R, py_ * S + R * 0.86], fill=(176, 160, 136), outline=INK, width=4)
         d.ellipse([px_ * S - R + 7, py_ * S - R * 0.86 + 6, px_ * S + R - 7, py_ * S + R * 0.86 - 6], outline=(214, 200, 176), width=3)

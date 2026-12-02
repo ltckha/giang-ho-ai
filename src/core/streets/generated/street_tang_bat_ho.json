@@ -1,10 +1,10 @@
 {
  "generatedBy": "tools/level-maker/make-street.ts",
- "hpMultiplier": 1.6,
+ "hpMultiplier": 1.5,
  "balance": {
-  "randomWinWithExpectedGear": 0.2916666666666667,
+  "randomWinWithExpectedGear": 0.22916666666666666,
   "botWinRate": 1,
-  "botLivesAvg": 15.333333333333334,
+  "botLivesAvg": 16,
   "gearTier": "after_street_1"
  },
  "stage": {
@@ -147,58 +147,83 @@
   "pads": [
    {
     "id": "pad_1",
-    "x": 198,
-    "y": 114
-   },
-   {
-    "id": "pad_2",
-    "x": 90,
-    "y": 222
-   },
-   {
-    "id": "pad_3",
-    "x": 114,
-    "y": 162
-   },
-   {
-    "id": "pad_4",
-    "x": 258,
+    "x": 276,
     "y": 30
    },
    {
-    "id": "pad_5",
+    "id": "pad_2",
     "x": 222,
-    "y": 174
+    "y": 108
+   },
+   {
+    "id": "pad_3",
+    "x": 180,
+    "y": 84
+   },
+   {
+    "id": "pad_4",
+    "x": 66,
+    "y": 60
+   },
+   {
+    "id": "pad_5",
+    "x": 114,
+    "y": 168
    },
    {
     "id": "pad_6",
-    "x": 78,
-    "y": 42
+    "x": 228,
+    "y": 156
    },
    {
     "id": "pad_7",
-    "x": 42,
-    "y": 114
+    "x": 108,
+    "y": 240
    },
    {
     "id": "pad_8",
-    "x": 282,
-    "y": 150
+    "x": 102,
+    "y": 360
    },
    {
     "id": "pad_9",
-    "x": 114,
-    "y": 282
+    "x": 108,
+    "y": 408
    },
    {
     "id": "pad_10",
-    "x": 198,
-    "y": 234
+    "x": 90,
+    "y": 312
    },
    {
     "id": "pad_11",
-    "x": 114,
-    "y": 354
+    "x": 42,
+    "y": 108
+   },
+   {
+    "id": "pad_12",
+    "x": 336,
+    "y": 144
+   },
+   {
+    "id": "pad_13",
+    "x": 276,
+    "y": 150
+   },
+   {
+    "id": "pad_14",
+    "x": 204,
+    "y": 198
+   },
+   {
+    "id": "pad_15",
+    "x": 204,
+    "y": 246
+   },
+   {
+    "id": "pad_16",
+    "x": 204,
+    "y": 342
    }
   ],
   "waves": [
@@ -217,7 +242,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 1.6
+      "hpScale": 1.5
      }
     ]
    },
@@ -236,7 +261,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 1.84
+      "hpScale": 1.73
      }
     ]
    },
@@ -256,7 +281,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 2.08
+      "hpScale": 1.95
      },
      {
       "enemyId": "ge_tang_bat_ho_p2",
@@ -264,7 +289,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 2.08
+      "hpScale": 1.95
      }
     ]
    },
@@ -284,7 +309,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 2.32
+      "hpScale": 2.17
      },
      {
       "enemyId": "ge_tang_bat_ho_p3",
@@ -292,7 +317,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 2.32
+      "hpScale": 2.17
      }
     ]
    },
@@ -312,7 +337,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 2.72
+      "hpScale": 2.55
      },
      {
       "enemyId": "ge_tang_bat_ho_p3",
@@ -320,7 +345,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 2.72
+      "hpScale": 2.55
      }
     ]
    },
@@ -341,7 +366,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 3.2
+      "hpScale": 3
      },
      {
       "enemyId": "ge_tang_bat_ho_p3",
@@ -349,7 +374,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3.2
+      "hpScale": 3
      },
      {
       "enemyId": "ge_tang_bat_ho_p5",
@@ -357,7 +382,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 3.2
+      "hpScale": 3
      }
     ]
    },
@@ -378,7 +403,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 3.84
+      "hpScale": 3.6
      },
      {
       "enemyId": "ge_tang_bat_ho_p4",
@@ -386,7 +411,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 3.84
+      "hpScale": 3.6
      },
      {
       "enemyId": "ge_tang_bat_ho_p1",
@@ -394,7 +419,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3.84
+      "hpScale": 3.6
      }
     ]
    },
@@ -415,7 +440,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 4.48
+      "hpScale": 4.2
      },
      {
       "enemyId": "ge_tang_bat_ho_p4",
@@ -423,7 +448,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 4.48
+      "hpScale": 4.2
      },
      {
       "enemyId": "ge_tang_bat_ho_p6",
@@ -431,7 +456,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 4.48
+      "hpScale": 4.2
      }
     ]
    },
@@ -452,7 +477,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 5.12
+      "hpScale": 4.8
      },
      {
       "enemyId": "ge_tang_bat_ho_p5",
@@ -460,7 +485,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 5.12
+      "hpScale": 4.8
      },
      {
       "enemyId": "ge_tang_bat_ho_p1",
@@ -468,7 +493,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 5.12
+      "hpScale": 4.8
      }
     ]
    },
@@ -489,7 +514,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 5.76
+      "hpScale": 5.4
      },
      {
       "enemyId": "ge_tang_bat_ho_p6",
@@ -497,7 +522,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 5.76
+      "hpScale": 5.4
      },
      {
       "enemyId": "ge_tang_bat_ho_p2",
@@ -505,7 +530,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 5.76
+      "hpScale": 5.4
      }
     ]
    },
@@ -528,7 +553,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 6.4
+      "hpScale": 6
      },
      {
       "enemyId": "ge_tang_bat_ho_p2",
@@ -536,7 +561,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 6.4
+      "hpScale": 6
      },
      {
       "enemyId": "ge_tang_bat_ho_p3",
@@ -544,7 +569,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.4
+      "hpScale": 6
      },
      {
       "enemyId": "ge_tang_bat_ho_p4",
@@ -552,7 +577,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 6.4
+      "hpScale": 6
      },
      {
       "enemyId": "ge_tang_bat_ho_p5",
@@ -560,7 +585,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.4
+      "hpScale": 6
      },
      {
       "enemyId": "ge_tang_bat_ho_p6",
@@ -568,7 +593,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 6.4
+      "hpScale": 6
      },
      {
       "enemyId": "ge_tang_bat_ho_trum",
@@ -576,7 +601,7 @@
       "intervalSec": 1,
       "delayBeforeSec": 3,
       "pathIndex": 0,
-      "hpScale": 0.96
+      "hpScale": 0.9
      }
     ]
    }
@@ -692,52 +717,32 @@
   "maxShopTowers": 2,
   "botPlan": [
    {
+    "padId": "pad_2",
+    "defId": "gt_don_kep_rac",
+    "preferredBranch": "A"
+   },
+   {
+    "padId": "pad_3",
+    "defId": "gt_don_choi_tre",
+    "preferredBranch": "B"
+   },
+   {
+    "padId": "pad_6",
+    "defId": "gt_don_den_duong",
+    "preferredBranch": "A"
+   },
+   {
+    "padId": "pad_5",
+    "defId": "gt_tang_bat_ho_thue_xe",
+    "preferredBranch": "B"
+   },
+   {
     "padId": "pad_1",
     "defId": "gt_don_kep_rac",
     "preferredBranch": "A"
    },
    {
-    "padId": "pad_2",
-    "defId": "gt_don_choi_tre",
-    "preferredBranch": "B"
-   },
-   {
-    "padId": "pad_3",
-    "defId": "gt_don_den_duong",
-    "preferredBranch": "A"
-   },
-   {
     "padId": "pad_4",
-    "defId": "gt_tang_bat_ho_thue_xe",
-    "preferredBranch": "B"
-   },
-   {
-    "padId": "pad_5",
-    "defId": "gt_don_kep_rac",
-    "preferredBranch": "A"
-   },
-   {
-    "padId": "pad_6",
-    "defId": "gt_don_choi_tre",
-    "preferredBranch": "B"
-   },
-   {
-    "padId": "pad_7",
-    "defId": "gt_don_voi_xit",
-    "preferredBranch": "A"
-   },
-   {
-    "padId": "pad_8",
-    "defId": "gt_tang_bat_ho_thue_xe",
-    "preferredBranch": "B"
-   },
-   {
-    "padId": "pad_9",
-    "defId": "gt_don_kep_rac",
-    "preferredBranch": "A"
-   },
-   {
-    "padId": "pad_10",
     "defId": "gt_don_choi_tre",
     "preferredBranch": "B"
    },
@@ -745,6 +750,51 @@
     "padId": "pad_11",
     "defId": "gt_don_voi_xit",
     "preferredBranch": "A"
+   },
+   {
+    "padId": "pad_7",
+    "defId": "gt_tang_bat_ho_thue_xe",
+    "preferredBranch": "B"
+   },
+   {
+    "padId": "pad_14",
+    "defId": "gt_don_kep_rac",
+    "preferredBranch": "A"
+   },
+   {
+    "padId": "pad_13",
+    "defId": "gt_don_choi_tre",
+    "preferredBranch": "B"
+   },
+   {
+    "padId": "pad_12",
+    "defId": "gt_don_voi_xit",
+    "preferredBranch": "A"
+   },
+   {
+    "padId": "pad_10",
+    "defId": "gt_tang_bat_ho_thue_xe",
+    "preferredBranch": "B"
+   },
+   {
+    "padId": "pad_8",
+    "defId": "gt_don_kep_rac",
+    "preferredBranch": "A"
+   },
+   {
+    "padId": "pad_15",
+    "defId": "gt_don_choi_tre",
+    "preferredBranch": "B"
+   },
+   {
+    "padId": "pad_9",
+    "defId": "gt_don_voi_xit",
+    "preferredBranch": "A"
+   },
+   {
+    "padId": "pad_16",
+    "defId": "gt_tang_bat_ho_thue_xe",
+    "preferredBranch": "B"
    }
   ]
  },
@@ -752,7 +802,7 @@
   {
    "hpMultiplier": 1.4,
    "balance": {
-    "randomWinWithExpectedGear": 0.625,
+    "randomWinWithExpectedGear": 0.6458333333333334,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.65
@@ -775,24 +825,70 @@
        "y": 430
       },
       {
+       "x": 88,
+       "y": 430
+      },
+      {
+       "x": 88,
+       "y": 316
+      },
+      {
+       "x": 179,
+       "y": 316
+      },
+      {
+       "x": 179,
+       "y": 270
+      },
+      {
+       "x": 271,
+       "y": 270
+      },
+      {
+       "x": 271,
+       "y": 181
+      },
+      {
+       "x": 88,
+       "y": 181
+      },
+      {
+       "x": 179,
+       "y": 181
+      },
+      {
+       "x": 179,
+       "y": 155
+      }
+     ],
+     [
+      {
+       "x": 179,
+       "y": 520
+      },
+      {
+       "x": 179,
+       "y": 430
+      },
+      {
        "x": 271,
        "y": 430
       },
       {
        "x": 271,
-       "y": 347
+       "y": 316
       },
       {
-       "x": 88,
-       "y": 347
+       "x": 179,
+       "y": 316
       },
       {
-       "x": 88,
-       "y": 264
+       "x": 179,
+       "y": 270
       },
       {
        "x": 271,
-       "y": 264
+       "y": 270
       },
       {
        "x": 271,
@@ -816,62 +912,47 @@
      {
       "id": "pad_1",
       "x": 174,
-      "y": 222
+      "y": 232
      },
      {
       "id": "pad_2",
-      "x": 224,
-      "y": 217
+      "x": 219,
+      "y": 232
      },
      {
       "id": "pad_3",
-      "x": 119,
-      "y": 227
+      "x": 139,
+      "y": 257
      },
      {
       "id": "pad_4",
-      "x": 174,
-      "y": 387
+      "x": 184,
+      "y": 367
      },
      {
       "id": "pad_5",
-      "x": 189,
-      "y": 307
+      "x": 124,
+      "y": 217
      },
      {
       "id": "pad_6",
-      "x": 224,
-      "y": 387
+      "x": 229,
+      "y": 362
      },
      {
       "id": "pad_7",
-      "x": 239,
-      "y": 302
+      "x": 144,
+      "y": 352
      },
      {
       "id": "pad_8",
-      "x": 129,
-      "y": 407
+      "x": 94,
+      "y": 247
      },
      {
       "id": "pad_9",
-      "x": 139,
-      "y": 302
-     },
-     {
-      "id": "pad_10",
-      "x": 139,
-      "y": 452
-     },
-     {
-      "id": "pad_11",
-      "x": 84,
-      "y": 397
-     },
-     {
-      "id": "pad_12",
-      "x": 94,
-      "y": 442
+      "x": 129,
+      "y": 392
      }
     ],
     "waves": [
@@ -908,7 +989,7 @@
         "count": 4,
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
+        "pathIndex": 1,
         "hpScale": 1.61
        }
       ]
@@ -936,7 +1017,7 @@
         "count": 4,
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
+        "pathIndex": 1,
         "hpScale": 1.82
        }
       ]
@@ -956,7 +1037,7 @@
         "count": 3,
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
+        "pathIndex": 1,
         "hpScale": 2.03
        },
        {
@@ -992,7 +1073,7 @@
         "count": 4,
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
+        "pathIndex": 1,
         "hpScale": 2.38
        }
       ]
@@ -1012,7 +1093,7 @@
         "count": 5,
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
+        "pathIndex": 1,
         "hpScale": 2.8
        },
        {
@@ -1048,7 +1129,7 @@
         "count": 4,
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
+        "pathIndex": 1,
         "hpScale": 3.36
        }
       ]
@@ -1070,7 +1151,7 @@
         "count": 4,
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
+        "pathIndex": 1,
         "hpScale": 3.92
        },
        {
@@ -1086,7 +1167,7 @@
         "count": 5,
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
+        "pathIndex": 1,
         "hpScale": 3.92
        },
        {
@@ -1258,21 +1339,6 @@
       "padId": "pad_9",
       "defId": "gt_tang_bat_ho_banh_qua",
       "preferredBranch": "A"
-     },
-     {
-      "padId": "pad_10",
-      "defId": "gt_tang_bat_ho_cafe_xe_dap",
-      "preferredBranch": "B"
-     },
-     {
-      "padId": "pad_11",
-      "defId": "gt_tang_bat_ho_sua_nanh",
-      "preferredBranch": "A"
-     },
-     {
-      "padId": "pad_12",
-      "defId": "gt_pho_ca_phe_cafe_xua",
-      "preferredBranch": "B"
      }
     ]
    }
@@ -1280,7 +1346,7 @@
   {
    "hpMultiplier": 1.5,
    "balance": {
-    "randomWinWithExpectedGear": 0.6041666666666666,
+    "randomWinWithExpectedGear": 0.5833333333333334,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.6166666666666667
@@ -1303,23 +1369,23 @@
        "y": 398
       },
       {
-       "x": 268,
+       "x": 92,
        "y": 398
       },
       {
        "x": 268,
-       "y": 275
+       "y": 398
       },
       {
        "x": 92,
        "y": 275
-      },
-      {
-       "x": 92,
-       "y": 152
       },
       {
        "x": 268,
+       "y": 275
+      },
+      {
+       "x": 92,
        "y": 152
       },
       {
@@ -1335,63 +1401,53 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 178,
-      "y": 213
+      "x": 148,
+      "y": 238
      },
      {
       "id": "pad_2",
       "x": 138,
-      "y": 188
+      "y": 353
      },
      {
       "id": "pad_3",
-      "x": 223,
-      "y": 223
-     },
-     {
-      "id": "pad_4",
-      "x": 178,
-      "y": 338
-     },
-     {
-      "id": "pad_5",
-      "x": 138,
-      "y": 238
-     },
-     {
-      "id": "pad_6",
-      "x": 258,
-      "y": 193
-     },
-     {
-      "id": "pad_7",
-      "x": 223,
-      "y": 348
-     },
-     {
-      "id": "pad_8",
-      "x": 268,
-      "y": 238
-     },
-     {
-      "id": "pad_9",
-      "x": 143,
-      "y": 368
-     },
-     {
-      "id": "pad_10",
-      "x": 138,
+      "x": 213,
       "y": 313
      },
      {
-      "id": "pad_11",
-      "x": 143,
-      "y": 418
+      "id": "pad_4",
+      "x": 208,
+      "y": 188
      },
      {
-      "id": "pad_12",
-      "x": 103,
-      "y": 343
+      "id": "pad_5",
+      "x": 108,
+      "y": 208
+     },
+     {
+      "id": "pad_6",
+      "x": 98,
+      "y": 328
+     },
+     {
+      "id": "pad_7",
+      "x": 253,
+      "y": 198
+     },
+     {
+      "id": "pad_8",
+      "x": 253,
+      "y": 338
+     },
+     {
+      "id": "pad_9",
+      "x": 218,
+      "y": 143
+     },
+     {
+      "id": "pad_10",
+      "x": 263,
+      "y": 153
      }
     ],
     "waves": [
@@ -1782,26 +1838,16 @@
       "padId": "pad_10",
       "defId": "gt_tang_bat_ho_cafe_xe_dap",
       "preferredBranch": "B"
-     },
-     {
-      "padId": "pad_11",
-      "defId": "gt_tang_bat_ho_bar_ham",
-      "preferredBranch": "A"
-     },
-     {
-      "padId": "pad_12",
-      "defId": "gt_pho_ca_phe_cafe_xua",
-      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 2.2,
+   "hpMultiplier": 1.9,
    "balance": {
-    "randomWinWithExpectedGear": 0.625,
+    "randomWinWithExpectedGear": 0.6041666666666666,
     "botWinRate": 1,
-    "botLivesAvg": 20.333333333333332,
+    "botLivesAvg": 19.666666666666668,
     "target": 0.5833333333333334
    },
    "stage": {
@@ -1846,10 +1892,6 @@
        "y": 176
       },
       {
-       "x": 94,
-       "y": 176
-      },
-      {
        "x": 177,
        "y": 176
       },
@@ -1867,33 +1909,33 @@
      },
      {
       "id": "pad_2",
-      "x": 210,
-      "y": 217
-     },
-     {
-      "id": "pad_3",
       "x": 160,
       "y": 387
      },
      {
-      "id": "pad_4",
-      "x": 110,
-      "y": 217
-     },
-     {
-      "id": "pad_5",
+      "id": "pad_3",
       "x": 190,
       "y": 297
      },
      {
-      "id": "pad_6",
+      "id": "pad_4",
+      "x": 210,
+      "y": 217
+     },
+     {
+      "id": "pad_5",
       "x": 210,
       "y": 392
      },
      {
-      "id": "pad_7",
+      "id": "pad_6",
       "x": 235,
       "y": 307
+     },
+     {
+      "id": "pad_7",
+      "x": 115,
+      "y": 207
      },
      {
       "id": "pad_8",
@@ -1907,13 +1949,18 @@
      },
      {
       "id": "pad_10",
+      "x": 140,
+      "y": 167
+     },
+     {
+      "id": "pad_11",
       "x": 105,
       "y": 382
      },
      {
-      "id": "pad_11",
-      "x": 90,
-      "y": 447
+      "id": "pad_12",
+      "x": 85,
+      "y": 172
      }
     ],
     "waves": [
@@ -1932,7 +1979,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.2
+        "hpScale": 1.9
        }
       ]
      },
@@ -1951,7 +1998,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.53
+        "hpScale": 2.18
        }
       ]
      },
@@ -1971,7 +2018,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.86
+        "hpScale": 2.47
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
@@ -1979,7 +2026,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.86
+        "hpScale": 2.47
        }
       ]
      },
@@ -1999,7 +2046,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.19
+        "hpScale": 2.76
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
@@ -2007,7 +2054,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.19
+        "hpScale": 2.76
        }
       ]
      },
@@ -2027,7 +2074,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.74
+        "hpScale": 3.23
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
@@ -2035,7 +2082,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.74
+        "hpScale": 3.23
        }
       ]
      },
@@ -2055,7 +2102,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.4
+        "hpScale": 3.8
        },
        {
         "enemyId": "ge_tang_bat_ho_6",
@@ -2063,7 +2110,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.4
+        "hpScale": 3.8
        }
       ]
      },
@@ -2083,7 +2130,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.28
+        "hpScale": 4.56
        },
        {
         "enemyId": "ge_tang_bat_ho_1",
@@ -2091,7 +2138,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.28
+        "hpScale": 4.56
        }
       ]
      },
@@ -2113,7 +2160,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.32
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
@@ -2121,7 +2168,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.32
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
@@ -2129,7 +2176,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.32
        },
        {
         "enemyId": "ge_tang_bat_ho_6",
@@ -2137,7 +2184,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.32
        }
       ]
      }
@@ -2299,12 +2346,17 @@
       "padId": "pad_11",
       "defId": "gt_don_voi_xit",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_hoang_dieu_xiu_mai",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 2,
+   "hpMultiplier": 1.8,
    "balance": {
     "randomWinWithExpectedGear": 0.5625,
     "botWinRate": 1,
@@ -2334,39 +2386,27 @@
       },
       {
        "x": 271,
-       "y": 396
+       "y": 179
+      },
+      {
+       "x": 180,
+       "y": 179
+      },
+      {
+       "x": 180,
+       "y": 423
       },
       {
        "x": 88,
-       "y": 396
+       "y": 423
       },
       {
        "x": 88,
-       "y": 313
-      },
-      {
-       "x": 271,
-       "y": 313
-      },
-      {
-       "x": 271,
-       "y": 230
-      },
-      {
-       "x": 88,
-       "y": 230
-      },
-      {
-       "x": 88,
-       "y": 147
-      },
-      {
-       "x": 271,
-       "y": 147
+       "y": 133
       },
       {
        "x": 179,
-       "y": 147
+       "y": 133
       },
       {
        "x": 179,
@@ -2377,63 +2417,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 184,
-      "y": 188
+      "x": 144,
+      "y": 223
      },
      {
       "id": "pad_2",
-      "x": 174,
-      "y": 433
+      "x": 144,
+      "y": 173
      },
      {
       "id": "pad_3",
-      "x": 134,
-      "y": 188
+      "x": 219,
+      "y": 418
      },
      {
       "id": "pad_4",
-      "x": 234,
-      "y": 193
+      "x": 219,
+      "y": 218
      },
      {
       "id": "pad_5",
-      "x": 189,
-      "y": 353
+      "x": 214,
+      "y": 143
      },
      {
       "id": "pad_6",
-      "x": 224,
-      "y": 433
+      "x": 144,
+      "y": 463
      },
      {
       "id": "pad_7",
-      "x": 174,
-      "y": 273
+      "x": 99,
+      "y": 473
      },
      {
       "id": "pad_8",
-      "x": 279,
-      "y": 183
+      "x": 129,
+      "y": 508
      },
      {
       "id": "pad_9",
-      "x": 119,
-      "y": 268
+      "x": 264,
+      "y": 138
      },
      {
       "id": "pad_10",
-      "x": 244,
-      "y": 353
+      "x": 144,
+      "y": 383
      },
      {
       "id": "pad_11",
-      "x": 119,
-      "y": 433
+      "x": 219,
+      "y": 273
      },
      {
       "id": "pad_12",
-      "x": 224,
-      "y": 268
+      "x": 139,
+      "y": 328
      }
     ],
     "waves": [
@@ -2452,7 +2492,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2
+        "hpScale": 1.8
        }
       ]
      },
@@ -2471,7 +2511,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.3
+        "hpScale": 2.07
        }
       ]
      },
@@ -2491,7 +2531,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.6
+        "hpScale": 2.34
        },
        {
         "enemyId": "ge_tang_bat_ho_2",
@@ -2499,7 +2539,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.6
+        "hpScale": 2.34
        }
       ]
      },
@@ -2519,7 +2559,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.9
+        "hpScale": 2.61
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
@@ -2527,7 +2567,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.9
+        "hpScale": 2.61
        }
       ]
      },
@@ -2547,7 +2587,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.4
+        "hpScale": 3.06
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
@@ -2555,7 +2595,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.4
+        "hpScale": 3.06
        }
       ]
      },
@@ -2575,7 +2615,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4
+        "hpScale": 3.6
        },
        {
         "enemyId": "ge_tang_bat_ho_6",
@@ -2583,7 +2623,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4
+        "hpScale": 3.6
        }
       ]
      },
@@ -2603,7 +2643,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.8
+        "hpScale": 4.32
        },
        {
         "enemyId": "ge_tang_bat_ho_1",
@@ -2611,7 +2651,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.8
+        "hpScale": 4.32
        }
       ]
      },
@@ -2633,7 +2673,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 5.04
        },
        {
         "enemyId": "ge_tang_bat_ho_2",
@@ -2641,7 +2681,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 5.04
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
@@ -2649,7 +2689,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 5.04
        },
        {
         "enemyId": "ge_tang_bat_ho_6",
@@ -2657,7 +2697,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 5.04
        }
       ]
      }
@@ -2829,11 +2869,11 @@
    }
   },
   {
-   "hpMultiplier": 2.5,
+   "hpMultiplier": 2.6,
    "balance": {
     "randomWinWithExpectedGear": 0.5208333333333334,
     "botWinRate": 1,
-    "botLivesAvg": 21,
+    "botLivesAvg": 20.666666666666668,
     "target": 0.5166666666666667
    },
    "stage": {
@@ -2854,24 +2894,70 @@
        "y": 431
       },
       {
+       "x": 88,
+       "y": 431
+      },
+      {
+       "x": 88,
+       "y": 294
+      },
+      {
+       "x": 179,
+       "y": 294
+      },
+      {
+       "x": 179,
+       "y": 248
+      },
+      {
+       "x": 271,
+       "y": 248
+      },
+      {
+       "x": 271,
+       "y": 136
+      },
+      {
+       "x": 88,
+       "y": 136
+      },
+      {
+       "x": 179,
+       "y": 136
+      },
+      {
+       "x": 179,
+       "y": 110
+      }
+     ],
+     [
+      {
+       "x": 179,
+       "y": 520
+      },
+      {
+       "x": 179,
+       "y": 431
+      },
+      {
        "x": 271,
        "y": 431
       },
       {
        "x": 271,
-       "y": 333
+       "y": 294
       },
       {
-       "x": 88,
-       "y": 333
+       "x": 179,
+       "y": 294
       },
       {
-       "x": 88,
-       "y": 234
+       "x": 179,
+       "y": 248
       },
       {
        "x": 271,
-       "y": 234
+       "y": 248
       },
       {
        "x": 271,
@@ -2894,63 +2980,58 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 174,
-      "y": 187
+      "x": 184,
+      "y": 202
      },
      {
       "id": "pad_2",
-      "x": 219,
-      "y": 172
+      "x": 234,
+      "y": 197
      },
      {
       "id": "pad_3",
-      "x": 124,
-      "y": 192
+      "x": 139,
+      "y": 212
      },
      {
       "id": "pad_4",
       "x": 179,
-      "y": 372
+      "y": 342
      },
      {
       "id": "pad_5",
-      "x": 184,
-      "y": 287
+      "x": 224,
+      "y": 332
      },
      {
       "id": "pad_6",
-      "x": 224,
+      "x": 169,
       "y": 387
      },
      {
       "id": "pad_7",
-      "x": 79,
-      "y": 172
+      "x": 99,
+      "y": 187
      },
      {
       "id": "pad_8",
-      "x": 239,
-      "y": 287
+      "x": 134,
+      "y": 332
      },
      {
       "id": "pad_9",
-      "x": 144,
-      "y": 407
+      "x": 214,
+      "y": 377
      },
      {
       "id": "pad_10",
-      "x": 134,
-      "y": 272
+      "x": 99,
+      "y": 237
      },
      {
       "id": "pad_11",
-      "x": 114,
-      "y": 372
-     },
-     {
-      "id": "pad_12",
-      "x": 109,
-      "y": 437
+      "x": 124,
+      "y": 377
      }
     ],
     "waves": [
@@ -2969,7 +3050,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.5
+        "hpScale": 2.6
        }
       ]
      },
@@ -2987,8 +3068,8 @@
         "count": 2,
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.88
+        "pathIndex": 1,
+        "hpScale": 2.99
        }
       ]
      },
@@ -3008,15 +3089,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.25
+        "hpScale": 3.38
        },
        {
         "enemyId": "ge_tang_bat_ho_2",
         "count": 2,
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 3.25
+        "pathIndex": 1,
+        "hpScale": 3.38
        }
       ]
      },
@@ -3035,8 +3116,8 @@
         "count": 7,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 3.63
+        "pathIndex": 1,
+        "hpScale": 3.77
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -3044,7 +3125,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.63
+        "hpScale": 3.77
        }
       ]
      },
@@ -3064,15 +3145,15 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.25
+        "hpScale": 4.42
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
         "count": 5,
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 4.25
+        "pathIndex": 1,
+        "hpScale": 4.42
        }
       ]
      },
@@ -3091,8 +3172,8 @@
         "count": 8,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 5
+        "pathIndex": 1,
+        "hpScale": 5.2
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -3100,15 +3181,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5
+        "hpScale": 5.2
        },
        {
         "enemyId": "ge_tang_bat_ho_6",
         "count": 2,
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 5
+        "pathIndex": 1,
+        "hpScale": 5.2
        }
       ]
      },
@@ -3129,15 +3210,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 6
+        "hpScale": 6.24
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
         "count": 5,
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 6
+        "pathIndex": 1,
+        "hpScale": 6.24
        },
        {
         "enemyId": "ge_tang_bat_ho_1",
@@ -3145,7 +3226,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6
+        "hpScale": 6.24
        }
       ]
      },
@@ -3166,8 +3247,8 @@
         "count": 9,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 7
+        "pathIndex": 1,
+        "hpScale": 7.28
        },
        {
         "enemyId": "ge_tang_bat_ho_2",
@@ -3175,15 +3256,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 7
+        "hpScale": 7.28
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
         "count": 6,
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 7
+        "pathIndex": 1,
+        "hpScale": 7.28
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
@@ -3191,15 +3272,15 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 7
+        "hpScale": 7.28
        },
        {
         "enemyId": "ge_tang_bat_ho_6",
         "count": 2,
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 7
+        "pathIndex": 1,
+        "hpScale": 7.28
        }
       ]
      }
@@ -3361,21 +3442,16 @@
       "padId": "pad_11",
       "defId": "gt_hoang_dieu_khach_san",
       "preferredBranch": "A"
-     },
-     {
-      "padId": "pad_12",
-      "defId": "gt_don_voi_xit",
-      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 3,
+   "hpMultiplier": 2.5,
    "balance": {
-    "randomWinWithExpectedGear": 0.4791666666666667,
+    "randomWinWithExpectedGear": 0.5,
     "botWinRate": 1,
-    "botLivesAvg": 18.666666666666668,
+    "botLivesAvg": 21,
     "target": 0.4833333333333334
    },
    "stage": {
@@ -3400,27 +3476,19 @@
        "y": 412
       },
       {
-       "x": 242,
-       "y": 327
-      },
-      {
        "x": 130,
-       "y": 327
-      },
-      {
-       "x": 130,
-       "y": 241
+       "y": 412
       },
       {
        "x": 242,
-       "y": 241
-      },
-      {
-       "x": 242,
-       "y": 156
+       "y": 284
       },
       {
        "x": 130,
+       "y": 284
+      },
+      {
+       "x": 242,
        "y": 156
       },
       {
@@ -3436,38 +3504,43 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 146,
-      "y": 202
+      "x": 226,
+      "y": 232
      },
      {
       "id": "pad_2",
-      "x": 191,
-      "y": 202
+      "x": 216,
+      "y": 372
      },
      {
       "id": "pad_3",
-      "x": 226,
-      "y": 287
+      "x": 151,
+      "y": 332
      },
      {
       "id": "pad_4",
-      "x": 146,
-      "y": 367
+      "x": 161,
+      "y": 192
      },
      {
       "id": "pad_5",
-      "x": 181,
-      "y": 287
+      "x": 246,
+      "y": 342
      },
      {
       "id": "pad_6",
-      "x": 191,
+      "x": 121,
       "y": 367
      },
      {
       "id": "pad_7",
-      "x": 146,
-      "y": 412
+      "x": 131,
+      "y": 222
+     },
+     {
+      "id": "pad_8",
+      "x": 136,
+      "y": 152
      }
     ],
     "waves": [
@@ -3486,7 +3559,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3
+        "hpScale": 2.5
        }
       ]
      },
@@ -3505,7 +3578,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.45
+        "hpScale": 2.88
        }
       ]
      },
@@ -3525,7 +3598,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.9
+        "hpScale": 3.25
        },
        {
         "enemyId": "ge_tang_bat_ho_2",
@@ -3533,7 +3606,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.9
+        "hpScale": 3.25
        }
       ]
      },
@@ -3553,7 +3626,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.35
+        "hpScale": 3.63
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -3561,7 +3634,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.35
+        "hpScale": 3.63
        }
       ]
      },
@@ -3581,7 +3654,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.1
+        "hpScale": 4.25
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -3589,7 +3662,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.1
+        "hpScale": 4.25
        }
       ]
      },
@@ -3610,7 +3683,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 6
+        "hpScale": 5
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -3618,7 +3691,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6
+        "hpScale": 5
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
@@ -3626,7 +3699,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6
+        "hpScale": 5
        }
       ]
      },
@@ -3647,7 +3720,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 7.2
+        "hpScale": 6
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
@@ -3655,7 +3728,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 7.2
+        "hpScale": 6
        },
        {
         "enemyId": "ge_tang_bat_ho_1",
@@ -3663,7 +3736,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 7.2
+        "hpScale": 6
        }
       ]
      },
@@ -3686,7 +3759,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 8.4
+        "hpScale": 7
        },
        {
         "enemyId": "ge_tang_bat_ho_2",
@@ -3694,7 +3767,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 8.4
+        "hpScale": 7
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -3702,7 +3775,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 8.4
+        "hpScale": 7
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
@@ -3710,7 +3783,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 8.4
+        "hpScale": 7
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
@@ -3718,7 +3791,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 8.4
+        "hpScale": 7
        }
       ]
      }
@@ -3860,16 +3933,21 @@
       "padId": "pad_7",
       "defId": "gt_hoang_dieu_khach_san",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_don_voi_xit",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.6,
+   "hpMultiplier": 1.5,
    "balance": {
-    "randomWinWithExpectedGear": 0.4375,
+    "randomWinWithExpectedGear": 0.4791666666666667,
     "botWinRate": 1,
-    "botLivesAvg": 19,
+    "botLivesAvg": 21,
     "target": 0.45000000000000007
    },
    "stage": {
@@ -3922,10 +4000,6 @@
        "y": 174
       },
       {
-       "x": 271,
-       "y": 174
-      },
-      {
        "x": 179,
        "y": 174
       },
@@ -3938,48 +4012,48 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 189,
-      "y": 210
-     },
-     {
-      "id": "pad_2",
       "x": 169,
       "y": 435
      },
      {
-      "id": "pad_3",
-      "x": 244,
+      "id": "pad_2",
+      "x": 189,
       "y": 210
      },
      {
+      "id": "pad_3",
+      "x": 169,
+      "y": 285
+     },
+     {
       "id": "pad_4",
+      "x": 189,
+      "y": 360
+     },
+     {
+      "id": "pad_5",
       "x": 134,
       "y": 210
      },
      {
-      "id": "pad_5",
-      "x": 169,
-      "y": 285
-     },
-     {
       "id": "pad_6",
-      "x": 189,
-      "y": 360
-     },
-     {
-      "id": "pad_7",
       "x": 219,
       "y": 435
      },
      {
-      "id": "pad_8",
+      "id": "pad_7",
       "x": 114,
       "y": 285
      },
      {
-      "id": "pad_9",
+      "id": "pad_8",
       "x": 244,
       "y": 360
+     },
+     {
+      "id": "pad_9",
+      "x": 239,
+      "y": 205
      },
      {
       "id": "pad_10",
@@ -4013,7 +4087,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.6
+        "hpScale": 1.5
        }
       ]
      },
@@ -4032,7 +4106,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.84
+        "hpScale": 1.73
        }
       ]
      },
@@ -4052,7 +4126,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.08
+        "hpScale": 1.95
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -4060,7 +4134,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.08
+        "hpScale": 1.95
        }
       ]
      },
@@ -4080,7 +4154,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.32
+        "hpScale": 2.17
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
@@ -4088,7 +4162,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.32
+        "hpScale": 2.17
        }
       ]
      },
@@ -4108,7 +4182,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.72
+        "hpScale": 2.55
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
@@ -4116,7 +4190,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.72
+        "hpScale": 2.55
        }
       ]
      },
@@ -4137,7 +4211,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.2
+        "hpScale": 3
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
@@ -4145,7 +4219,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.2
+        "hpScale": 3
        },
        {
         "enemyId": "ge_tang_bat_ho_6",
@@ -4153,7 +4227,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.2
+        "hpScale": 3
        }
       ]
      },
@@ -4174,7 +4248,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.84
+        "hpScale": 3.6
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
@@ -4182,7 +4256,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.84
+        "hpScale": 3.6
        },
        {
         "enemyId": "ge_tang_bat_ho_2",
@@ -4190,7 +4264,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.84
+        "hpScale": 3.6
        }
       ]
      },
@@ -4212,7 +4286,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -4220,7 +4294,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
@@ -4228,7 +4302,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
@@ -4236,7 +4310,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_tang_bat_ho_6",
@@ -4244,7 +4318,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 4.2
        }
       ]
      }
@@ -4427,11 +4501,11 @@
    }
   },
   {
-   "hpMultiplier": 2.1,
+   "hpMultiplier": 1.7,
    "balance": {
-    "randomWinWithExpectedGear": 0.4375,
+    "randomWinWithExpectedGear": 0.3541666666666667,
     "botWinRate": 1,
-    "botLivesAvg": 20.333333333333332,
+    "botLivesAvg": 18,
     "target": 0.4166666666666667
    },
    "stage": {
@@ -4457,31 +4531,27 @@
       },
       {
        "x": 271,
-       "y": 329
-      },
-      {
-       "x": 103,
-       "y": 329
-      },
-      {
-       "x": 103,
-       "y": 253
-      },
-      {
-       "x": 271,
-       "y": 253
-      },
-      {
-       "x": 271,
-       "y": 177
-      },
-      {
-       "x": 103,
-       "y": 177
+       "y": 209
       },
       {
        "x": 187,
-       "y": 177
+       "y": 209
+      },
+      {
+       "x": 187,
+       "y": 349
+      },
+      {
+       "x": 103,
+       "y": 349
+      },
+      {
+       "x": 103,
+       "y": 163
+      },
+      {
+       "x": 187,
+       "y": 163
       },
       {
        "x": 187,
@@ -4492,58 +4562,53 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 169,
-      "y": 213
+      "x": 144,
+      "y": 248
      },
      {
       "id": "pad_2",
-      "x": 219,
-      "y": 213
+      "x": 224,
+      "y": 308
      },
      {
       "id": "pad_3",
-      "x": 119,
-      "y": 213
+      "x": 224,
+      "y": 253
      },
      {
       "id": "pad_4",
-      "x": 204,
-      "y": 293
+      "x": 224,
+      "y": 363
      },
      {
       "id": "pad_5",
-      "x": 169,
-      "y": 368
+      "x": 229,
+      "y": 168
      },
      {
       "id": "pad_6",
-      "x": 219,
-      "y": 368
+      "x": 154,
+      "y": 388
      },
      {
       "id": "pad_7",
-      "x": 254,
-      "y": 293
+      "x": 149,
+      "y": 298
      },
      {
       "id": "pad_8",
-      "x": 154,
-      "y": 293
+      "x": 129,
+      "y": 428
      },
      {
       "id": "pad_9",
-      "x": 144,
-      "y": 408
+      "x": 279,
+      "y": 168
      },
      {
       "id": "pad_10",
-      "x": 119,
-      "y": 368
-     },
-     {
-      "id": "pad_11",
-      "x": 94,
-      "y": 408
+      "x": 104,
+      "y": 388
      }
     ],
     "waves": [
@@ -4562,7 +4627,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.1
+        "hpScale": 1.7
        }
       ]
      },
@@ -4581,7 +4646,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.42
+        "hpScale": 1.95
        }
       ]
      },
@@ -4601,7 +4666,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.73
+        "hpScale": 2.21
        },
        {
         "enemyId": "ge_tang_bat_ho_2",
@@ -4609,7 +4674,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.73
+        "hpScale": 2.21
        }
       ]
      },
@@ -4629,7 +4694,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.05
+        "hpScale": 2.47
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -4637,7 +4702,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.05
+        "hpScale": 2.47
        }
       ]
      },
@@ -4657,7 +4722,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.57
+        "hpScale": 2.89
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -4665,7 +4730,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.57
+        "hpScale": 2.89
        }
       ]
      },
@@ -4686,7 +4751,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 3.4
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -4694,7 +4759,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 3.4
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
@@ -4702,7 +4767,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 3.4
        }
       ]
      },
@@ -4723,7 +4788,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 4.08
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
@@ -4731,7 +4796,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 4.08
        },
        {
         "enemyId": "ge_tang_bat_ho_1",
@@ -4739,7 +4804,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 4.08
        }
       ]
      },
@@ -4762,7 +4827,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.88
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_tang_bat_ho_2",
@@ -4770,7 +4835,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.88
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -4778,7 +4843,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.88
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
@@ -4786,7 +4851,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.88
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
@@ -4794,7 +4859,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.88
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_tang_bat_ho_6",
@@ -4802,7 +4867,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.88
+        "hpScale": 4.76
        }
       ]
      }
@@ -4970,21 +5035,16 @@
       "padId": "pad_10",
       "defId": "gt_pho_ca_phe_retro",
       "preferredBranch": "B"
-     },
-     {
-      "padId": "pad_11",
-      "defId": "gt_tang_bat_ho_sua_nanh",
-      "preferredBranch": "A"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 2,
+   "hpMultiplier": 2.1,
    "balance": {
-    "randomWinWithExpectedGear": 0.3333333333333333,
+    "randomWinWithExpectedGear": 0.3541666666666667,
     "botWinRate": 1,
-    "botLivesAvg": 19,
+    "botLivesAvg": 19.666666666666668,
     "target": 0.38333333333333336
    },
    "stage": {
@@ -5005,31 +5065,77 @@
        "y": 428
       },
       {
-       "x": 270,
+       "x": 89,
        "y": 428
       },
       {
-       "x": 270,
-       "y": 330
+       "x": 89,
+       "y": 290
+      },
+      {
+       "x": 179,
+       "y": 290
+      },
+      {
+       "x": 179,
+       "y": 244
       },
       {
        "x": 89,
-       "y": 330
+       "y": 244
       },
       {
        "x": 89,
-       "y": 231
-      },
-      {
-       "x": 270,
-       "y": 231
+       "y": 133
       },
       {
        "x": 270,
        "y": 133
       },
       {
+       "x": 179,
+       "y": 133
+      },
+      {
+       "x": 179,
+       "y": 107
+      }
+     ],
+     [
+      {
+       "x": 179,
+       "y": 520
+      },
+      {
+       "x": 179,
+       "y": 428
+      },
+      {
+       "x": 270,
+       "y": 428
+      },
+      {
+       "x": 270,
+       "y": 290
+      },
+      {
+       "x": 179,
+       "y": 290
+      },
+      {
+       "x": 179,
+       "y": 244
+      },
+      {
        "x": 89,
+       "y": 244
+      },
+      {
+       "x": 89,
+       "y": 133
+      },
+      {
+       "x": 270,
        "y": 133
       },
       {
@@ -5045,63 +5151,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 175,
-      "y": 184
+      "x": 180,
+      "y": 194
      },
      {
       "id": "pad_2",
-      "x": 220,
-      "y": 169
+      "x": 135,
+      "y": 204
      },
      {
       "id": "pad_3",
-      "x": 125,
-      "y": 189
+      "x": 225,
+      "y": 204
      },
      {
       "id": "pad_4",
-      "x": 175,
-      "y": 374
+      "x": 180,
+      "y": 339
      },
      {
       "id": "pad_5",
-      "x": 185,
-      "y": 279
+      "x": 135,
+      "y": 329
      },
      {
       "id": "pad_6",
-      "x": 220,
+      "x": 170,
       "y": 384
      },
      {
       "id": "pad_7",
-      "x": 80,
-      "y": 169
+      "x": 225,
+      "y": 329
      },
      {
       "id": "pad_8",
-      "x": 145,
-      "y": 409
+      "x": 265,
+      "y": 229
      },
      {
       "id": "pad_9",
-      "x": 135,
-      "y": 269
+      "x": 215,
+      "y": 374
      },
      {
       "id": "pad_10",
-      "x": 230,
-      "y": 269
+      "x": 215,
+      "y": 254
      },
      {
       "id": "pad_11",
-      "x": 275,
-      "y": 279
+      "x": 255,
+      "y": 169
      },
      {
       "id": "pad_12",
-      "x": 115,
-      "y": 369
+      "x": 125,
+      "y": 374
      }
     ],
     "waves": [
@@ -5120,7 +5226,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2
+        "hpScale": 2.1
        }
       ]
      },
@@ -5138,8 +5244,8 @@
         "count": 2,
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.3
+        "pathIndex": 1,
+        "hpScale": 2.42
        }
       ]
      },
@@ -5159,15 +5265,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.6
+        "hpScale": 2.73
        },
        {
         "enemyId": "ge_tang_bat_ho_2",
         "count": 2,
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 2.6
+        "pathIndex": 1,
+        "hpScale": 2.73
        }
       ]
      },
@@ -5186,8 +5292,8 @@
         "count": 7,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.9
+        "pathIndex": 1,
+        "hpScale": 3.05
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -5195,7 +5301,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.9
+        "hpScale": 3.05
        }
       ]
      },
@@ -5215,15 +5321,15 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.4
+        "hpScale": 3.57
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
         "count": 5,
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 3.4
+        "pathIndex": 1,
+        "hpScale": 3.57
        }
       ]
      },
@@ -5243,8 +5349,8 @@
         "count": 8,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 4
+        "pathIndex": 1,
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -5252,15 +5358,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
         "count": 3,
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 4
+        "pathIndex": 1,
+        "hpScale": 4.2
        }
       ]
      },
@@ -5281,15 +5387,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.8
+        "hpScale": 5.04
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
         "count": 5,
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 4.8
+        "pathIndex": 1,
+        "hpScale": 5.04
        },
        {
         "enemyId": "ge_tang_bat_ho_1",
@@ -5297,7 +5403,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.8
+        "hpScale": 5.04
        }
       ]
      },
@@ -5319,8 +5425,8 @@
         "count": 9,
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 5.6
+        "pathIndex": 1,
+        "hpScale": 5.88
        },
        {
         "enemyId": "ge_tang_bat_ho_2",
@@ -5328,15 +5434,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 5.88
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
         "count": 6,
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 5.6
+        "pathIndex": 1,
+        "hpScale": 5.88
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
@@ -5344,15 +5450,15 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 5.88
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
         "count": 3,
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 5.6
+        "pathIndex": 1,
+        "hpScale": 5.88
        },
        {
         "enemyId": "ge_tang_bat_ho_6",
@@ -5360,7 +5466,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.6
+        "hpScale": 5.88
        }
       ]
      }
@@ -5543,11 +5649,11 @@
    }
   },
   {
-   "hpMultiplier": 2.4,
+   "hpMultiplier": 2.2,
    "balance": {
-    "randomWinWithExpectedGear": 0.3333333333333333,
+    "randomWinWithExpectedGear": 0.3125,
     "botWinRate": 1,
-    "botLivesAvg": 21,
+    "botLivesAvg": 15,
     "target": 0.35000000000000003
    },
    "stage": {
@@ -5572,32 +5678,24 @@
        "y": 462
       },
       {
-       "x": 271,
-       "y": 374
-      },
-      {
        "x": 88,
-       "y": 374
-      },
-      {
-       "x": 88,
-       "y": 287
+       "y": 462
       },
       {
        "x": 271,
-       "y": 287
+       "y": 345
+      },
+      {
+       "x": 88,
+       "y": 345
       },
       {
        "x": 271,
-       "y": 200
+       "y": 229
       },
       {
        "x": 88,
-       "y": 200
-      },
-      {
-       "x": 88,
-       "y": 112
+       "y": 229
       },
       {
        "x": 271,
@@ -5616,63 +5714,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 184,
-      "y": 163
-     },
-     {
-      "id": "pad_2",
-      "x": 174,
-      "y": 413
-     },
-     {
-      "id": "pad_3",
-      "x": 139,
-      "y": 148
-     },
-     {
-      "id": "pad_4",
-      "x": 234,
-      "y": 158
-     },
-     {
-      "id": "pad_5",
       "x": 219,
       "y": 423
      },
      {
+      "id": "pad_2",
+      "x": 219,
+      "y": 188
+     },
+     {
+      "id": "pad_3",
+      "x": 144,
+      "y": 383
+     },
+     {
+      "id": "pad_4",
+      "x": 149,
+      "y": 143
+     },
+     {
+      "id": "pad_5",
+      "x": 259,
+      "y": 163
+     },
+     {
       "id": "pad_6",
-      "x": 174,
-      "y": 238
+      "x": 264,
+      "y": 413
      },
      {
       "id": "pad_7",
-      "x": 184,
-      "y": 328
+      "x": 139,
+      "y": 268
      },
      {
       "id": "pad_8",
-      "x": 279,
-      "y": 148
+      "x": 224,
+      "y": 303
      },
      {
       "id": "pad_9",
-      "x": 119,
-      "y": 243
+      "x": 104,
+      "y": 408
      },
      {
       "id": "pad_10",
-      "x": 129,
-      "y": 423
+      "x": 109,
+      "y": 168
      },
      {
       "id": "pad_11",
-      "x": 239,
-      "y": 323
+      "x": 99,
+      "y": 123
      },
      {
       "id": "pad_12",
-      "x": 224,
-      "y": 243
+      "x": 94,
+      "y": 278
      }
     ],
     "waves": [
@@ -5691,7 +5789,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.4
+        "hpScale": 2.2
        }
       ]
      },
@@ -5710,7 +5808,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.76
+        "hpScale": 2.53
        }
       ]
      },
@@ -5730,7 +5828,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.12
+        "hpScale": 2.86
        },
        {
         "enemyId": "ge_tang_bat_ho_2",
@@ -5738,7 +5836,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.12
+        "hpScale": 2.86
        }
       ]
      },
@@ -5758,7 +5856,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.48
+        "hpScale": 3.19
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -5766,7 +5864,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.48
+        "hpScale": 3.19
        }
       ]
      },
@@ -5786,7 +5884,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.08
+        "hpScale": 3.74
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -5794,7 +5892,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.08
+        "hpScale": 3.74
        }
       ]
      },
@@ -5815,7 +5913,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.8
+        "hpScale": 4.4
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -5823,7 +5921,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.8
+        "hpScale": 4.4
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
@@ -5831,7 +5929,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.8
+        "hpScale": 4.4
        }
       ]
      },
@@ -5852,7 +5950,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.76
+        "hpScale": 5.28
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
@@ -5860,7 +5958,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.76
+        "hpScale": 5.28
        },
        {
         "enemyId": "ge_tang_bat_ho_1",
@@ -5868,7 +5966,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.76
+        "hpScale": 5.28
        }
       ]
      },
@@ -5891,7 +5989,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 6.72
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_tang_bat_ho_2",
@@ -5899,7 +5997,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.72
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_tang_bat_ho_3",
@@ -5907,7 +6005,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.72
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_tang_bat_ho_4",
@@ -5915,7 +6013,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.72
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_tang_bat_ho_5",
@@ -5923,7 +6021,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.72
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_tang_bat_ho_6",
@@ -5931,7 +6029,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.72
+        "hpScale": 6.16
        }
       ]
      }
