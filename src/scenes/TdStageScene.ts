@@ -12,7 +12,7 @@ import { BETTER_MIN, itemScoreDelta, RARITY_LABEL, statText, type GearItem, type
 import { TutorialController } from '../core/tutorial';
 import { ULTIMATE_COOLDOWN_SEC, ULTIMATE_MIN_STAGE, ultimateNameFor, ULTIMATE_ROLE_TEXT } from '../core/ultimates';
 import { runBotTurn } from '../core/tdBot';
-import { liveBotAct, LIVE_THINK_SEC, type LivePlan } from '../core/liveBot';
+import { liveBotAct, LIVE_THINK_SEC, pickBestPlan, type LivePlan } from '../core/liveBot';
 import { isLiveActive, isLiveMachine, liveOnStageEnd, registerLiveHost, type LiveStageData } from '../game/liveMode';
 import {
   ALL_ENEMY_DEFINITIONS as ENEMY_DEFINITIONS,
@@ -260,6 +260,12 @@ export class TdStageScene extends Phaser.Scene {
   /* ---- Chế độ LIVE (Claude, game/liveMode.ts) ---- */
   private liveMode = false;
   private livePlan: LivePlan | null = null;
+  /* ---- 🤖 Máy chơi giúp trong màn thường (anh Kha 02/12): bấm là máy chơi thay từ đúng chỗ đó, chạm là lấy lại.
+   *      Màn có máy giúp: thắng không tính sao, không rơi đồ (anh Kha chốt). ---- */
+  private assistOn = false;
+  private assistUsed = false;
+  private assistPlan: LivePlan | null = null;
+  private assistRoot: HTMLDivElement | null = null;
   private liveClock = 0;
   private liveNextThink = 0;
 
@@ -475,6 +481,9 @@ export class TdStageScene extends Phaser.Scene {
     this.paused = false;
     this.autoBotEnabled = isVideoMode && isBotQuery && !this.liveMode;
     this.livePlan = data?.live?.plan ?? null;
+    this.assistOn = false;
+    this.assistUsed = false;
+    this.assistPlan = null;
     this.liveClock = 0;
     this.liveNextThink = 0;
     if (this.liveMode) registerLiveHost(this, Boolean(this.livePlan));
@@ -850,17 +859,63 @@ export class TdStageScene extends Phaser.Scene {
     this.refreshHud();
   }
 
+  private mountAssist(container: HTMLElement): void {
+    const root = document.createElement('div');
+    root.className = 'td-assist';
+    root.innerHTML = `
+      <div class="gp-watch-catch td-assist-catch" data-testid="assist-catch" hidden>
+        <div class="gp-watch-pill">👆 Chạm để tự chơi tiếp từ đây</div>
+      </div>
+      <button type="button" class="td-assist-btn" data-testid="btn-assist" title="Máy chơi thay từ chỗ này (màn có máy giúp không tính sao, không rơi đồ)">🤖 Máy chơi</button>`;
+    container.appendChild(root);
+    this.assistRoot = root;
+    root.querySelector('.td-assist-btn')?.addEventListener('click', () => this.setAssist(true));
+    root.querySelector('.td-assist-catch')?.addEventListener('pointerdown', (ev) => {
+      ev.preventDefault();
+      ev.stopPropagation();
+      this.setAssist(false);
+    });
+  }
+
+  private setAssist(on: boolean): void {
+    if (on && this.engine.status !== 'playing') return;
+    this.assistOn = on;
+    sound.playUiClick();
+    if (on) {
+      this.assistUsed = true;
+      this.liveNextThink = this.liveClock;
+      if (!this.assistPlan) {
+        void pickBestPlan(this.engine.stage, { gear: this.engine.gear, loadout: this.engine.loadout ?? undefined }, 8).then((c) => {
+          this.assistPlan = c.plan;
+        });
+      }
+      this.spawnFloatingLabel(this.scale.width / 2, this.scale.height * 0.4, '🤖 Máy chơi giúp — không tính sao', '#ffe066', 15, true);
+    } else {
+      this.spawnFloatingLabel(this.scale.width / 2, this.scale.height * 0.4, '🙋 Bạn chơi tiếp', '#a7f3d0', 15, true);
+    }
+    this.syncAssist();
+  }
+
+  private syncAssist(): void {
+    const r = this.assistRoot;
+    if (!r) return;
+    const playing = this.engine.status === 'playing';
+    r.querySelector<HTMLElement>('.td-assist-catch')!.hidden = !(this.assistOn && playing);
+    r.querySelector<HTMLElement>('.td-assist-btn')!.hidden = this.assistOn || !playing;
+  }
+
   public tickSimulation(simDt: number): void {
     if (this.engine.status !== 'playing') return;
     if (this.autoBotEnabled) {
       runBotTurn(this.engine);
     }
-    if (this.livePlan && isLiveMachine()) {
+    const botPlan = this.livePlan && isLiveMachine() ? this.livePlan : this.assistOn ? this.assistPlan : null;
+    if (botPlan) {
       this.liveClock += simDt;
       if (this.liveClock >= this.liveNextThink) {
         // Nhịp như người: mỗi lần nghĩ cách nhau ~0.8–1.2 lần nhịp chuẩn
         this.liveNextThink = this.liveClock + LIVE_THINK_SEC * (0.8 + Math.random() * 0.4);
-        const act = liveBotAct(this.engine, this.livePlan);
+        const act = liveBotAct(this.engine, botPlan);
         if (act) {
           if (act.kind === 'build' || act.kind === 'upgrade' || act.kind === 'ult_unlock') sound.playBuildOrUpgrade();
           const icon = { build: '＋', upgrade: '⬆', ult_unlock: '★', ult: '💥', vehicle: '🛵' }[act.kind];
@@ -950,6 +1005,8 @@ export class TdStageScene extends Phaser.Scene {
       if (this.engine.status === 'won' && !this.reduceMotion) {
         for (let i = 0; i < 3; i += 1) this.spawnVictoryFirework();
       }
+      this.assistOn = false;
+      this.syncAssist();
       this.showStageResultModal();
       if (this.liveMode) liveOnStageEnd(this.engine.status === 'won');
     }
@@ -2054,7 +2111,7 @@ export class TdStageScene extends Phaser.Scene {
       } else if (ev.type === 'stage_win') {
         sound.playVictory();
         const stars = calculateStarRating(this.engine.lives, this.engine.maxLives);
-        if (stars !== 0 && !this.liveMode) {
+        if (stars !== 0 && !this.liveMode && !this.assistUsed) {
           const st = this.engine.stage;
           const save0 = loadTdSave();
           const firstWin = !((save0.starsByStage[st.id] ?? 0) > 0);
@@ -3533,6 +3590,8 @@ export class TdStageScene extends Phaser.Scene {
     container.appendChild(modalHolder);
     this.modalRoot = modalHolder;
 
+    if (!this.liveMode) this.mountAssist(container);
+
     this.tutorialView = new TutorialOverlayView(container);
 
     const pauseHolder = document.createElement('div');
@@ -4240,7 +4299,9 @@ export class TdStageScene extends Phaser.Scene {
             ? 'ổ bánh'
             : 'đôi giày';
     // Gọn chữ (Claude 24/11): thắng chỉ báo còn lành; thua 1 mẹo ngắn
-    const descText = isWin
+    const descText = isWin && this.assistUsed && !this.liveMode
+      ? '🤖 Máy có chơi giúp nên không tính sao, không rơi đồ. Tự chơi trọn màn để lấy sao nhé!'
+      : isWin
       ? `${stageName} • ${this.engine.getTotalWaves()} đợt • còn lành ${this.engine.lives}/${this.engine.maxLives} ${unitLabel}`
       : isStage4 || isRealStreet
         ? '💡 Mở 🎒 mặc đồ mới · chọn món khắc hành quái'
