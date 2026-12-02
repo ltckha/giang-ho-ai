@@ -1768,7 +1768,7 @@ export class TdStageScene extends Phaser.Scene {
       } else if (ev.type === 'stage_event') {
         // Biến cố giữa trận / trùm con / trùm nổi giận (src/core/stageEvents.ts)
         sound.playUltimateUnlock();
-        this.spawnFloatingLabel(this.scale.width / 2, this.scale.height * 0.36, ev.text ?? '', '#ffe066', 16, true);
+        this.showStageEventBanner(ev.text ?? '');
       } else if (ev.type === 'element_shift' && ev.element) {
         // Trùm đổi hành (Mùa Nồm 3 hành / Bão Lốc Cuối Mùa 5 hành): đổi hình/màu Trùm, chữ lớn "Đổi hành!" + biểu tượng, rung nhẹ
         sound.playBossShift();
@@ -2906,6 +2906,31 @@ export class TdStageScene extends Phaser.Scene {
         <div class="td-boss-shift-text">
           <div class="td-boss-shift-title" style="color:${elInfo.colorHex}">Đổi hành! • ${elInfo.label}</div>
           <div class="td-boss-shift-sub">${counterTipByEl[element]}</div>
+        </div>
+      </div>
+    `;
+  }
+
+  /** Biến cố giữa trận: băng rôn rõ chữ 3 giây (anh Kha 02/12: chữ nổi giữa sân bị chìm vào nền) */
+  private showStageEventBanner(text: string): void {
+    if (!this.bossBannerRoot || !text) return;
+    const t = tr(text);
+    const cut = t.indexOf('!');
+    const title = cut > 0 ? t.slice(0, cut + 1) : t;
+    const sub = cut > 0 ? t.slice(cut + 1).trim() : '';
+    // Trùm nổi giận nổ ra cùng lúc "Đổi hành!": thêm 1 dòng vào băng rôn đang hiện, không đè mất mẹo khắc chế
+    const live = this.bossBannerTimer > 0 ? this.bossBannerRoot.querySelector('.td-boss-shift-text') : null;
+    if (live) {
+      live.insertAdjacentHTML('beforeend', `<div class="td-boss-shift-sub" style="color:#ffb4a8">${t}</div>`);
+      this.bossBannerTimer = Math.max(this.bossBannerTimer, 3);
+      return;
+    }
+    this.bossBannerTimer = 3;
+    this.bossBannerRoot.innerHTML = `
+      <div class="td-boss-shift-banner td-event-banner ${this.reduceMotion ? 'no-anim' : ''}" data-testid="td-event-banner" style="border-color:#ffe066">
+        <div class="td-boss-shift-text">
+          <div class="td-boss-shift-title" style="color:#ffe066">${title}</div>
+          ${sub ? `<div class="td-boss-shift-sub">${sub}</div>` : ''}
         </div>
       </div>
     `;

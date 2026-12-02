@@ -1,8 +1,8 @@
 {
  "generatedBy": "tools/level-maker/make-street.ts",
- "hpMultiplier": 1.1,
+ "hpMultiplier": 1,
  "balance": {
-  "randomWinWithExpectedGear": 0.25,
+  "randomWinWithExpectedGear": 0.2916666666666667,
   "botWinRate": 1,
   "botLivesAvg": 13.333333333333334,
   "gearTier": "after_street_1"
@@ -185,7 +185,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 1.1
+      "hpScale": 1
      }
     ]
    },
@@ -204,7 +204,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 1.26
+      "hpScale": 1.15
      }
     ]
    },
@@ -224,7 +224,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 1.43
+      "hpScale": 1.3
      },
      {
       "enemyId": "ge_pho_ca_phe_p2",
@@ -232,7 +232,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 1.43
+      "hpScale": 1.3
      }
     ]
    },
@@ -252,7 +252,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 1.6
+      "hpScale": 1.45
      },
      {
       "enemyId": "ge_pho_ca_phe_p3",
@@ -260,7 +260,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 1.6
+      "hpScale": 1.45
      }
     ]
    },
@@ -280,7 +280,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 1.87
+      "hpScale": 1.7
      },
      {
       "enemyId": "ge_pho_ca_phe_p3",
@@ -288,7 +288,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 1.87
+      "hpScale": 1.7
      }
     ]
    },
@@ -309,7 +309,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 2.2
+      "hpScale": 2
      },
      {
       "enemyId": "ge_pho_ca_phe_p3",
@@ -317,7 +317,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 2.2
+      "hpScale": 2
      },
      {
       "enemyId": "ge_pho_ca_phe_p5",
@@ -325,7 +325,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 2.2
+      "hpScale": 2
      }
     ]
    },
@@ -346,7 +346,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 2.64
+      "hpScale": 2.4
      },
      {
       "enemyId": "ge_pho_ca_phe_p4",
@@ -354,7 +354,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 2.64
+      "hpScale": 2.4
      },
      {
       "enemyId": "ge_pho_ca_phe_p1",
@@ -362,7 +362,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 2.64
+      "hpScale": 2.4
      }
     ]
    },
@@ -383,7 +383,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 3.08
+      "hpScale": 2.8
      },
      {
       "enemyId": "ge_pho_ca_phe_p4",
@@ -391,7 +391,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3.08
+      "hpScale": 2.8
      },
      {
       "enemyId": "ge_pho_ca_phe_p6",
@@ -399,7 +399,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 3.08
+      "hpScale": 2.8
      }
     ]
    },
@@ -420,7 +420,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 3.52
+      "hpScale": 3.2
      },
      {
       "enemyId": "ge_pho_ca_phe_p5",
@@ -428,7 +428,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 3.52
+      "hpScale": 3.2
      },
      {
       "enemyId": "ge_pho_ca_phe_p1",
@@ -436,7 +436,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3.52
+      "hpScale": 3.2
      }
     ]
    },
@@ -457,7 +457,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0,
       "pathIndex": 1,
-      "hpScale": 3.96
+      "hpScale": 3.6
      },
      {
       "enemyId": "ge_pho_ca_phe_p6",
@@ -465,7 +465,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3.96
+      "hpScale": 3.6
      },
      {
       "enemyId": "ge_pho_ca_phe_p2",
@@ -473,7 +473,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 3.96
+      "hpScale": 3.6
      }
     ]
    },
@@ -496,7 +496,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 4.4
+      "hpScale": 4
      },
      {
       "enemyId": "ge_pho_ca_phe_p2",
@@ -504,7 +504,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 4.4
+      "hpScale": 4
      },
      {
       "enemyId": "ge_pho_ca_phe_p3",
@@ -512,7 +512,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 4.4
+      "hpScale": 4
      },
      {
       "enemyId": "ge_pho_ca_phe_p4",
@@ -520,7 +520,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 4.4
+      "hpScale": 4
      },
      {
       "enemyId": "ge_pho_ca_phe_p5",
@@ -528,7 +528,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 4.4
+      "hpScale": 4
      },
      {
       "enemyId": "ge_pho_ca_phe_p6",
@@ -536,7 +536,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 1,
-      "hpScale": 4.4
+      "hpScale": 4
      },
      {
       "enemyId": "ge_pho_ca_phe_trum",
@@ -544,7 +544,7 @@
       "intervalSec": 1,
       "delayBeforeSec": 3,
       "pathIndex": 0,
-      "hpScale": 0.66
+      "hpScale": 0.6
      }
     ]
    }
@@ -702,9 +702,9 @@
  },
  "shops": [
   {
-   "hpMultiplier": 1.1,
+   "hpMultiplier": 1.5,
    "balance": {
-    "randomWinWithExpectedGear": 0.6666666666666666,
+    "randomWinWithExpectedGear": 0.6458333333333334,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.65
@@ -732,18 +732,26 @@
       },
       {
        "x": 252,
-       "y": 301
+       "y": 345
       },
       {
        "x": 112,
-       "y": 301
+       "y": 345
       },
       {
        "x": 112,
-       "y": 170
+       "y": 257
       },
       {
        "x": 252,
+       "y": 257
+      },
+      {
+       "x": 252,
+       "y": 170
+      },
+      {
+       "x": 112,
        "y": 170
       },
       {
@@ -759,33 +767,58 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 193,
-      "y": 236
+      "x": 158,
+      "y": 221
      },
      {
       "id": "pad_2",
-      "x": 173,
-      "y": 376
+      "x": 208,
+      "y": 221
      },
      {
       "id": "pad_3",
-      "x": 248,
-      "y": 226
+      "x": 158,
+      "y": 381
      },
      {
       "id": "pad_4",
-      "x": 123,
-      "y": 401
+      "x": 208,
+      "y": 296
      },
      {
       "id": "pad_5",
-      "x": 128,
-      "y": 346
+      "x": 113,
+      "y": 211
      },
      {
       "id": "pad_6",
-      "x": 118,
-      "y": 456
+      "x": 203,
+      "y": 396
+     },
+     {
+      "id": "pad_7",
+      "x": 163,
+      "y": 306
+     },
+     {
+      "id": "pad_8",
+      "x": 143,
+      "y": 426
+     },
+     {
+      "id": "pad_9",
+      "x": 253,
+      "y": 306
+     },
+     {
+      "id": "pad_10",
+      "x": 113,
+      "y": 391
+     },
+     {
+      "id": "pad_11",
+      "x": 103,
+      "y": 451
      }
     ],
     "waves": [
@@ -804,7 +837,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.1
+        "hpScale": 1.5
        }
       ]
      },
@@ -823,7 +856,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.26
+        "hpScale": 1.73
        }
       ]
      },
@@ -843,7 +876,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.43
+        "hpScale": 1.95
        },
        {
         "enemyId": "ge_pho_ca_phe_3",
@@ -851,7 +884,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.43
+        "hpScale": 1.95
        }
       ]
      },
@@ -871,7 +904,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.6
+        "hpScale": 2.17
        },
        {
         "enemyId": "ge_pho_ca_phe_4",
@@ -879,15 +912,14 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.6
+        "hpScale": 2.17
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Khói Rang Khét & Bụi Chợ Đêm & Đàn Kiến Bu Đường",
+      "title": "Đợt 5: Bụi Chợ Đêm & Đàn Kiến Bu Đường",
       "mainElements": [
-       "hoa",
        "tho",
        "moc"
       ],
@@ -895,20 +927,12 @@
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_3",
-        "count": 5,
-        "intervalSec": 0.85,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 1.87
-       },
-       {
         "enemyId": "ge_pho_ca_phe_2",
         "count": 3,
         "intervalSec": 1.6,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.87
+        "hpScale": 2.55
        },
        {
         "enemyId": "ge_pho_ca_phe_4",
@@ -916,81 +940,63 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.87
+        "hpScale": 2.55
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Đàn Kiến Bu Đường & Khói Rang Khét & Bụi Chợ Đêm",
+      "title": "Đợt 6: Khói Rang Khét & Mọt Hạt",
       "mainElements": [
-       "moc",
        "hoa",
-       "tho"
+       "kim"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_4",
-        "count": 4,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.2
-       },
-       {
         "enemyId": "ge_pho_ca_phe_3",
         "count": 5,
         "intervalSec": 0.85,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.2
+        "hpScale": 3
        },
        {
-        "enemyId": "ge_pho_ca_phe_2",
+        "enemyId": "ge_pho_ca_phe_5",
         "count": 3,
-        "intervalSec": 1.6,
+        "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.2
+        "hpScale": 3
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Bụi Chợ Đêm & Đàn Kiến Bu Đường & Khói Rang Khét",
+      "title": "Đợt 7: Đàn Kiến Bu Đường & Bụi Chợ Đêm",
       "mainElements": [
-       "tho",
        "moc",
-       "hoa"
+       "tho"
       ],
       "earlyBonusMax": 18,
       "clearReward": 17,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_2",
-        "count": 4,
-        "intervalSec": 1.6,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.64
-       },
-       {
         "enemyId": "ge_pho_ca_phe_4",
         "count": 5,
         "intervalSec": 1.2,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.64
+        "hpScale": 3.6
        },
        {
-        "enemyId": "ge_pho_ca_phe_3",
-        "count": 6,
-        "intervalSec": 0.85,
+        "enemyId": "ge_pho_ca_phe_2",
+        "count": 4,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.64
+        "hpScale": 3.6
        }
       ]
      },
@@ -1000,7 +1006,8 @@
       "mainElements": [
        "tho",
        "hoa",
-       "moc"
+       "moc",
+       "kim"
       ],
       "earlyBonusMax": 0,
       "clearReward": 0,
@@ -1011,7 +1018,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.08
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_pho_ca_phe_3",
@@ -1019,7 +1026,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.08
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_pho_ca_phe_4",
@@ -1027,7 +1034,15 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.08
+        "hpScale": 4.2
+       },
+       {
+        "enemyId": "ge_pho_ca_phe_5",
+        "count": 3,
+        "intervalSec": 1.8,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 4.2
        }
       ]
      }
@@ -1162,16 +1177,41 @@
       "padId": "pad_6",
       "defId": "gt_pho_ca_phe_retro",
       "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_7",
+      "defId": "gt_pho_ca_phe_kem_ly",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_pho_ca_phe_cafe_xua",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_pho_ca_phe_cafe_som",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_pho_ca_phe_retro",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_pho_ca_phe_kem_ly",
+      "preferredBranch": "A"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.2,
+   "hpMultiplier": 1.5,
    "balance": {
-    "randomWinWithExpectedGear": 0.6041666666666666,
+    "randomWinWithExpectedGear": 0.5416666666666666,
     "botWinRate": 1,
-    "botLivesAvg": 21,
+    "botLivesAvg": 19.666666666666668,
     "target": 0.6071428571428572
    },
    "stage": {
@@ -1197,18 +1237,26 @@
       },
       {
        "x": 271,
-       "y": 294
+       "y": 342
       },
       {
        "x": 88,
-       "y": 294
+       "y": 342
       },
       {
        "x": 88,
-       "y": 153
+       "y": 247
       },
       {
        "x": 271,
+       "y": 247
+      },
+      {
+       "x": 271,
+       "y": 153
+      },
+      {
+       "x": 88,
        "y": 153
       },
       {
@@ -1224,48 +1272,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 169,
-      "y": 224
-     },
-     {
-      "id": "pad_2",
-      "x": 224,
-      "y": 224
-     },
-     {
-      "id": "pad_3",
-      "x": 189,
-      "y": 364
-     },
-     {
-      "id": "pad_4",
-      "x": 274,
+      "x": 174,
       "y": 199
      },
      {
+      "id": "pad_2",
+      "x": 219,
+      "y": 189
+     },
+     {
+      "id": "pad_3",
+      "x": 119,
+      "y": 199
+     },
+     {
+      "id": "pad_4",
+      "x": 174,
+      "y": 389
+     },
+     {
       "id": "pad_5",
-      "x": 134,
-      "y": 379
+      "x": 184,
+      "y": 294
      },
      {
       "id": "pad_6",
-      "x": 134,
-      "y": 434
+      "x": 224,
+      "y": 389
      },
      {
       "id": "pad_7",
-      "x": 89,
-      "y": 464
+      "x": 239,
+      "y": 294
      },
      {
       "id": "pad_8",
-      "x": 84,
-      "y": 339
+      "x": 139,
+      "y": 419
      },
      {
       "id": "pad_9",
-      "x": 84,
-      "y": 409
+      "x": 134,
+      "y": 284
+     },
+     {
+      "id": "pad_10",
+      "x": 114,
+      "y": 379
+     },
+     {
+      "id": "pad_11",
+      "x": 94,
+      "y": 429
+     },
+     {
+      "id": "pad_12",
+      "x": 129,
+      "y": 464
      }
     ],
     "waves": [
@@ -1284,7 +1347,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.2
+        "hpScale": 1.5
        }
       ]
      },
@@ -1303,7 +1366,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.38
+        "hpScale": 1.73
        }
       ]
      },
@@ -1323,7 +1386,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.56
+        "hpScale": 1.95
        },
        {
         "enemyId": "ge_pho_ca_phe_3",
@@ -1331,7 +1394,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.56
+        "hpScale": 1.95
        }
       ]
      },
@@ -1351,7 +1414,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.74
+        "hpScale": 2.17
        },
        {
         "enemyId": "ge_pho_ca_phe_4",
@@ -1359,15 +1422,14 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.74
+        "hpScale": 2.17
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Khói Rang Khét & Bụi Chợ Đêm & Đàn Kiến Bu Đường",
+      "title": "Đợt 5: Bụi Chợ Đêm & Đàn Kiến Bu Đường",
       "mainElements": [
-       "hoa",
        "tho",
        "moc"
       ],
@@ -1375,20 +1437,12 @@
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_3",
-        "count": 5,
-        "intervalSec": 0.85,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.04
-       },
-       {
         "enemyId": "ge_pho_ca_phe_2",
         "count": 3,
         "intervalSec": 1.6,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.04
+        "hpScale": 2.55
        },
        {
         "enemyId": "ge_pho_ca_phe_4",
@@ -1396,81 +1450,63 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.04
+        "hpScale": 2.55
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Đàn Kiến Bu Đường & Khói Rang Khét & Bụi Chợ Đêm",
+      "title": "Đợt 6: Khói Rang Khét & Mọt Hạt",
       "mainElements": [
-       "moc",
        "hoa",
-       "tho"
+       "kim"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_4",
-        "count": 4,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.4
-       },
-       {
         "enemyId": "ge_pho_ca_phe_3",
         "count": 5,
         "intervalSec": 0.85,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.4
+        "hpScale": 3
        },
        {
-        "enemyId": "ge_pho_ca_phe_2",
+        "enemyId": "ge_pho_ca_phe_5",
         "count": 3,
-        "intervalSec": 1.6,
+        "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.4
+        "hpScale": 3
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Bụi Chợ Đêm & Đàn Kiến Bu Đường & Khói Rang Khét",
+      "title": "Đợt 7: Đàn Kiến Bu Đường & Bụi Chợ Đêm",
       "mainElements": [
-       "tho",
        "moc",
-       "hoa"
+       "tho"
       ],
       "earlyBonusMax": 18,
       "clearReward": 17,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_2",
-        "count": 4,
-        "intervalSec": 1.6,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.88
-       },
-       {
         "enemyId": "ge_pho_ca_phe_4",
         "count": 5,
         "intervalSec": 1.2,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.88
+        "hpScale": 3.6
        },
        {
-        "enemyId": "ge_pho_ca_phe_3",
-        "count": 6,
-        "intervalSec": 0.85,
+        "enemyId": "ge_pho_ca_phe_2",
+        "count": 4,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.88
+        "hpScale": 3.6
        }
       ]
      },
@@ -1480,7 +1516,8 @@
       "mainElements": [
        "tho",
        "hoa",
-       "moc"
+       "moc",
+       "kim"
       ],
       "earlyBonusMax": 0,
       "clearReward": 0,
@@ -1491,7 +1528,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.36
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_pho_ca_phe_3",
@@ -1499,7 +1536,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.36
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_pho_ca_phe_4",
@@ -1507,7 +1544,15 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.36
+        "hpScale": 4.2
+       },
+       {
+        "enemyId": "ge_pho_ca_phe_5",
+        "count": 3,
+        "intervalSec": 1.8,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 4.2
        }
       ]
      }
@@ -1656,6 +1701,21 @@
       "padId": "pad_9",
       "defId": "gt_pho_ca_phe_cafe_xua",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_pho_ca_phe_retro",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_pho_ca_phe_cafe_som",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_pho_ca_phe_cafe_xua",
+      "preferredBranch": "B"
      }
     ]
    }
@@ -1663,9 +1723,9 @@
   {
    "hpMultiplier": 1.7,
    "balance": {
-    "randomWinWithExpectedGear": 0.5625,
+    "randomWinWithExpectedGear": 0.5416666666666666,
     "botWinRate": 1,
-    "botLivesAvg": 19.333333333333332,
+    "botLivesAvg": 21,
     "target": 0.5642857142857143
    },
    "stage": {
@@ -1723,33 +1783,58 @@
      },
      {
       "id": "pad_2",
-      "x": 234,
-      "y": 258
+      "x": 134,
+      "y": 233
      },
      {
       "id": "pad_3",
+      "x": 224,
+      "y": 268
+     },
+     {
+      "id": "pad_4",
       "x": 189,
       "y": 388
      },
      {
-      "id": "pad_4",
-      "x": 139,
-      "y": 413
-     },
-     {
       "id": "pad_5",
-      "x": 129,
-      "y": 468
+      "x": 259,
+      "y": 233
      },
      {
       "id": "pad_6",
-      "x": 109,
-      "y": 363
+      "x": 234,
+      "y": 398
      },
      {
       "id": "pad_7",
-      "x": 84,
-      "y": 413
+      "x": 124,
+      "y": 278
+     },
+     {
+      "id": "pad_8",
+      "x": 269,
+      "y": 278
+     },
+     {
+      "id": "pad_9",
+      "x": 144,
+      "y": 398
+     },
+     {
+      "id": "pad_10",
+      "x": 134,
+      "y": 443
+     },
+     {
+      "id": "pad_11",
+      "x": 119,
+      "y": 358
+     },
+     {
+      "id": "pad_12",
+      "x": 94,
+      "y": 403
      }
     ],
     "waves": [
@@ -1849,9 +1934,8 @@
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Đàn Kiến Bu Đường & Khói Rang Khét & Mọt Hạt",
+      "title": "Đợt 5: Khói Rang Khét & Mọt Hạt",
       "mainElements": [
-       "moc",
        "hoa",
        "kim"
       ],
@@ -1859,18 +1943,10 @@
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_4",
-        "count": 4,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.89
-       },
-       {
         "enemyId": "ge_pho_ca_phe_3",
         "count": 5,
         "intervalSec": 0.85,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
         "hpScale": 2.89
        },
@@ -1886,35 +1962,25 @@
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Mọt Hạt & Đàn Kiến Bu Đường & Khói Rang Khét",
+      "title": "Đợt 6: Đàn Kiến Bu Đường & Mốc Bao Hạt",
       "mainElements": [
-       "kim",
-       "moc",
-       "hoa"
+       "moc"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_5",
-        "count": 3,
-        "intervalSec": 1.8,
+        "enemyId": "ge_pho_ca_phe_4",
+        "count": 4,
+        "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
         "hpScale": 3.4
        },
        {
-        "enemyId": "ge_pho_ca_phe_4",
-        "count": 4,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 3.4
-       },
-       {
-        "enemyId": "ge_pho_ca_phe_3",
-        "count": 5,
-        "intervalSec": 0.85,
+        "enemyId": "ge_pho_ca_phe_6",
+        "count": 2,
+        "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
         "hpScale": 3.4
@@ -1923,35 +1989,26 @@
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Khói Rang Khét & Mọt Hạt & Đàn Kiến Bu Đường",
+      "title": "Đợt 7: Mọt Hạt & Khói Rang Khét",
       "mainElements": [
-       "hoa",
        "kim",
-       "moc"
+       "hoa"
       ],
       "earlyBonusMax": 18,
       "clearReward": 17,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_3",
-        "count": 6,
-        "intervalSec": 0.85,
+        "enemyId": "ge_pho_ca_phe_5",
+        "count": 3,
+        "intervalSec": 1.8,
         "delayBeforeSec": 0,
         "pathIndex": 0,
         "hpScale": 4.08
        },
        {
-        "enemyId": "ge_pho_ca_phe_5",
-        "count": 3,
-        "intervalSec": 1.8,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 4.08
-       },
-       {
-        "enemyId": "ge_pho_ca_phe_4",
-        "count": 5,
-        "intervalSec": 1.2,
+        "enemyId": "ge_pho_ca_phe_3",
+        "count": 6,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
         "hpScale": 4.08
@@ -1989,6 +2046,14 @@
         "enemyId": "ge_pho_ca_phe_5",
         "count": 3,
         "intervalSec": 1.8,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 4.76
+       },
+       {
+        "enemyId": "ge_pho_ca_phe_6",
+        "count": 2,
+        "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
         "hpScale": 4.76
@@ -2130,16 +2195,41 @@
       "padId": "pad_7",
       "defId": "gt_pho_ca_phe_cafe_som",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_pho_ca_phe_cafe_xua",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_pho_ca_phe_kem_ly",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_pho_ca_phe_retro",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_pho_ca_phe_cafe_som",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_pho_ca_phe_cafe_xua",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.7,
+   "hpMultiplier": 1.8,
    "balance": {
-    "randomWinWithExpectedGear": 0.5208333333333334,
+    "randomWinWithExpectedGear": 0.5416666666666666,
     "botWinRate": 1,
-    "botLivesAvg": 19.666666666666668,
+    "botLivesAvg": 21,
     "target": 0.5214285714285715
    },
    "stage": {
@@ -2160,16 +2250,24 @@
        "y": 468
       },
       {
-       "x": 88,
+       "x": 263,
        "y": 468
       },
       {
+       "x": 263,
+       "y": 379
+      },
+      {
        "x": 88,
-       "y": 335
+       "y": 379
+      },
+      {
+       "x": 88,
+       "y": 291
       },
       {
        "x": 263,
-       "y": 335
+       "y": 291
       },
       {
        "x": 263,
@@ -2192,38 +2290,58 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 174,
-      "y": 258
+      "x": 164,
+      "y": 248
      },
      {
       "id": "pad_2",
-      "x": 164,
-      "y": 408
+      "x": 209,
+      "y": 238
      },
      {
       "id": "pad_3",
-      "x": 119,
-      "y": 258
+      "x": 169,
+      "y": 418
      },
      {
       "id": "pad_4",
-      "x": 219,
-      "y": 288
+      "x": 114,
+      "y": 248
      },
      {
       "id": "pad_5",
       "x": 219,
-      "y": 418
+      "y": 423
      },
      {
       "id": "pad_6",
-      "x": 219,
-      "y": 473
+      "x": 184,
+      "y": 328
      },
      {
       "id": "pad_7",
-      "x": 264,
-      "y": 383
+      "x": 119,
+      "y": 428
+     },
+     {
+      "id": "pad_8",
+      "x": 234,
+      "y": 328
+     },
+     {
+      "id": "pad_9",
+      "x": 134,
+      "y": 328
+     },
+     {
+      "id": "pad_10",
+      "x": 139,
+      "y": 473
+     },
+     {
+      "id": "pad_11",
+      "x": 84,
+      "y": 458
      }
     ],
     "waves": [
@@ -2242,7 +2360,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.7
+        "hpScale": 1.8
        }
       ]
      },
@@ -2261,27 +2379,27 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.95
+        "hpScale": 2.07
        }
       ]
      },
      {
       "waveNumber": 3,
-      "title": "Đợt 3: Mọt Hạt & Bụi Chợ Đêm",
+      "title": "Đợt 3: Khói Rang Khét & Bụi Chợ Đêm",
       "mainElements": [
-       "kim",
+       "hoa",
        "tho"
       ],
       "earlyBonusMax": 14,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_5",
-        "count": 2,
-        "intervalSec": 1.8,
+        "enemyId": "ge_pho_ca_phe_3",
+        "count": 4,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.21
+        "hpScale": 2.34
        },
        {
         "enemyId": "ge_pho_ca_phe_2",
@@ -2289,16 +2407,16 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.21
+        "hpScale": 2.34
        }
       ]
      },
      {
       "waveNumber": 4,
-      "title": "Đợt 4: Hơi Ẩm Hạt Cà Phê & Mọt Hạt",
+      "title": "Đợt 4: Hơi Ẩm Hạt Cà Phê & Khói Rang Khét",
       "mainElements": [
        "thuy",
-       "kim"
+       "hoa"
       ],
       "earlyBonusMax": 15,
       "clearReward": 15,
@@ -2309,24 +2427,24 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.47
+        "hpScale": 2.61
        },
        {
-        "enemyId": "ge_pho_ca_phe_5",
-        "count": 2,
-        "intervalSec": 1.8,
+        "enemyId": "ge_pho_ca_phe_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.47
+        "hpScale": 2.61
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Hơi Ẩm Hạt Cà Phê & Mọt Hạt",
+      "title": "Đợt 5: Hơi Ẩm Hạt Cà Phê & Khói Rang Khét",
       "mainElements": [
        "thuy",
-       "kim"
+       "hoa"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
@@ -2337,35 +2455,44 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.89
+        "hpScale": 3.06
        },
        {
-        "enemyId": "ge_pho_ca_phe_5",
-        "count": 3,
-        "intervalSec": 1.8,
+        "enemyId": "ge_pho_ca_phe_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.89
+        "hpScale": 3.06
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Bụi Chợ Đêm & Mốc Bao Hạt",
+      "title": "Đợt 6: Hơi Ẩm Hạt Cà Phê & Khói Rang Khét & Mốc Bao Hạt",
       "mainElements": [
-       "tho",
+       "thuy",
+       "hoa",
        "moc"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_pho_ca_phe_1",
+        "count": 8,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.4
+        "hpScale": 3.6
+       },
+       {
+        "enemyId": "ge_pho_ca_phe_3",
+        "count": 5,
+        "intervalSec": 0.85,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 3.6
        },
        {
         "enemyId": "ge_pho_ca_phe_6",
@@ -2373,14 +2500,15 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.4
+        "hpScale": 3.6
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Mọt Hạt & Hơi Ẩm Hạt Cà Phê",
+      "title": "Đợt 7: Bụi Chợ Đêm & Mọt Hạt & Hơi Ẩm Hạt Cà Phê",
       "mainElements": [
+       "tho",
        "kim",
        "thuy"
       ],
@@ -2388,12 +2516,20 @@
       "clearReward": 17,
       "groups": [
        {
+        "enemyId": "ge_pho_ca_phe_2",
+        "count": 4,
+        "intervalSec": 1.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 4.32
+       },
+       {
         "enemyId": "ge_pho_ca_phe_5",
         "count": 3,
         "intervalSec": 1.8,
-        "delayBeforeSec": 0,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.08
+        "hpScale": 4.32
        },
        {
         "enemyId": "ge_pho_ca_phe_1",
@@ -2401,7 +2537,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.08
+        "hpScale": 4.32
        }
       ]
      },
@@ -2411,6 +2547,7 @@
       "mainElements": [
        "thuy",
        "tho",
+       "hoa",
        "kim",
        "moc"
       ],
@@ -2423,7 +2560,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 5.04
        },
        {
         "enemyId": "ge_pho_ca_phe_2",
@@ -2431,7 +2568,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 5.04
+       },
+       {
+        "enemyId": "ge_pho_ca_phe_3",
+        "count": 6,
+        "intervalSec": 0.85,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 5.04
        },
        {
         "enemyId": "ge_pho_ca_phe_5",
@@ -2439,7 +2584,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 5.04
        },
        {
         "enemyId": "ge_pho_ca_phe_6",
@@ -2447,7 +2592,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 5.04
        }
       ]
      }
@@ -2586,16 +2731,36 @@
       "padId": "pad_7",
       "defId": "gt_pho_ca_phe_cafe_som",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_pho_ca_phe_cafe_xua",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_pho_ca_phe_tra_sua",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_pho_ca_phe_retro",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_pho_ca_phe_cafe_som",
+      "preferredBranch": "A"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 2.1,
+   "hpMultiplier": 2.3,
    "balance": {
     "randomWinWithExpectedGear": 0.4791666666666667,
     "botWinRate": 1,
-    "botLivesAvg": 16.333333333333332,
+    "botLivesAvg": 19.333333333333332,
     "target": 0.4785714285714286
    },
    "stage": {
@@ -2621,18 +2786,26 @@
       },
       {
        "x": 271,
-       "y": 313
+       "y": 356
       },
       {
        "x": 94,
-       "y": 313
+       "y": 356
       },
       {
        "x": 94,
-       "y": 185
+       "y": 270
       },
       {
        "x": 271,
+       "y": 270
+      },
+      {
+       "x": 271,
+       "y": 185
+      },
+      {
+       "x": 94,
        "y": 185
       },
       {
@@ -2648,38 +2821,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 180,
-      "y": 246
+      "x": 175,
+      "y": 231
      },
      {
       "id": "pad_2",
-      "x": 235,
-      "y": 251
+      "x": 220,
+      "y": 221
      },
      {
       "id": "pad_3",
-      "x": 200,
+      "x": 175,
       "y": 396
      },
      {
       "id": "pad_4",
-      "x": 155,
-      "y": 366
+      "x": 120,
+      "y": 226
      },
      {
       "id": "pad_5",
+      "x": 190,
+      "y": 316
+     },
+     {
+      "id": "pad_6",
+      "x": 225,
+      "y": 396
+     },
+     {
+      "id": "pad_7",
+      "x": 240,
+      "y": 306
+     },
+     {
+      "id": "pad_8",
       "x": 130,
       "y": 416
      },
      {
-      "id": "pad_6",
-      "x": 105,
-      "y": 466
+      "id": "pad_9",
+      "x": 140,
+      "y": 306
      },
      {
-      "id": "pad_7",
-      "x": 100,
-      "y": 371
+      "id": "pad_10",
+      "x": 140,
+      "y": 461
+     },
+     {
+      "id": "pad_11",
+      "x": 95,
+      "y": 446
+     },
+     {
+      "id": "pad_12",
+      "x": 85,
+      "y": 391
      }
     ],
     "waves": [
@@ -2698,7 +2896,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.1
+        "hpScale": 2.3
        }
       ]
      },
@@ -2717,27 +2915,27 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.42
+        "hpScale": 2.64
        }
       ]
      },
      {
       "waveNumber": 3,
-      "title": "Đợt 3: Đàn Kiến Bu Đường & Bụi Chợ Đêm",
+      "title": "Đợt 3: Khói Rang Khét & Bụi Chợ Đêm",
       "mainElements": [
-       "moc",
+       "hoa",
        "tho"
       ],
       "earlyBonusMax": 14,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_4",
-        "count": 3,
-        "intervalSec": 1.2,
+        "enemyId": "ge_pho_ca_phe_3",
+        "count": 4,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.73
+        "hpScale": 2.99
        },
        {
         "enemyId": "ge_pho_ca_phe_2",
@@ -2745,16 +2943,16 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.73
+        "hpScale": 2.99
        }
       ]
      },
      {
       "waveNumber": 4,
-      "title": "Đợt 4: Hơi Ẩm Hạt Cà Phê & Đàn Kiến Bu Đường",
+      "title": "Đợt 4: Hơi Ẩm Hạt Cà Phê & Khói Rang Khét",
       "mainElements": [
        "thuy",
-       "moc"
+       "hoa"
       ],
       "earlyBonusMax": 15,
       "clearReward": 15,
@@ -2765,24 +2963,24 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.05
+        "hpScale": 3.33
        },
        {
-        "enemyId": "ge_pho_ca_phe_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_pho_ca_phe_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.05
+        "hpScale": 3.33
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Hơi Ẩm Hạt Cà Phê & Đàn Kiến Bu Đường",
+      "title": "Đợt 5: Hơi Ẩm Hạt Cà Phê & Khói Rang Khét",
       "mainElements": [
        "thuy",
-       "moc"
+       "hoa"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
@@ -2793,35 +2991,44 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.57
+        "hpScale": 3.91
        },
        {
-        "enemyId": "ge_pho_ca_phe_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_pho_ca_phe_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.57
+        "hpScale": 3.91
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Bụi Chợ Đêm & Mốc Bao Hạt",
+      "title": "Đợt 6: Hơi Ẩm Hạt Cà Phê & Khói Rang Khét & Mốc Bao Hạt",
       "mainElements": [
-       "tho",
+       "thuy",
+       "hoa",
        "moc"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_pho_ca_phe_1",
+        "count": 8,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 4.6
+       },
+       {
+        "enemyId": "ge_pho_ca_phe_3",
+        "count": 5,
+        "intervalSec": 0.85,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 4.6
        },
        {
         "enemyId": "ge_pho_ca_phe_6",
@@ -2829,14 +3036,15 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 4.6
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Đàn Kiến Bu Đường & Hơi Ẩm Hạt Cà Phê",
+      "title": "Đợt 7: Bụi Chợ Đêm & Đàn Kiến Bu Đường & Hơi Ẩm Hạt Cà Phê",
       "mainElements": [
+       "tho",
        "moc",
        "thuy"
       ],
@@ -2844,12 +3052,20 @@
       "clearReward": 17,
       "groups": [
        {
+        "enemyId": "ge_pho_ca_phe_2",
+        "count": 4,
+        "intervalSec": 1.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 5.52
+       },
+       {
         "enemyId": "ge_pho_ca_phe_4",
         "count": 5,
         "intervalSec": 1.2,
-        "delayBeforeSec": 0,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 5.52
        },
        {
         "enemyId": "ge_pho_ca_phe_1",
@@ -2857,7 +3073,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 5.52
        }
       ]
      },
@@ -2867,6 +3083,7 @@
       "mainElements": [
        "thuy",
        "tho",
+       "hoa",
        "moc"
       ],
       "earlyBonusMax": 0,
@@ -2878,7 +3095,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.88
+        "hpScale": 6.44
        },
        {
         "enemyId": "ge_pho_ca_phe_2",
@@ -2886,7 +3103,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.88
+        "hpScale": 6.44
+       },
+       {
+        "enemyId": "ge_pho_ca_phe_3",
+        "count": 6,
+        "intervalSec": 0.85,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 6.44
        },
        {
         "enemyId": "ge_pho_ca_phe_4",
@@ -2894,7 +3119,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.88
+        "hpScale": 6.44
        },
        {
         "enemyId": "ge_pho_ca_phe_6",
@@ -2902,7 +3127,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.88
+        "hpScale": 6.44
        }
       ]
      }
@@ -3041,14 +3266,39 @@
       "padId": "pad_7",
       "defId": "gt_pho_ca_phe_cafe_som",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_pho_ca_phe_cafe_xua",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_pho_ca_phe_retro",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_pho_ca_phe_san_thuong",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_pho_ca_phe_cafe_som",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_pho_ca_phe_cafe_xua",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.9,
+   "hpMultiplier": 2.4,
    "balance": {
-    "randomWinWithExpectedGear": 0.4375,
+    "randomWinWithExpectedGear": 0.4583333333333333,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.4357142857142857
@@ -3076,18 +3326,26 @@
       },
       {
        "x": 272,
-       "y": 306
+       "y": 350
       },
       {
        "x": 88,
-       "y": 306
+       "y": 350
       },
       {
        "x": 88,
-       "y": 174
+       "y": 262
       },
       {
        "x": 272,
+       "y": 262
+      },
+      {
+       "x": 272,
+       "y": 174
+      },
+      {
+       "x": 88,
        "y": 174
       },
       {
@@ -3103,38 +3361,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 184,
-      "y": 240
+      "x": 174,
+      "y": 220
      },
      {
       "id": "pad_2",
-      "x": 239,
-      "y": 230
+      "x": 219,
+      "y": 210
      },
      {
       "id": "pad_3",
-      "x": 189,
-      "y": 370
+      "x": 119,
+      "y": 220
      },
      {
       "id": "pad_4",
-      "x": 144,
-      "y": 400
+      "x": 174,
+      "y": 390
      },
      {
       "id": "pad_5",
-      "x": 129,
-      "y": 455
+      "x": 184,
+      "y": 300
      },
      {
       "id": "pad_6",
-      "x": 119,
-      "y": 350
+      "x": 224,
+      "y": 395
      },
      {
       "id": "pad_7",
-      "x": 89,
-      "y": 395
+      "x": 234,
+      "y": 300
+     },
+     {
+      "id": "pad_8",
+      "x": 139,
+      "y": 420
+     },
+     {
+      "id": "pad_9",
+      "x": 139,
+      "y": 310
+     },
+     {
+      "id": "pad_10",
+      "x": 279,
+      "y": 310
+     },
+     {
+      "id": "pad_11",
+      "x": 104,
+      "y": 390
+     },
+     {
+      "id": "pad_12",
+      "x": 99,
+      "y": 450
      }
     ],
     "waves": [
@@ -3153,7 +3436,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.9
+        "hpScale": 2.4
        }
       ]
      },
@@ -3172,7 +3455,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.18
+        "hpScale": 2.76
        }
       ]
      },
@@ -3192,7 +3475,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.47
+        "hpScale": 3.12
        },
        {
         "enemyId": "ge_pho_ca_phe_2",
@@ -3200,7 +3483,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.47
+        "hpScale": 3.12
        }
       ]
      },
@@ -3220,7 +3503,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.76
+        "hpScale": 3.48
        },
        {
         "enemyId": "ge_pho_ca_phe_3",
@@ -3228,7 +3511,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.76
+        "hpScale": 3.48
        }
       ]
      },
@@ -3248,7 +3531,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.23
+        "hpScale": 4.08
        },
        {
         "enemyId": "ge_pho_ca_phe_3",
@@ -3256,55 +3539,73 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.23
+        "hpScale": 4.08
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Bụi Chợ Đêm & Đàn Kiến Bu Đường",
+      "title": "Đợt 6: Hơi Ẩm Hạt Cà Phê & Khói Rang Khét & Mọt Hạt",
       "mainElements": [
-       "tho",
-       "moc"
+       "thuy",
+       "hoa",
+       "kim"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_pho_ca_phe_1",
+        "count": 8,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.8
+        "hpScale": 4.8
        },
        {
-        "enemyId": "ge_pho_ca_phe_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_pho_ca_phe_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.8
+        "hpScale": 4.8
+       },
+       {
+        "enemyId": "ge_pho_ca_phe_5",
+        "count": 3,
+        "intervalSec": 1.8,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 4.8
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Khói Rang Khét & Hơi Ẩm Hạt Cà Phê",
+      "title": "Đợt 7: Bụi Chợ Đêm & Đàn Kiến Bu Đường & Hơi Ẩm Hạt Cà Phê",
       "mainElements": [
-       "hoa",
+       "tho",
+       "moc",
        "thuy"
       ],
       "earlyBonusMax": 18,
       "clearReward": 17,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_3",
-        "count": 6,
-        "intervalSec": 0.85,
+        "enemyId": "ge_pho_ca_phe_2",
+        "count": 4,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.56
+        "hpScale": 5.76
+       },
+       {
+        "enemyId": "ge_pho_ca_phe_4",
+        "count": 5,
+        "intervalSec": 1.2,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 5.76
        },
        {
         "enemyId": "ge_pho_ca_phe_1",
@@ -3312,7 +3613,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.56
+        "hpScale": 5.76
        }
       ]
      },
@@ -3323,7 +3624,8 @@
        "thuy",
        "tho",
        "hoa",
-       "moc"
+       "moc",
+       "kim"
       ],
       "earlyBonusMax": 0,
       "clearReward": 0,
@@ -3334,7 +3636,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.32
+        "hpScale": 6.72
        },
        {
         "enemyId": "ge_pho_ca_phe_2",
@@ -3342,7 +3644,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.32
+        "hpScale": 6.72
        },
        {
         "enemyId": "ge_pho_ca_phe_3",
@@ -3350,7 +3652,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.32
+        "hpScale": 6.72
        },
        {
         "enemyId": "ge_pho_ca_phe_4",
@@ -3358,7 +3660,15 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.32
+        "hpScale": 6.72
+       },
+       {
+        "enemyId": "ge_pho_ca_phe_5",
+        "count": 3,
+        "intervalSec": 1.8,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 6.72
        }
       ]
      }
@@ -3497,16 +3807,41 @@
       "padId": "pad_7",
       "defId": "gt_pho_ca_phe_cafe_som",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_pho_ca_phe_cafe_xua",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_pho_ca_phe_kem_bo",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_pho_ca_phe_retro",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_pho_ca_phe_cafe_som",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_pho_ca_phe_cafe_xua",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.7,
+   "hpMultiplier": 1.9,
    "balance": {
-    "randomWinWithExpectedGear": 0.375,
+    "randomWinWithExpectedGear": 0.4166666666666667,
     "botWinRate": 1,
-    "botLivesAvg": 18.333333333333332,
+    "botLivesAvg": 21,
     "target": 0.3928571428571429
    },
    "stage": {
@@ -3532,18 +3867,26 @@
       },
       {
        "x": 112,
-       "y": 301
+       "y": 345
       },
       {
        "x": 252,
-       "y": 301
+       "y": 345
       },
       {
        "x": 252,
-       "y": 170
+       "y": 257
       },
       {
        "x": 112,
+       "y": 257
+      },
+      {
+       "x": 112,
+       "y": 170
+      },
+      {
+       "x": 252,
        "y": 170
       },
       {
@@ -3559,28 +3902,58 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 168,
-      "y": 236
-     },
-     {
-      "id": "pad_2",
-      "x": 188,
-      "y": 376
-     },
-     {
-      "id": "pad_3",
-      "x": 113,
+      "x": 203,
       "y": 221
      },
      {
+      "id": "pad_2",
+      "x": 158,
+      "y": 211
+     },
+     {
+      "id": "pad_3",
+      "x": 203,
+      "y": 381
+     },
+     {
       "id": "pad_4",
-      "x": 238,
-      "y": 401
+      "x": 158,
+      "y": 296
      },
      {
       "id": "pad_5",
-      "x": 233,
-      "y": 346
+      "x": 248,
+      "y": 211
+     },
+     {
+      "id": "pad_6",
+      "x": 158,
+      "y": 391
+     },
+     {
+      "id": "pad_7",
+      "x": 203,
+      "y": 306
+     },
+     {
+      "id": "pad_8",
+      "x": 218,
+      "y": 426
+     },
+     {
+      "id": "pad_9",
+      "x": 113,
+      "y": 306
+     },
+     {
+      "id": "pad_10",
+      "x": 248,
+      "y": 391
+     },
+     {
+      "id": "pad_11",
+      "x": 258,
+      "y": 451
      }
     ],
     "waves": [
@@ -3599,7 +3972,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.7
+        "hpScale": 1.9
        }
       ]
      },
@@ -3618,7 +3991,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.95
+        "hpScale": 2.18
        }
       ]
      },
@@ -3638,7 +4011,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.21
+        "hpScale": 2.47
        },
        {
         "enemyId": "ge_pho_ca_phe_2",
@@ -3646,7 +4019,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.21
+        "hpScale": 2.47
        }
       ]
      },
@@ -3666,7 +4039,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.47
+        "hpScale": 2.76
        },
        {
         "enemyId": "ge_pho_ca_phe_3",
@@ -3674,7 +4047,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.47
+        "hpScale": 2.76
        }
       ]
      },
@@ -3694,7 +4067,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.89
+        "hpScale": 3.23
        },
        {
         "enemyId": "ge_pho_ca_phe_3",
@@ -3702,7 +4075,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.89
+        "hpScale": 3.23
        }
       ]
      },
@@ -3723,7 +4096,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.4
+        "hpScale": 3.8
        },
        {
         "enemyId": "ge_pho_ca_phe_3",
@@ -3731,7 +4104,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.4
+        "hpScale": 3.8
        },
        {
         "enemyId": "ge_pho_ca_phe_5",
@@ -3739,7 +4112,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.4
+        "hpScale": 3.8
        }
       ]
      },
@@ -3760,7 +4133,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.08
+        "hpScale": 4.56
        },
        {
         "enemyId": "ge_pho_ca_phe_4",
@@ -3768,7 +4141,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.08
+        "hpScale": 4.56
        },
        {
         "enemyId": "ge_pho_ca_phe_1",
@@ -3776,7 +4149,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.08
+        "hpScale": 4.56
        }
       ]
      },
@@ -3799,7 +4172,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 5.32
        },
        {
         "enemyId": "ge_pho_ca_phe_2",
@@ -3807,7 +4180,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 5.32
        },
        {
         "enemyId": "ge_pho_ca_phe_3",
@@ -3815,7 +4188,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 5.32
        },
        {
         "enemyId": "ge_pho_ca_phe_4",
@@ -3823,7 +4196,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 5.32
        },
        {
         "enemyId": "ge_pho_ca_phe_5",
@@ -3831,7 +4204,15 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 5.32
+       },
+       {
+        "enemyId": "ge_pho_ca_phe_6",
+        "count": 2,
+        "intervalSec": 2,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 5.32
        }
       ]
      }
@@ -3960,16 +4341,46 @@
       "padId": "pad_5",
       "defId": "gt_pho_ca_phe_cafe_xua",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_6",
+      "defId": "gt_pho_ca_phe_retro",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_7",
+      "defId": "gt_pho_ca_phe_cafe_som",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_tran_phu_tiem_banh",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_pho_ca_phe_cafe_xua",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_pho_ca_phe_retro",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_pho_ca_phe_cafe_som",
+      "preferredBranch": "A"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 2.2,
+   "hpMultiplier": 2.4,
    "balance": {
-    "randomWinWithExpectedGear": 0.375,
+    "randomWinWithExpectedGear": 0.3541666666666667,
     "botWinRate": 1,
-    "botLivesAvg": 20.666666666666668,
+    "botLivesAvg": 18.333333333333332,
     "target": 0.35000000000000003
    },
    "stage": {
@@ -3990,10 +4401,18 @@
        "y": 463
       },
       {
-       "x": 88,
+       "x": 271,
        "y": 463
       },
       {
+       "x": 271,
+       "y": 387
+      },
+      {
+       "x": 88,
+       "y": 387
+      },
+      {
        "x": 88,
        "y": 311
       },
@@ -4003,10 +4422,18 @@
       },
       {
        "x": 271,
+       "y": 235
+      },
+      {
+       "x": 88,
+       "y": 235
+      },
+      {
+       "x": 88,
        "y": 159
       },
       {
-       "x": 88,
+       "x": 271,
        "y": 159
       },
       {
@@ -4023,47 +4450,62 @@
      {
       "id": "pad_1",
       "x": 189,
-      "y": 225
+      "y": 195
      },
      {
       "id": "pad_2",
-      "x": 134,
-      "y": 230
+      "x": 169,
+      "y": 425
      },
      {
       "id": "pad_3",
-      "x": 159,
-      "y": 390
+      "x": 134,
+      "y": 195
      },
      {
       "id": "pad_4",
-      "x": 84,
-      "y": 205
+      "x": 239,
+      "y": 195
      },
      {
       "id": "pad_5",
-      "x": 214,
-      "y": 405
+      "x": 169,
+      "y": 275
      },
      {
       "id": "pad_6",
-      "x": 224,
-      "y": 460
+      "x": 189,
+      "y": 350
      },
      {
       "id": "pad_7",
-      "x": 84,
-      "y": 260
+      "x": 219,
+      "y": 425
      },
      {
       "id": "pad_8",
-      "x": 239,
-      "y": 355
+      "x": 114,
+      "y": 275
      },
      {
       "id": "pad_9",
-      "x": 269,
-      "y": 400
+      "x": 244,
+      "y": 350
+     },
+     {
+      "id": "pad_10",
+      "x": 119,
+      "y": 430
+     },
+     {
+      "id": "pad_11",
+      "x": 219,
+      "y": 275
+     },
+     {
+      "id": "pad_12",
+      "x": 134,
+      "y": 350
      }
     ],
     "waves": [
@@ -4082,63 +4524,63 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.2
+        "hpScale": 2.4
        }
       ]
      },
      {
       "waveNumber": 2,
-      "title": "Đợt 2: Khói Rang Khét",
+      "title": "Đợt 2: Bụi Chợ Đêm",
       "mainElements": [
-       "hoa"
+       "tho"
       ],
       "earlyBonusMax": 13,
       "clearReward": 14,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_3",
-        "count": 4,
-        "intervalSec": 0.85,
+        "enemyId": "ge_pho_ca_phe_2",
+        "count": 2,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.53
+        "hpScale": 2.76
        }
       ]
      },
      {
       "waveNumber": 3,
-      "title": "Đợt 3: Đàn Kiến Bu Đường & Khói Rang Khét",
+      "title": "Đợt 3: Khói Rang Khét & Bụi Chợ Đêm",
       "mainElements": [
-       "moc",
-       "hoa"
+       "hoa",
+       "tho"
       ],
       "earlyBonusMax": 14,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_pho_ca_phe_4",
-        "count": 3,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.86
-       },
-       {
         "enemyId": "ge_pho_ca_phe_3",
         "count": 4,
         "intervalSec": 0.85,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 3.12
+       },
+       {
+        "enemyId": "ge_pho_ca_phe_2",
+        "count": 2,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.86
+        "hpScale": 3.12
        }
       ]
      },
      {
       "waveNumber": 4,
-      "title": "Đợt 4: Hơi Ẩm Hạt Cà Phê & Đàn Kiến Bu Đường",
+      "title": "Đợt 4: Hơi Ẩm Hạt Cà Phê & Khói Rang Khét",
       "mainElements": [
        "thuy",
-       "moc"
+       "hoa"
       ],
       "earlyBonusMax": 15,
       "clearReward": 15,
@@ -4149,24 +4591,24 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.19
+        "hpScale": 3.48
        },
        {
-        "enemyId": "ge_pho_ca_phe_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_pho_ca_phe_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.19
+        "hpScale": 3.48
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Hơi Ẩm Hạt Cà Phê & Đàn Kiến Bu Đường",
+      "title": "Đợt 5: Hơi Ẩm Hạt Cà Phê & Khói Rang Khét",
       "mainElements": [
        "thuy",
-       "moc"
+       "hoa"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
@@ -4177,24 +4619,25 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.74
+        "hpScale": 4.08
        },
        {
-        "enemyId": "ge_pho_ca_phe_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_pho_ca_phe_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.74
+        "hpScale": 4.08
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Hơi Ẩm Hạt Cà Phê & Đàn Kiến Bu Đường & Mốc Bao Hạt",
+      "title": "Đợt 6: Hơi Ẩm Hạt Cà Phê & Khói Rang Khét & Mọt Hạt",
       "mainElements": [
        "thuy",
-       "moc"
+       "hoa",
+       "kim"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
@@ -4205,44 +4648,15 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.4
+        "hpScale": 4.8
        },
-       {
-        "enemyId": "ge_pho_ca_phe_4",
-        "count": 4,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 4.4
-       },
-       {
-        "enemyId": "ge_pho_ca_phe_6",
-        "count": 2,
-        "intervalSec": 2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 4.4
-       }
-      ]
-     },
-     {
-      "waveNumber": 7,
-      "title": "Đợt 7: Khói Rang Khét & Mọt Hạt & Hơi Ẩm Hạt Cà Phê",
-      "mainElements": [
-       "hoa",
-       "kim",
-       "thuy"
-      ],
-      "earlyBonusMax": 18,
-      "clearReward": 17,
-      "groups": [
        {
         "enemyId": "ge_pho_ca_phe_3",
-        "count": 6,
+        "count": 5,
         "intervalSec": 0.85,
-        "delayBeforeSec": 0,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.28
+        "hpScale": 4.8
        },
        {
         "enemyId": "ge_pho_ca_phe_5",
@@ -4250,7 +4664,36 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.28
+        "hpScale": 4.8
+       }
+      ]
+     },
+     {
+      "waveNumber": 7,
+      "title": "Đợt 7: Bụi Chợ Đêm & Đàn Kiến Bu Đường & Hơi Ẩm Hạt Cà Phê",
+      "mainElements": [
+       "tho",
+       "moc",
+       "thuy"
+      ],
+      "earlyBonusMax": 18,
+      "clearReward": 17,
+      "groups": [
+       {
+        "enemyId": "ge_pho_ca_phe_2",
+        "count": 4,
+        "intervalSec": 1.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 5.76
+       },
+       {
+        "enemyId": "ge_pho_ca_phe_4",
+        "count": 5,
+        "intervalSec": 1.2,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 5.76
        },
        {
         "enemyId": "ge_pho_ca_phe_1",
@@ -4258,7 +4701,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.28
+        "hpScale": 5.76
        }
       ]
      },
@@ -4267,6 +4710,7 @@
       "title": "Đợt 8: Giờ cao điểm cả phố",
       "mainElements": [
        "thuy",
+       "tho",
        "hoa",
        "moc",
        "kim"
@@ -4280,7 +4724,15 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 6.72
+       },
+       {
+        "enemyId": "ge_pho_ca_phe_2",
+        "count": 4,
+        "intervalSec": 1.6,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 6.72
        },
        {
         "enemyId": "ge_pho_ca_phe_3",
@@ -4288,7 +4740,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 6.72
        },
        {
         "enemyId": "ge_pho_ca_phe_4",
@@ -4296,7 +4748,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 6.72
        },
        {
         "enemyId": "ge_pho_ca_phe_5",
@@ -4304,7 +4756,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 6.72
        },
        {
         "enemyId": "ge_pho_ca_phe_6",
@@ -4312,7 +4764,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 6.72
        }
       ]
      }
@@ -4461,6 +4913,21 @@
       "padId": "pad_9",
       "defId": "gt_pho_ca_phe_san_thuong",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_pho_ca_phe_retro",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_pho_ca_phe_cafe_som",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_pho_ca_phe_cafe_xua",
+      "preferredBranch": "B"
      }
     ]
    }

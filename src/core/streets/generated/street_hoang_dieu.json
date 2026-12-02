@@ -2,9 +2,9 @@
  "generatedBy": "tools/level-maker/make-street.ts",
  "hpMultiplier": 1.3,
  "balance": {
-  "randomWinWithExpectedGear": 0.3125,
+  "randomWinWithExpectedGear": 0.25,
   "botWinRate": 1,
-  "botLivesAvg": 15.333333333333334,
+  "botLivesAvg": 15,
   "gearTier": "after_street_1"
  },
  "stage": {
@@ -685,9 +685,9 @@
  },
  "shops": [
   {
-   "hpMultiplier": 1,
+   "hpMultiplier": 1.7,
    "balance": {
-    "randomWinWithExpectedGear": 0.7291666666666666,
+    "randomWinWithExpectedGear": 0.6458333333333334,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.65
@@ -715,18 +715,26 @@
       },
       {
        "x": 248,
-       "y": 297
+       "y": 341
       },
       {
        "x": 102,
-       "y": 297
+       "y": 341
       },
       {
        "x": 102,
-       "y": 164
+       "y": 253
       },
       {
        "x": 248,
+       "y": 253
+      },
+      {
+       "x": 248,
+       "y": 164
+      },
+      {
+       "x": 102,
        "y": 164
       },
       {
@@ -742,33 +750,58 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 183,
-      "y": 235
+      "x": 153,
+      "y": 210
      },
      {
       "id": "pad_2",
-      "x": 168,
-      "y": 370
+      "x": 198,
+      "y": 200
      },
      {
       "id": "pad_3",
-      "x": 238,
-      "y": 220
+      "x": 153,
+      "y": 380
      },
      {
       "id": "pad_4",
-      "x": 123,
-      "y": 400
+      "x": 103,
+      "y": 215
      },
      {
       "id": "pad_5",
-      "x": 118,
-      "y": 345
+      "x": 198,
+      "y": 290
      },
      {
       "id": "pad_6",
-      "x": 98,
-      "y": 450
+      "x": 198,
+      "y": 390
+     },
+     {
+      "id": "pad_7",
+      "x": 153,
+      "y": 305
+     },
+     {
+      "id": "pad_8",
+      "x": 243,
+      "y": 300
+     },
+     {
+      "id": "pad_9",
+      "x": 138,
+      "y": 425
+     },
+     {
+      "id": "pad_10",
+      "x": 108,
+      "y": 390
+     },
+     {
+      "id": "pad_11",
+      "x": 93,
+      "y": 435
      }
     ],
     "waves": [
@@ -787,7 +820,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1
+        "hpScale": 1.7
        }
       ]
      },
@@ -806,27 +839,27 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.15
+        "hpScale": 1.95
        }
       ]
      },
      {
       "waveNumber": 3,
-      "title": "Đợt 3: Chuột Cống & Ruồi Bếp",
+      "title": "Đợt 3: Than Nướng Bén Lửa & Ruồi Bếp",
       "mainElements": [
-       "kim",
+       "hoa",
        "moc"
       ],
       "earlyBonusMax": 14,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_5",
-        "count": 2,
-        "intervalSec": 1.8,
+        "enemyId": "ge_hoang_dieu_4",
+        "count": 3,
+        "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.3
+        "hpScale": 2.21
        },
        {
         "enemyId": "ge_hoang_dieu_3",
@@ -834,16 +867,16 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.3
+        "hpScale": 2.21
        }
       ]
      },
      {
       "waveNumber": 4,
-      "title": "Đợt 4: Bụi Bột & Chuột Cống",
+      "title": "Đợt 4: Bụi Bột & Than Nướng Bén Lửa",
       "mainElements": [
        "tho",
-       "kim"
+       "hoa"
       ],
       "earlyBonusMax": 15,
       "clearReward": 15,
@@ -854,126 +887,99 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.45
+        "hpScale": 2.47
        },
        {
-        "enemyId": "ge_hoang_dieu_5",
-        "count": 2,
-        "intervalSec": 1.8,
+        "enemyId": "ge_hoang_dieu_4",
+        "count": 4,
+        "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.45
+        "hpScale": 2.47
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Ruồi Bếp & Bụi Bột & Chuột Cống",
+      "title": "Đợt 5: Bụi Bột & Than Nướng Bén Lửa",
       "mainElements": [
-       "moc",
        "tho",
-       "kim"
+       "hoa"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_3",
-        "count": 5,
-        "intervalSec": 0.85,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 1.7
-       },
-       {
         "enemyId": "ge_hoang_dieu_2",
         "count": 3,
         "intervalSec": 1.6,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.7
+        "hpScale": 2.89
        },
        {
-        "enemyId": "ge_hoang_dieu_5",
-        "count": 3,
-        "intervalSec": 1.8,
+        "enemyId": "ge_hoang_dieu_4",
+        "count": 4,
+        "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.7
+        "hpScale": 2.89
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Chuột Cống & Ruồi Bếp & Bụi Bột",
+      "title": "Đợt 6: Ruồi Bếp & Chuột Cống",
       "mainElements": [
-       "kim",
        "moc",
-       "tho"
+       "kim"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_5",
-        "count": 3,
-        "intervalSec": 1.8,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2
-       },
-       {
         "enemyId": "ge_hoang_dieu_3",
         "count": 5,
         "intervalSec": 0.85,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2
+        "hpScale": 3.4
        },
        {
-        "enemyId": "ge_hoang_dieu_2",
+        "enemyId": "ge_hoang_dieu_5",
         "count": 3,
-        "intervalSec": 1.6,
+        "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2
+        "hpScale": 3.4
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Bụi Bột & Chuột Cống & Ruồi Bếp",
+      "title": "Đợt 7: Than Nướng Bén Lửa & Bụi Bột",
       "mainElements": [
-       "tho",
-       "kim",
-       "moc"
+       "hoa",
+       "tho"
       ],
       "earlyBonusMax": 18,
       "clearReward": 17,
       "groups": [
        {
+        "enemyId": "ge_hoang_dieu_4",
+        "count": 5,
+        "intervalSec": 1.2,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 4.08
+       },
+       {
         "enemyId": "ge_hoang_dieu_2",
         "count": 4,
         "intervalSec": 1.6,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.4
-       },
-       {
-        "enemyId": "ge_hoang_dieu_5",
-        "count": 3,
-        "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.4
-       },
-       {
-        "enemyId": "ge_hoang_dieu_3",
-        "count": 6,
-        "intervalSec": 0.85,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 2.4
+        "hpScale": 4.08
        }
       ]
      },
@@ -983,6 +989,7 @@
       "mainElements": [
        "tho",
        "moc",
+       "hoa",
        "kim"
       ],
       "earlyBonusMax": 0,
@@ -994,7 +1001,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.8
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_hoang_dieu_3",
@@ -1002,7 +1009,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.8
+        "hpScale": 4.76
+       },
+       {
+        "enemyId": "ge_hoang_dieu_4",
+        "count": 5,
+        "intervalSec": 1.2,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_hoang_dieu_5",
@@ -1010,7 +1025,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.8
+        "hpScale": 4.76
        }
       ]
      }
@@ -1145,14 +1160,39 @@
       "padId": "pad_6",
       "defId": "gt_hoang_dieu_lau_nha_go",
       "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_7",
+      "defId": "gt_hoang_dieu_com_ga",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_nguyen_van_troi_lau_ga",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_hoang_dieu_lau_hem",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_nguyen_van_troi_pho",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_hoang_dieu_lau_nha_go",
+      "preferredBranch": "A"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.3,
+   "hpMultiplier": 1.5,
    "balance": {
-    "randomWinWithExpectedGear": 0.6458333333333334,
+    "randomWinWithExpectedGear": 0.625,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.6125
@@ -1180,18 +1220,26 @@
       },
       {
        "x": 102,
-       "y": 297
+       "y": 341
       },
       {
        "x": 248,
-       "y": 297
+       "y": 341
       },
       {
        "x": 248,
-       "y": 164
+       "y": 253
       },
       {
        "x": 102,
+       "y": 253
+      },
+      {
+       "x": 102,
+       "y": 164
+      },
+      {
+       "x": 248,
        "y": 164
       },
       {
@@ -1207,28 +1255,58 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 173,
-      "y": 240
+      "x": 198,
+      "y": 210
      },
      {
       "id": "pad_2",
-      "x": 118,
-      "y": 230
+      "x": 153,
+      "y": 200
      },
      {
       "id": "pad_3",
-      "x": 183,
-      "y": 370
+      "x": 188,
+      "y": 380
      },
      {
       "id": "pad_4",
-      "x": 228,
-      "y": 400
+      "x": 248,
+      "y": 215
      },
      {
       "id": "pad_5",
-      "x": 233,
-      "y": 345
+      "x": 153,
+      "y": 290
+     },
+     {
+      "id": "pad_6",
+      "x": 138,
+      "y": 390
+     },
+     {
+      "id": "pad_7",
+      "x": 198,
+      "y": 300
+     },
+     {
+      "id": "pad_8",
+      "x": 218,
+      "y": 420
+     },
+     {
+      "id": "pad_9",
+      "x": 108,
+      "y": 300
+     },
+     {
+      "id": "pad_10",
+      "x": 243,
+      "y": 380
+     },
+     {
+      "id": "pad_11",
+      "x": 253,
+      "y": 450
      }
     ],
     "waves": [
@@ -1247,7 +1325,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.3
+        "hpScale": 1.5
        }
       ]
      },
@@ -1266,7 +1344,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.5
+        "hpScale": 1.73
        }
       ]
      },
@@ -1286,7 +1364,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.69
+        "hpScale": 1.95
        },
        {
         "enemyId": "ge_hoang_dieu_4",
@@ -1294,7 +1372,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.69
+        "hpScale": 1.95
        }
       ]
      },
@@ -1314,7 +1392,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.89
+        "hpScale": 2.17
        },
        {
         "enemyId": "ge_hoang_dieu_5",
@@ -1322,15 +1400,14 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.89
+        "hpScale": 2.17
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Than Nướng Bén Lửa & Ruồi Bếp & Chuột Cống",
+      "title": "Đợt 5: Ruồi Bếp & Chuột Cống",
       "mainElements": [
-       "hoa",
        "moc",
        "kim"
       ],
@@ -1338,20 +1415,12 @@
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 4,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.21
-       },
-       {
         "enemyId": "ge_hoang_dieu_3",
         "count": 5,
         "intervalSec": 0.85,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.21
+        "hpScale": 2.55
        },
        {
         "enemyId": "ge_hoang_dieu_5",
@@ -1359,81 +1428,63 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.21
+        "hpScale": 2.55
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Chuột Cống & Than Nướng Bén Lửa & Ruồi Bếp",
+      "title": "Đợt 6: Than Nướng Bén Lửa & Nước Đá Tan",
       "mainElements": [
-       "kim",
        "hoa",
-       "moc"
+       "thuy"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_5",
-        "count": 3,
-        "intervalSec": 1.8,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.6
-       },
-       {
         "enemyId": "ge_hoang_dieu_4",
         "count": 4,
         "intervalSec": 1.2,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.6
+        "hpScale": 3
        },
        {
-        "enemyId": "ge_hoang_dieu_3",
-        "count": 5,
-        "intervalSec": 0.85,
+        "enemyId": "ge_hoang_dieu_6",
+        "count": 2,
+        "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.6
+        "hpScale": 3
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Ruồi Bếp & Chuột Cống & Than Nướng Bén Lửa",
+      "title": "Đợt 7: Chuột Cống & Ruồi Bếp",
       "mainElements": [
-       "moc",
        "kim",
-       "hoa"
+       "moc"
       ],
       "earlyBonusMax": 18,
       "clearReward": 17,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_3",
-        "count": 6,
-        "intervalSec": 0.85,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 3.12
-       },
-       {
         "enemyId": "ge_hoang_dieu_5",
         "count": 3,
         "intervalSec": 1.8,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.12
+        "hpScale": 3.6
        },
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 5,
-        "intervalSec": 1.2,
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 6,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.12
+        "hpScale": 3.6
        }
       ]
      },
@@ -1443,7 +1494,8 @@
       "mainElements": [
        "moc",
        "hoa",
-       "kim"
+       "kim",
+       "thuy"
       ],
       "earlyBonusMax": 0,
       "clearReward": 0,
@@ -1454,7 +1506,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.64
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_hoang_dieu_4",
@@ -1462,7 +1514,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.64
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_hoang_dieu_5",
@@ -1470,7 +1522,15 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.64
+        "hpScale": 4.2
+       },
+       {
+        "enemyId": "ge_hoang_dieu_6",
+        "count": 2,
+        "intervalSec": 2,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 4.2
        }
       ]
      }
@@ -1600,12 +1660,42 @@
       "padId": "pad_5",
       "defId": "gt_nguyen_van_troi_pho",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_6",
+      "defId": "gt_hoang_dieu_lau_hem",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_7",
+      "defId": "gt_hoang_dieu_com_ga",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_nguyen_van_troi_lau_ga",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_tran_phu_chao_dem",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_nguyen_van_troi_pho",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_hoang_dieu_lau_hem",
+      "preferredBranch": "A"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.5,
+   "hpMultiplier": 1.9,
    "balance": {
     "randomWinWithExpectedGear": 0.5833333333333334,
     "botWinRate": 1,
@@ -1630,23 +1720,23 @@
        "y": 412
       },
       {
-       "x": 95,
+       "x": 262,
        "y": 412
       },
       {
+       "x": 262,
+       "y": 304
+      },
+      {
        "x": 95,
        "y": 304
       },
       {
-       "x": 262,
-       "y": 304
-      },
-      {
-       "x": 262,
+       "x": 95,
        "y": 196
       },
       {
-       "x": 95,
+       "x": 262,
        "y": 196
       },
       {
@@ -1662,238 +1752,226 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 171,
+      "x": 186,
       "y": 257
      },
      {
       "id": "pad_2",
-      "x": 116,
-      "y": 252
+      "x": 146,
+      "y": 232
      },
      {
       "id": "pad_3",
-      "x": 186,
-      "y": 357
+      "x": 236,
+      "y": 252
      },
      {
       "id": "pad_4",
-      "x": 221,
-      "y": 402
+      "x": 171,
+      "y": 357
      },
      {
       "id": "pad_5",
-      "x": 246,
-      "y": 352
+      "x": 216,
+      "y": 367
      },
      {
       "id": "pad_6",
-      "x": 266,
+      "x": 141,
+      "y": 392
+     },
+     {
+      "id": "pad_7",
+      "x": 126,
+      "y": 342
+     },
+     {
+      "id": "pad_8",
+      "x": 131,
       "y": 437
+     },
+     {
+      "id": "pad_9",
+      "x": 96,
+      "y": 377
      }
     ],
     "waves": [
      {
       "waveNumber": 1,
-      "title": "Đợt 1: Than Nướng Bén Lửa",
+      "title": "Đợt 1: Kiến Bu Đường",
       "mainElements": [
-       "hoa"
+       "moc"
       ],
       "earlyBonusMax": 12,
       "clearReward": 14,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 3,
-        "intervalSec": 1.2,
+        "enemyId": "ge_hoang_dieu_1",
+        "count": 6,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.5
+        "hpScale": 1.9
        }
       ]
      },
      {
       "waveNumber": 2,
-      "title": "Đợt 2: Chuột Cống",
+      "title": "Đợt 2: Than Nướng Bén Lửa",
       "mainElements": [
-       "kim"
+       "hoa"
       ],
       "earlyBonusMax": 13,
       "clearReward": 14,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_5",
-        "count": 2,
-        "intervalSec": 1.8,
+        "enemyId": "ge_hoang_dieu_4",
+        "count": 3,
+        "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.73
+        "hpScale": 2.18
        }
       ]
      },
      {
       "waveNumber": 3,
-      "title": "Đợt 3: Nước Đá Tan & Chuột Cống",
+      "title": "Đợt 3: Chuột Cống & Than Nướng Bén Lửa",
       "mainElements": [
-       "thuy",
-       "kim"
+       "kim",
+       "hoa"
       ],
       "earlyBonusMax": 14,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_6",
-        "count": 1,
-        "intervalSec": 2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 1.95
-       },
-       {
         "enemyId": "ge_hoang_dieu_5",
         "count": 2,
         "intervalSec": 1.8,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 2.47
+       },
+       {
+        "enemyId": "ge_hoang_dieu_4",
+        "count": 3,
+        "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.95
+        "hpScale": 2.47
        }
       ]
      },
      {
       "waveNumber": 4,
-      "title": "Đợt 4: Than Nướng Bén Lửa & Nước Đá Tan",
+      "title": "Đợt 4: Kiến Bu Đường & Chuột Cống",
       "mainElements": [
-       "hoa",
-       "thuy"
+       "moc",
+       "kim"
       ],
       "earlyBonusMax": 15,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_hoang_dieu_1",
+        "count": 7,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.17
+        "hpScale": 2.76
        },
        {
-        "enemyId": "ge_hoang_dieu_6",
-        "count": 1,
-        "intervalSec": 2,
+        "enemyId": "ge_hoang_dieu_5",
+        "count": 2,
+        "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.17
+        "hpScale": 2.76
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Chuột Cống & Than Nướng Bén Lửa & Nước Đá Tan",
+      "title": "Đợt 5: Kiến Bu Đường & Chuột Cống",
       "mainElements": [
-       "kim",
-       "hoa",
-       "thuy"
+       "moc",
+       "kim"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
       "groups": [
        {
+        "enemyId": "ge_hoang_dieu_1",
+        "count": 8,
+        "intervalSec": 0.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 3.23
+       },
+       {
         "enemyId": "ge_hoang_dieu_5",
         "count": 3,
         "intervalSec": 1.8,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.55
-       },
-       {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 4,
-        "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.55
-       },
-       {
-        "enemyId": "ge_hoang_dieu_6",
-        "count": 2,
-        "intervalSec": 2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 2.55
+        "hpScale": 3.23
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Nước Đá Tan & Chuột Cống & Than Nướng Bén Lửa",
+      "title": "Đợt 6: Than Nướng Bén Lửa & Nước Đá Tan",
       "mainElements": [
-       "thuy",
-       "kim",
-       "hoa"
+       "hoa",
+       "thuy"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_6",
-        "count": 2,
-        "intervalSec": 2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 3
-       },
-       {
-        "enemyId": "ge_hoang_dieu_5",
-        "count": 3,
-        "intervalSec": 1.8,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 3
-       },
-       {
         "enemyId": "ge_hoang_dieu_4",
         "count": 4,
         "intervalSec": 1.2,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 3.8
+       },
+       {
+        "enemyId": "ge_hoang_dieu_6",
+        "count": 2,
+        "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3
+        "hpScale": 3.8
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Than Nướng Bén Lửa & Nước Đá Tan & Chuột Cống",
+      "title": "Đợt 7: Chuột Cống & Kiến Bu Đường",
       "mainElements": [
-       "hoa",
-       "thuy",
-       "kim"
+       "kim",
+       "moc"
       ],
       "earlyBonusMax": 18,
       "clearReward": 17,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 5,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 3.6
-       },
-       {
-        "enemyId": "ge_hoang_dieu_6",
-        "count": 2,
-        "intervalSec": 2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 3.6
-       },
-       {
         "enemyId": "ge_hoang_dieu_5",
         "count": 3,
         "intervalSec": 1.8,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 4.56
+       },
+       {
+        "enemyId": "ge_hoang_dieu_1",
+        "count": 9,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.6
+        "hpScale": 4.56
        }
       ]
      },
@@ -1901,6 +1979,7 @@
       "waveNumber": 8,
       "title": "Đợt 8: Giờ cao điểm cả phố",
       "mainElements": [
+       "moc",
        "hoa",
        "kim",
        "thuy"
@@ -1909,12 +1988,20 @@
       "clearReward": 0,
       "groups": [
        {
+        "enemyId": "ge_hoang_dieu_1",
+        "count": 9,
+        "intervalSec": 0.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 5.32
+       },
+       {
         "enemyId": "ge_hoang_dieu_4",
         "count": 5,
         "intervalSec": 1.2,
-        "delayBeforeSec": 0,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 5.32
        },
        {
         "enemyId": "ge_hoang_dieu_5",
@@ -1922,7 +2009,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 5.32
        },
        {
         "enemyId": "ge_hoang_dieu_6",
@@ -1930,7 +2017,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 5.32
        }
       ]
      }
@@ -2061,6 +2148,21 @@
       "padId": "pad_6",
       "defId": "gt_hoang_dieu_chao_gang",
       "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_7",
+      "defId": "gt_don_voi_xit",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_hoang_dieu_pizza",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_hoang_dieu_xiu_mai",
+      "preferredBranch": "A"
      }
     ]
    }
@@ -2068,7 +2170,7 @@
   {
    "hpMultiplier": 1.7,
    "balance": {
-    "randomWinWithExpectedGear": 0.4583333333333333,
+    "randomWinWithExpectedGear": 0.5625,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.5375000000000001
@@ -2136,38 +2238,58 @@
      },
      {
       "id": "pad_2",
-      "x": 119,
-      "y": 205
+      "x": 219,
+      "y": 195
      },
      {
       "id": "pad_3",
-      "x": 174,
-      "y": 390
+      "x": 119,
+      "y": 210
      },
      {
       "id": "pad_4",
-      "x": 184,
-      "y": 295
+      "x": 174,
+      "y": 385
      },
      {
       "id": "pad_5",
-      "x": 239,
-      "y": 295
+      "x": 184,
+      "y": 290
      },
      {
       "id": "pad_6",
-      "x": 129,
-      "y": 425
+      "x": 219,
+      "y": 395
      },
      {
       "id": "pad_7",
-      "x": 84,
-      "y": 390
+      "x": 234,
+      "y": 290
      },
      {
       "id": "pad_8",
-      "x": 84,
-      "y": 460
+      "x": 139,
+      "y": 420
+     },
+     {
+      "id": "pad_9",
+      "x": 139,
+      "y": 300
+     },
+     {
+      "id": "pad_10",
+      "x": 279,
+      "y": 300
+     },
+     {
+      "id": "pad_11",
+      "x": 114,
+      "y": 380
+     },
+     {
+      "id": "pad_12",
+      "x": 89,
+      "y": 425
      }
     ],
     "waves": [
@@ -2211,18 +2333,18 @@
      },
      {
       "waveNumber": 3,
-      "title": "Đợt 3: Chuột Cống & Bụi Bột",
+      "title": "Đợt 3: Ruồi Bếp & Bụi Bột",
       "mainElements": [
-       "kim",
+       "moc",
        "tho"
       ],
       "earlyBonusMax": 14,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_5",
-        "count": 2,
-        "intervalSec": 1.8,
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 4,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
         "hpScale": 2.21
@@ -2239,10 +2361,9 @@
      },
      {
       "waveNumber": 4,
-      "title": "Đợt 4: Kiến Bu Đường & Chuột Cống",
+      "title": "Đợt 4: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "moc",
-       "kim"
+       "moc"
       ],
       "earlyBonusMax": 15,
       "clearReward": 15,
@@ -2256,9 +2377,9 @@
         "hpScale": 2.47
        },
        {
-        "enemyId": "ge_hoang_dieu_5",
-        "count": 2,
-        "intervalSec": 1.8,
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
         "hpScale": 2.47
@@ -2267,10 +2388,9 @@
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Kiến Bu Đường & Chuột Cống",
+      "title": "Đợt 5: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "moc",
-       "kim"
+       "moc"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
@@ -2284,9 +2404,9 @@
         "hpScale": 2.89
        },
        {
-        "enemyId": "ge_hoang_dieu_5",
-        "count": 3,
-        "intervalSec": 1.8,
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
         "hpScale": 2.89
@@ -2295,19 +2415,27 @@
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Bụi Bột & Nước Đá Tan",
+      "title": "Đợt 6: Kiến Bu Đường & Ruồi Bếp & Nước Đá Tan",
       "mainElements": [
-       "tho",
+       "moc",
        "thuy"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_hoang_dieu_1",
+        "count": 8,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 3.4
+       },
+       {
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 5,
+        "intervalSec": 0.85,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
         "hpScale": 3.4
        },
@@ -2323,8 +2451,9 @@
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Chuột Cống & Kiến Bu Đường",
+      "title": "Đợt 7: Bụi Bột & Chuột Cống & Kiến Bu Đường",
       "mainElements": [
+       "tho",
        "kim",
        "moc"
       ],
@@ -2332,10 +2461,18 @@
       "clearReward": 17,
       "groups": [
        {
+        "enemyId": "ge_hoang_dieu_2",
+        "count": 4,
+        "intervalSec": 1.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 4.08
+       },
+       {
         "enemyId": "ge_hoang_dieu_5",
         "count": 3,
         "intervalSec": 1.8,
-        "delayBeforeSec": 0,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
         "hpScale": 4.08
        },
@@ -2373,6 +2510,14 @@
         "enemyId": "ge_hoang_dieu_2",
         "count": 4,
         "intervalSec": 1.6,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 4.76
+       },
+       {
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 6,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
         "hpScale": 4.76
@@ -2537,16 +2682,36 @@
       "padId": "pad_8",
       "defId": "gt_nguyen_van_troi_lau_ga",
       "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_hoang_dieu_lau_hem",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_nguyen_van_troi_pho",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_hoang_dieu_banh_trang",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_hoang_dieu_com_ga",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 2.2,
+   "hpMultiplier": 2.4,
    "balance": {
-    "randomWinWithExpectedGear": 0.5208333333333334,
+    "randomWinWithExpectedGear": 0.5,
     "botWinRate": 1,
-    "botLivesAvg": 19.666666666666668,
+    "botLivesAvg": 21,
     "target": 0.5
    },
    "stage": {
@@ -2607,33 +2772,58 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 165,
-      "y": 212
+      "x": 170,
+      "y": 222
      },
      {
       "id": "pad_2",
+      "x": 215,
+      "y": 212
+     },
+     {
+      "id": "pad_3",
       "x": 165,
       "y": 397
      },
      {
-      "id": "pad_3",
-      "x": 100,
-      "y": 212
-     },
-     {
       "id": "pad_4",
-      "x": 195,
-      "y": 302
+      "x": 120,
+      "y": 217
      },
      {
       "id": "pad_5",
-      "x": 250,
-      "y": 302
+      "x": 195,
+      "y": 297
      },
      {
       "id": "pad_6",
-      "x": 115,
-      "y": 422
+      "x": 215,
+      "y": 392
+     },
+     {
+      "id": "pad_7",
+      "x": 245,
+      "y": 302
+     },
+     {
+      "id": "pad_8",
+      "x": 150,
+      "y": 307
+     },
+     {
+      "id": "pad_9",
+      "x": 130,
+      "y": 427
+     },
+     {
+      "id": "pad_10",
+      "x": 105,
+      "y": 387
+     },
+     {
+      "id": "pad_11",
+      "x": 95,
+      "y": 457
      }
     ],
     "waves": [
@@ -2652,7 +2842,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.2
+        "hpScale": 2.4
        }
       ]
      },
@@ -2671,7 +2861,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.53
+        "hpScale": 2.76
        }
       ]
      },
@@ -2691,7 +2881,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.86
+        "hpScale": 3.12
        },
        {
         "enemyId": "ge_hoang_dieu_2",
@@ -2699,7 +2889,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.86
+        "hpScale": 3.12
        }
       ]
      },
@@ -2718,7 +2908,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.19
+        "hpScale": 3.48
        },
        {
         "enemyId": "ge_hoang_dieu_3",
@@ -2726,7 +2916,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.19
+        "hpScale": 3.48
        }
       ]
      },
@@ -2745,7 +2935,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.74
+        "hpScale": 4.08
        },
        {
         "enemyId": "ge_hoang_dieu_3",
@@ -2753,27 +2943,35 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.74
+        "hpScale": 4.08
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Bụi Bột & Nước Đá Tan",
+      "title": "Đợt 6: Kiến Bu Đường & Ruồi Bếp & Nước Đá Tan",
       "mainElements": [
-       "tho",
+       "moc",
        "thuy"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_hoang_dieu_1",
+        "count": 8,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.4
+        "hpScale": 4.8
+       },
+       {
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 5,
+        "intervalSec": 0.85,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 4.8
        },
        {
         "enemyId": "ge_hoang_dieu_6",
@@ -2781,26 +2979,36 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.4
+        "hpScale": 4.8
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Ruồi Bếp & Kiến Bu Đường",
+      "title": "Đợt 7: Bụi Bột & Than Nướng Bén Lửa & Kiến Bu Đường",
       "mainElements": [
+       "tho",
+       "hoa",
        "moc"
       ],
       "earlyBonusMax": 18,
       "clearReward": 17,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_3",
-        "count": 6,
-        "intervalSec": 0.85,
+        "enemyId": "ge_hoang_dieu_2",
+        "count": 4,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.28
+        "hpScale": 5.76
+       },
+       {
+        "enemyId": "ge_hoang_dieu_4",
+        "count": 5,
+        "intervalSec": 1.2,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 5.76
        },
        {
         "enemyId": "ge_hoang_dieu_1",
@@ -2808,7 +3016,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.28
+        "hpScale": 5.76
        }
       ]
      },
@@ -2818,6 +3026,7 @@
       "mainElements": [
        "moc",
        "tho",
+       "hoa",
        "thuy"
       ],
       "earlyBonusMax": 0,
@@ -2829,7 +3038,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 6.72
        },
        {
         "enemyId": "ge_hoang_dieu_2",
@@ -2837,7 +3046,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 6.72
        },
        {
         "enemyId": "ge_hoang_dieu_3",
@@ -2845,7 +3054,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 6.72
+       },
+       {
+        "enemyId": "ge_hoang_dieu_4",
+        "count": 5,
+        "intervalSec": 1.2,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 6.72
        },
        {
         "enemyId": "ge_hoang_dieu_6",
@@ -2853,7 +3070,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 6.72
        }
       ]
      }
@@ -2988,16 +3205,41 @@
       "padId": "pad_6",
       "defId": "gt_hoang_dieu_com_ga",
       "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_7",
+      "defId": "gt_nguyen_van_troi_com_tam",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_nguyen_van_troi_lau_ga",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_hoang_dieu_lau_hem",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_nguyen_van_troi_pho",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_hoang_dieu_com_ga",
+      "preferredBranch": "A"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.7,
+   "hpMultiplier": 2.7,
    "balance": {
     "randomWinWithExpectedGear": 0.4166666666666667,
     "botWinRate": 1,
-    "botLivesAvg": 17.666666666666668,
+    "botLivesAvg": 19,
     "target": 0.4625
    },
    "stage": {
@@ -3023,11 +3265,27 @@
       },
       {
        "x": 271,
-       "y": 294
+       "y": 369
+      },
+      {
+       "x": 88,
+       "y": 369
       },
       {
        "x": 88,
        "y": 294
+      },
+      {
+       "x": 271,
+       "y": 294
+      },
+      {
+       "x": 271,
+       "y": 220
+      },
+      {
+       "x": 88,
+       "y": 220
       },
       {
        "x": 88,
@@ -3050,48 +3308,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 174,
-      "y": 212
+      "x": 189,
+      "y": 182
      },
      {
       "id": "pad_2",
-      "x": 229,
-      "y": 212
+      "x": 239,
+      "y": 182
      },
      {
       "id": "pad_3",
-      "x": 194,
-      "y": 367
+      "x": 169,
+      "y": 407
      },
      {
       "id": "pad_4",
-      "x": 144,
-      "y": 397
+      "x": 134,
+      "y": 182
      },
      {
       "id": "pad_5",
-      "x": 274,
-      "y": 242
+      "x": 169,
+      "y": 257
      },
      {
       "id": "pad_6",
-      "x": 134,
-      "y": 452
+      "x": 189,
+      "y": 332
      },
      {
       "id": "pad_7",
-      "x": 139,
-      "y": 342
+      "x": 219,
+      "y": 407
      },
      {
       "id": "pad_8",
-      "x": 84,
-      "y": 342
+      "x": 114,
+      "y": 257
      },
      {
       "id": "pad_9",
-      "x": 89,
-      "y": 402
+      "x": 239,
+      "y": 332
+     },
+     {
+      "id": "pad_10",
+      "x": 124,
+      "y": 427
+     },
+     {
+      "id": "pad_11",
+      "x": 219,
+      "y": 257
+     },
+     {
+      "id": "pad_12",
+      "x": 134,
+      "y": 332
      }
     ],
     "waves": [
@@ -3110,7 +3383,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.7
+        "hpScale": 2.7
        }
       ]
      },
@@ -3129,7 +3402,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.95
+        "hpScale": 3.11
        }
       ]
      },
@@ -3149,7 +3422,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.21
+        "hpScale": 3.51
        },
        {
         "enemyId": "ge_hoang_dieu_2",
@@ -3157,7 +3430,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.21
+        "hpScale": 3.51
        }
       ]
      },
@@ -3176,7 +3449,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.47
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_hoang_dieu_3",
@@ -3184,7 +3457,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.47
+        "hpScale": 3.92
        }
       ]
      },
@@ -3203,7 +3476,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.89
+        "hpScale": 4.59
        },
        {
         "enemyId": "ge_hoang_dieu_3",
@@ -3211,54 +3484,72 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.89
+        "hpScale": 4.59
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Bụi Bột & Than Nướng Bén Lửa",
+      "title": "Đợt 6: Kiến Bu Đường & Ruồi Bếp & Chuột Cống",
       "mainElements": [
-       "tho",
-       "hoa"
+       "moc",
+       "kim"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_hoang_dieu_1",
+        "count": 8,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.4
+        "hpScale": 5.4
        },
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.4
+        "hpScale": 5.4
+       },
+       {
+        "enemyId": "ge_hoang_dieu_5",
+        "count": 3,
+        "intervalSec": 1.8,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 5.4
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Ruồi Bếp & Kiến Bu Đường",
+      "title": "Đợt 7: Bụi Bột & Than Nướng Bén Lửa & Kiến Bu Đường",
       "mainElements": [
+       "tho",
+       "hoa",
        "moc"
       ],
       "earlyBonusMax": 18,
       "clearReward": 17,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_3",
-        "count": 6,
-        "intervalSec": 0.85,
+        "enemyId": "ge_hoang_dieu_2",
+        "count": 4,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.08
+        "hpScale": 6.48
+       },
+       {
+        "enemyId": "ge_hoang_dieu_4",
+        "count": 5,
+        "intervalSec": 1.2,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 6.48
        },
        {
         "enemyId": "ge_hoang_dieu_1",
@@ -3266,7 +3557,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.08
+        "hpScale": 6.48
        }
       ]
      },
@@ -3276,7 +3567,8 @@
       "mainElements": [
        "moc",
        "tho",
-       "hoa"
+       "hoa",
+       "kim"
       ],
       "earlyBonusMax": 0,
       "clearReward": 0,
@@ -3287,7 +3579,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 7.56
        },
        {
         "enemyId": "ge_hoang_dieu_2",
@@ -3295,7 +3587,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 7.56
        },
        {
         "enemyId": "ge_hoang_dieu_3",
@@ -3303,7 +3595,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 7.56
        },
        {
         "enemyId": "ge_hoang_dieu_4",
@@ -3311,7 +3603,15 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.76
+        "hpScale": 7.56
+       },
+       {
+        "enemyId": "ge_hoang_dieu_5",
+        "count": 3,
+        "intervalSec": 1.8,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 7.56
        }
       ]
      }
@@ -3456,16 +3756,31 @@
       "padId": "pad_9",
       "defId": "gt_hoang_dieu_chao_gang",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_tran_phu_banh_mi_ga",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_don_voi_xit",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_hoang_dieu_xiu_mai",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.3,
+   "hpMultiplier": 2.2,
    "balance": {
-    "randomWinWithExpectedGear": 0.3958333333333333,
+    "randomWinWithExpectedGear": 0.375,
     "botWinRate": 1,
-    "botLivesAvg": 18.333333333333332,
+    "botLivesAvg": 19.666666666666668,
     "target": 0.42500000000000004
    },
    "stage": {
@@ -3486,10 +3801,18 @@
        "y": 479
       },
       {
-       "x": 88,
+       "x": 271,
        "y": 479
       },
       {
+       "x": 271,
+       "y": 404
+      },
+      {
+       "x": 88,
+       "y": 404
+      },
+      {
        "x": 88,
        "y": 329
       },
@@ -3499,10 +3822,18 @@
       },
       {
        "x": 271,
+       "y": 254
+      },
+      {
+       "x": 88,
+       "y": 254
+      },
+      {
+       "x": 88,
        "y": 179
       },
       {
-       "x": 88,
+       "x": 271,
        "y": 179
       },
       {
@@ -3518,233 +3849,211 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 179,
-      "y": 235
+      "x": 189,
+      "y": 215
      },
      {
       "id": "pad_2",
-      "x": 149,
-      "y": 415
+      "x": 169,
+      "y": 440
      },
      {
       "id": "pad_3",
-      "x": 119,
-      "y": 240
+      "x": 244,
+      "y": 215
      },
      {
       "id": "pad_4",
-      "x": 224,
-      "y": 270
+      "x": 134,
+      "y": 215
      },
      {
       "id": "pad_5",
-      "x": 209,
-      "y": 415
+      "x": 169,
+      "y": 290
      },
      {
       "id": "pad_6",
-      "x": 224,
-      "y": 470
+      "x": 189,
+      "y": 365
      },
      {
       "id": "pad_7",
-      "x": 84,
-      "y": 285
+      "x": 219,
+      "y": 440
      },
      {
       "id": "pad_8",
-      "x": 274,
-      "y": 500
+      "x": 114,
+      "y": 290
      },
      {
       "id": "pad_9",
-      "x": 249,
-      "y": 375
+      "x": 244,
+      "y": 365
      },
      {
       "id": "pad_10",
-      "x": 264,
-      "y": 430
+      "x": 114,
+      "y": 440
+     },
+     {
+      "id": "pad_11",
+      "x": 139,
+      "y": 480
+     },
+     {
+      "id": "pad_12",
+      "x": 219,
+      "y": 290
      }
     ],
     "waves": [
      {
       "waveNumber": 1,
-      "title": "Đợt 1: Bụi Bột",
+      "title": "Đợt 1: Kiến Bu Đường",
       "mainElements": [
-       "tho"
+       "moc"
       ],
       "earlyBonusMax": 12,
       "clearReward": 14,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_2",
-        "count": 2,
-        "intervalSec": 1.6,
+        "enemyId": "ge_hoang_dieu_1",
+        "count": 6,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.3
+        "hpScale": 2.2
        }
       ]
      },
      {
       "waveNumber": 2,
-      "title": "Đợt 2: Ruồi Bếp",
+      "title": "Đợt 2: Bụi Bột",
       "mainElements": [
-       "moc"
+       "tho"
       ],
       "earlyBonusMax": 13,
       "clearReward": 14,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_3",
-        "count": 4,
-        "intervalSec": 0.85,
+        "enemyId": "ge_hoang_dieu_2",
+        "count": 2,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.5
+        "hpScale": 2.53
        }
       ]
      },
      {
       "waveNumber": 3,
-      "title": "Đợt 3: Than Nướng Bén Lửa & Ruồi Bếp",
+      "title": "Đợt 3: Ruồi Bếp & Bụi Bột",
       "mainElements": [
-       "hoa",
-       "moc"
+       "moc",
+       "tho"
       ],
       "earlyBonusMax": 14,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 3,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 1.69
-       },
-       {
         "enemyId": "ge_hoang_dieu_3",
         "count": 4,
         "intervalSec": 0.85,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 2.86
+       },
+       {
+        "enemyId": "ge_hoang_dieu_2",
+        "count": 2,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.69
+        "hpScale": 2.86
        }
       ]
      },
      {
       "waveNumber": 4,
-      "title": "Đợt 4: Bụi Bột & Than Nướng Bén Lửa",
+      "title": "Đợt 4: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "tho",
-       "hoa"
+       "moc"
       ],
       "earlyBonusMax": 15,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_hoang_dieu_1",
+        "count": 7,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.89
+        "hpScale": 3.19
        },
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.89
+        "hpScale": 3.19
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Bụi Bột & Than Nướng Bén Lửa",
+      "title": "Đợt 5: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "tho",
-       "hoa"
+       "moc"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_hoang_dieu_1",
+        "count": 8,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.21
+        "hpScale": 3.74
        },
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.21
+        "hpScale": 3.74
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Bụi Bột & Than Nướng Bén Lửa & Nước Đá Tan",
+      "title": "Đợt 6: Kiến Bu Đường & Ruồi Bếp & Chuột Cống",
       "mainElements": [
-       "tho",
-       "hoa",
-       "thuy"
+       "moc",
+       "kim"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_hoang_dieu_1",
+        "count": 8,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.6
+        "hpScale": 4.4
        },
-       {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 4,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 2.6
-       },
-       {
-        "enemyId": "ge_hoang_dieu_6",
-        "count": 2,
-        "intervalSec": 2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 2.6
-       }
-      ]
-     },
-     {
-      "waveNumber": 7,
-      "title": "Đợt 7: Ruồi Bếp & Chuột Cống & Bụi Bột",
-      "mainElements": [
-       "moc",
-       "kim",
-       "tho"
-      ],
-      "earlyBonusMax": 18,
-      "clearReward": 17,
-      "groups": [
        {
         "enemyId": "ge_hoang_dieu_3",
-        "count": 6,
+        "count": 5,
         "intervalSec": 0.85,
-        "delayBeforeSec": 0,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.12
+        "hpScale": 4.4
        },
        {
         "enemyId": "ge_hoang_dieu_5",
@@ -3752,15 +4061,44 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.12
-       },
+        "hpScale": 4.4
+       }
+      ]
+     },
+     {
+      "waveNumber": 7,
+      "title": "Đợt 7: Bụi Bột & Than Nướng Bén Lửa & Kiến Bu Đường",
+      "mainElements": [
+       "tho",
+       "hoa",
+       "moc"
+      ],
+      "earlyBonusMax": 18,
+      "clearReward": 17,
+      "groups": [
        {
         "enemyId": "ge_hoang_dieu_2",
         "count": 4,
         "intervalSec": 1.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 5.28
+       },
+       {
+        "enemyId": "ge_hoang_dieu_4",
+        "count": 5,
+        "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.12
+        "hpScale": 5.28
+       },
+       {
+        "enemyId": "ge_hoang_dieu_1",
+        "count": 9,
+        "intervalSec": 0.6,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 5.28
        }
       ]
      },
@@ -3768,8 +4106,8 @@
       "waveNumber": 8,
       "title": "Đợt 8: Giờ cao điểm cả phố",
       "mainElements": [
-       "tho",
        "moc",
+       "tho",
        "hoa",
        "kim",
        "thuy"
@@ -3778,12 +4116,20 @@
       "clearReward": 0,
       "groups": [
        {
+        "enemyId": "ge_hoang_dieu_1",
+        "count": 9,
+        "intervalSec": 0.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 6.16
+       },
+       {
         "enemyId": "ge_hoang_dieu_2",
         "count": 4,
         "intervalSec": 1.6,
-        "delayBeforeSec": 0,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.64
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_hoang_dieu_3",
@@ -3791,7 +4137,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.64
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_hoang_dieu_4",
@@ -3799,7 +4145,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.64
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_hoang_dieu_5",
@@ -3807,7 +4153,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.64
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_hoang_dieu_6",
@@ -3815,7 +4161,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.64
+        "hpScale": 6.16
        }
       ]
      }
@@ -3976,16 +4322,26 @@
       "padId": "pad_10",
       "defId": "gt_pho_ca_phe_retro",
       "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_nguyen_van_troi_kem_bo",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_pho_ca_phe_cafe_xua",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 2.2,
+   "hpMultiplier": 2.1,
    "balance": {
-    "randomWinWithExpectedGear": 0.375,
+    "randomWinWithExpectedGear": 0.3541666666666667,
     "botWinRate": 1,
-    "botLivesAvg": 21,
+    "botLivesAvg": 19.666666666666668,
     "target": 0.3875
    },
    "stage": {
@@ -4006,16 +4362,24 @@
        "y": 443
       },
       {
-       "x": 268,
+       "x": 91,
        "y": 443
       },
       {
+       "x": 91,
+       "y": 362
+      },
+      {
        "x": 268,
-       "y": 322
+       "y": 362
+      },
+      {
+       "x": 268,
+       "y": 281
       },
       {
        "x": 91,
-       "y": 322
+       "y": 281
       },
       {
        "x": 91,
@@ -4038,33 +4402,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 177,
-      "y": 261
+      "x": 187,
+      "y": 241
      },
      {
       "id": "pad_2",
-      "x": 232,
-      "y": 256
+      "x": 192,
+      "y": 401
      },
      {
       "id": "pad_3",
-      "x": 182,
-      "y": 381
+      "x": 137,
+      "y": 236
      },
      {
       "id": "pad_4",
-      "x": 137,
-      "y": 411
+      "x": 237,
+      "y": 241
      },
      {
       "id": "pad_5",
-      "x": 127,
-      "y": 466
+      "x": 167,
+      "y": 321
      },
      {
       "id": "pad_6",
-      "x": 102,
-      "y": 366
+      "x": 132,
+      "y": 406
+     },
+     {
+      "id": "pad_7",
+      "x": 117,
+      "y": 321
+     },
+     {
+      "id": "pad_8",
+      "x": 232,
+      "y": 426
+     },
+     {
+      "id": "pad_9",
+      "x": 217,
+      "y": 321
+     },
+     {
+      "id": "pad_10",
+      "x": 222,
+      "y": 471
+     },
+     {
+      "id": "pad_11",
+      "x": 267,
+      "y": 456
+     },
+     {
+      "id": "pad_12",
+      "x": 272,
+      "y": 401
      }
     ],
     "waves": [
@@ -4083,63 +4477,62 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.2
+        "hpScale": 2.1
        }
       ]
      },
      {
       "waveNumber": 2,
-      "title": "Đợt 2: Ruồi Bếp",
+      "title": "Đợt 2: Bụi Bột",
       "mainElements": [
-       "moc"
+       "tho"
       ],
       "earlyBonusMax": 13,
       "clearReward": 14,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_3",
-        "count": 4,
-        "intervalSec": 0.85,
+        "enemyId": "ge_hoang_dieu_2",
+        "count": 2,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.53
+        "hpScale": 2.42
        }
       ]
      },
      {
       "waveNumber": 3,
-      "title": "Đợt 3: Than Nướng Bén Lửa & Ruồi Bếp",
+      "title": "Đợt 3: Ruồi Bếp & Bụi Bột",
       "mainElements": [
-       "hoa",
-       "moc"
+       "moc",
+       "tho"
       ],
       "earlyBonusMax": 14,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 3,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.86
-       },
-       {
         "enemyId": "ge_hoang_dieu_3",
         "count": 4,
         "intervalSec": 0.85,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 2.73
+       },
+       {
+        "enemyId": "ge_hoang_dieu_2",
+        "count": 2,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.86
+        "hpScale": 2.73
        }
       ]
      },
      {
       "waveNumber": 4,
-      "title": "Đợt 4: Kiến Bu Đường & Than Nướng Bén Lửa",
+      "title": "Đợt 4: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "moc",
-       "hoa"
+       "moc"
       ],
       "earlyBonusMax": 15,
       "clearReward": 15,
@@ -4150,24 +4543,23 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.19
+        "hpScale": 3.05
        },
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.19
+        "hpScale": 3.05
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Kiến Bu Đường & Than Nướng Bén Lửa",
+      "title": "Đợt 5: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "moc",
-       "hoa"
+       "moc"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
@@ -4178,25 +4570,24 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.74
+        "hpScale": 3.57
        },
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.74
+        "hpScale": 3.57
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Kiến Bu Đường & Than Nướng Bén Lửa & Nước Đá Tan",
+      "title": "Đợt 6: Kiến Bu Đường & Ruồi Bếp & Chuột Cống",
       "mainElements": [
        "moc",
-       "hoa",
-       "thuy"
+       "kim"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
@@ -4207,43 +4598,15 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.4
+        "hpScale": 4.2
        },
-       {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 4,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 4.4
-       },
-       {
-        "enemyId": "ge_hoang_dieu_6",
-        "count": 2,
-        "intervalSec": 2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 4.4
-       }
-      ]
-     },
-     {
-      "waveNumber": 7,
-      "title": "Đợt 7: Ruồi Bếp & Chuột Cống & Kiến Bu Đường",
-      "mainElements": [
-       "moc",
-       "kim"
-      ],
-      "earlyBonusMax": 18,
-      "clearReward": 17,
-      "groups": [
        {
         "enemyId": "ge_hoang_dieu_3",
-        "count": 6,
+        "count": 5,
         "intervalSec": 0.85,
-        "delayBeforeSec": 0,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.28
+        "hpScale": 4.2
        },
        {
         "enemyId": "ge_hoang_dieu_5",
@@ -4251,7 +4614,36 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.28
+        "hpScale": 4.2
+       }
+      ]
+     },
+     {
+      "waveNumber": 7,
+      "title": "Đợt 7: Bụi Bột & Than Nướng Bén Lửa & Kiến Bu Đường",
+      "mainElements": [
+       "tho",
+       "hoa",
+       "moc"
+      ],
+      "earlyBonusMax": 18,
+      "clearReward": 17,
+      "groups": [
+       {
+        "enemyId": "ge_hoang_dieu_2",
+        "count": 4,
+        "intervalSec": 1.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 5.04
+       },
+       {
+        "enemyId": "ge_hoang_dieu_4",
+        "count": 5,
+        "intervalSec": 1.2,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 5.04
        },
        {
         "enemyId": "ge_hoang_dieu_1",
@@ -4259,7 +4651,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.28
+        "hpScale": 5.04
        }
       ]
      },
@@ -4268,6 +4660,7 @@
       "title": "Đợt 8: Giờ cao điểm cả phố",
       "mainElements": [
        "moc",
+       "tho",
        "hoa",
        "kim",
        "thuy"
@@ -4281,7 +4674,15 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.88
+       },
+       {
+        "enemyId": "ge_hoang_dieu_2",
+        "count": 4,
+        "intervalSec": 1.6,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 5.88
        },
        {
         "enemyId": "ge_hoang_dieu_3",
@@ -4289,7 +4690,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.88
        },
        {
         "enemyId": "ge_hoang_dieu_4",
@@ -4297,7 +4698,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.88
        },
        {
         "enemyId": "ge_hoang_dieu_5",
@@ -4305,7 +4706,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.88
        },
        {
         "enemyId": "ge_hoang_dieu_6",
@@ -4313,7 +4714,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.16
+        "hpScale": 5.88
        }
       ]
      }
@@ -4443,14 +4844,44 @@
       "padId": "pad_6",
       "defId": "gt_hoang_dieu_chao_gang",
       "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_7",
+      "defId": "gt_don_voi_xit",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_hoang_dieu_xiu_mai",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_hoang_dieu_pizza",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_hoang_dieu_chao_gang",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_don_voi_xit",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_hoang_dieu_xiu_mai",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 2.3,
+   "hpMultiplier": 3,
    "balance": {
-    "randomWinWithExpectedGear": 0.2916666666666667,
+    "randomWinWithExpectedGear": 0.5,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.35000000000000003
@@ -4478,11 +4909,27 @@
       },
       {
        "x": 271,
-       "y": 295
+       "y": 374
+      },
+      {
+       "x": 88,
+       "y": 374
       },
       {
        "x": 88,
        "y": 295
+      },
+      {
+       "x": 271,
+       "y": 295
+      },
+      {
+       "x": 271,
+       "y": 216
+      },
+      {
+       "x": 88,
+       "y": 216
       },
       {
        "x": 88,
@@ -4505,48 +4952,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 169,
-      "y": 209
+      "x": 189,
+      "y": 179
      },
      {
       "id": "pad_2",
-      "x": 229,
-      "y": 199
+      "x": 169,
+      "y": 414
      },
      {
       "id": "pad_3",
-      "x": 199,
-      "y": 374
+      "x": 134,
+      "y": 174
      },
      {
       "id": "pad_4",
-      "x": 144,
-      "y": 389
+      "x": 239,
+      "y": 174
      },
      {
       "id": "pad_5",
-      "x": 134,
-      "y": 449
+      "x": 169,
+      "y": 254
      },
      {
       "id": "pad_6",
-      "x": 274,
-      "y": 234
+      "x": 189,
+      "y": 334
      },
      {
       "id": "pad_7",
-      "x": 84,
-      "y": 479
+      "x": 219,
+      "y": 414
      },
      {
       "id": "pad_8",
-      "x": 99,
-      "y": 339
+      "x": 119,
+      "y": 254
      },
      {
       "id": "pad_9",
-      "x": 89,
-      "y": 414
+      "x": 239,
+      "y": 334
+     },
+     {
+      "id": "pad_10",
+      "x": 119,
+      "y": 424
+     },
+     {
+      "id": "pad_11",
+      "x": 219,
+      "y": 254
+     },
+     {
+      "id": "pad_12",
+      "x": 134,
+      "y": 334
      }
     ],
     "waves": [
@@ -4565,7 +5027,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.3
+        "hpScale": 3
        }
       ]
      },
@@ -4584,27 +5046,27 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.64
+        "hpScale": 3.45
        }
       ]
      },
      {
       "waveNumber": 3,
-      "title": "Đợt 3: Than Nướng Bén Lửa & Bụi Bột",
+      "title": "Đợt 3: Ruồi Bếp & Bụi Bột",
       "mainElements": [
-       "hoa",
+       "moc",
        "tho"
       ],
       "earlyBonusMax": 14,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 3,
-        "intervalSec": 1.2,
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 4,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.99
+        "hpScale": 3.9
        },
        {
         "enemyId": "ge_hoang_dieu_2",
@@ -4612,16 +5074,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.99
+        "hpScale": 3.9
        }
       ]
      },
      {
       "waveNumber": 4,
-      "title": "Đợt 4: Kiến Bu Đường & Than Nướng Bén Lửa",
+      "title": "Đợt 4: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "moc",
-       "hoa"
+       "moc"
       ],
       "earlyBonusMax": 15,
       "clearReward": 15,
@@ -4632,24 +5093,23 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.33
+        "hpScale": 4.35
        },
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.33
+        "hpScale": 4.35
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Kiến Bu Đường & Than Nướng Bén Lửa",
+      "title": "Đợt 5: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "moc",
-       "hoa"
+       "moc"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
@@ -4660,25 +5120,24 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.91
+        "hpScale": 5.1
        },
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.91
+        "hpScale": 5.1
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Kiến Bu Đường & Than Nướng Bén Lửa & Nước Đá Tan",
+      "title": "Đợt 6: Kiến Bu Đường & Ruồi Bếp & Chuột Cống",
       "mainElements": [
        "moc",
-       "hoa",
-       "thuy"
+       "kim"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
@@ -4689,32 +5148,32 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.6
+        "hpScale": 6
        },
        {
-        "enemyId": "ge_hoang_dieu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.6
+        "hpScale": 6
        },
        {
-        "enemyId": "ge_hoang_dieu_6",
-        "count": 2,
-        "intervalSec": 2,
+        "enemyId": "ge_hoang_dieu_5",
+        "count": 3,
+        "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.6
+        "hpScale": 6
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Bụi Bột & Chuột Cống & Kiến Bu Đường",
+      "title": "Đợt 7: Bụi Bột & Than Nướng Bén Lửa & Kiến Bu Đường",
       "mainElements": [
        "tho",
-       "kim",
+       "hoa",
        "moc"
       ],
       "earlyBonusMax": 18,
@@ -4726,15 +5185,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.52
+        "hpScale": 7.2
        },
        {
-        "enemyId": "ge_hoang_dieu_5",
-        "count": 3,
-        "intervalSec": 1.8,
+        "enemyId": "ge_hoang_dieu_4",
+        "count": 5,
+        "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.52
+        "hpScale": 7.2
        },
        {
         "enemyId": "ge_hoang_dieu_1",
@@ -4742,7 +5201,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.52
+        "hpScale": 7.2
        }
       ]
      },
@@ -4765,7 +5224,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 8.4
        },
        {
         "enemyId": "ge_hoang_dieu_2",
@@ -4773,7 +5232,15 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 8.4
+       },
+       {
+        "enemyId": "ge_hoang_dieu_3",
+        "count": 6,
+        "intervalSec": 0.85,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 8.4
        },
        {
         "enemyId": "ge_hoang_dieu_4",
@@ -4781,7 +5248,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 8.4
        },
        {
         "enemyId": "ge_hoang_dieu_5",
@@ -4789,7 +5256,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 8.4
        },
        {
         "enemyId": "ge_hoang_dieu_6",
@@ -4797,7 +5264,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.44
+        "hpScale": 8.4
        }
       ]
      }
@@ -4943,6 +5410,21 @@
       "padId": "pad_9",
       "defId": "gt_hoang_dieu_khach_san",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_tang_bat_ho_thue_xe",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_tran_phu_ks_binh_dan",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_don_voi_xit",
+      "preferredBranch": "B"
      }
     ]
    }

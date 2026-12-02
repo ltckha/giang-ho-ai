@@ -1,10 +1,10 @@
 {
  "generatedBy": "tools/level-maker/make-street.ts",
- "hpMultiplier": 1.4,
+ "hpMultiplier": 1.3,
  "balance": {
-  "randomWinWithExpectedGear": 0.22916666666666666,
+  "randomWinWithExpectedGear": 0.2916666666666667,
   "botWinRate": 1,
-  "botLivesAvg": 13.333333333333334,
+  "botLivesAvg": 18,
   "gearTier": "after_street_1"
  },
  "stage": {
@@ -126,7 +126,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 1.4
+      "hpScale": 1.3
      }
     ]
    },
@@ -145,7 +145,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 1.61
+      "hpScale": 1.5
      }
     ]
    },
@@ -165,7 +165,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 1.82
+      "hpScale": 1.69
      },
      {
       "enemyId": "ge_tran_phu_p2",
@@ -173,7 +173,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 1.82
+      "hpScale": 1.69
      }
     ]
    },
@@ -193,7 +193,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 2.03
+      "hpScale": 1.89
      },
      {
       "enemyId": "ge_tran_phu_p3",
@@ -201,7 +201,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 2.03
+      "hpScale": 1.89
      }
     ]
    },
@@ -221,7 +221,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 2.38
+      "hpScale": 2.21
      },
      {
       "enemyId": "ge_tran_phu_p3",
@@ -229,7 +229,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 2.38
+      "hpScale": 2.21
      }
     ]
    },
@@ -250,7 +250,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 2.8
+      "hpScale": 2.6
      },
      {
       "enemyId": "ge_tran_phu_p3",
@@ -258,7 +258,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 2.8
+      "hpScale": 2.6
      },
      {
       "enemyId": "ge_tran_phu_p5",
@@ -266,7 +266,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 2.8
+      "hpScale": 2.6
      }
     ]
    },
@@ -287,7 +287,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 3.36
+      "hpScale": 3.12
      },
      {
       "enemyId": "ge_tran_phu_p4",
@@ -295,7 +295,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3.36
+      "hpScale": 3.12
      },
      {
       "enemyId": "ge_tran_phu_p1",
@@ -303,7 +303,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3.36
+      "hpScale": 3.12
      }
     ]
    },
@@ -324,7 +324,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 3.92
+      "hpScale": 3.64
      },
      {
       "enemyId": "ge_tran_phu_p4",
@@ -332,7 +332,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3.92
+      "hpScale": 3.64
      },
      {
       "enemyId": "ge_tran_phu_p6",
@@ -340,7 +340,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 3.92
+      "hpScale": 3.64
      }
     ]
    },
@@ -361,7 +361,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 4.48
+      "hpScale": 4.16
      },
      {
       "enemyId": "ge_tran_phu_p5",
@@ -369,7 +369,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 4.48
+      "hpScale": 4.16
      },
      {
       "enemyId": "ge_tran_phu_p1",
@@ -377,7 +377,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 4.48
+      "hpScale": 4.16
      }
     ]
    },
@@ -398,7 +398,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 5.04
+      "hpScale": 4.68
      },
      {
       "enemyId": "ge_tran_phu_p6",
@@ -406,7 +406,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 5.04
+      "hpScale": 4.68
      },
      {
       "enemyId": "ge_tran_phu_p2",
@@ -414,7 +414,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 5.04
+      "hpScale": 4.68
      }
     ]
    },
@@ -435,7 +435,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 5.6
+      "hpScale": 5.2
      },
      {
       "enemyId": "ge_tran_phu_p1",
@@ -443,7 +443,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 5.6
+      "hpScale": 5.2
      },
      {
       "enemyId": "ge_tran_phu_p3",
@@ -451,7 +451,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 5.6
+      "hpScale": 5.2
      }
     ]
    },
@@ -474,7 +474,7 @@
       "intervalSec": 0.6,
       "delayBeforeSec": 0,
       "pathIndex": 0,
-      "hpScale": 6.02
+      "hpScale": 5.59
      },
      {
       "enemyId": "ge_tran_phu_p2",
@@ -482,7 +482,7 @@
       "intervalSec": 1.6,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.02
+      "hpScale": 5.59
      },
      {
       "enemyId": "ge_tran_phu_p3",
@@ -490,7 +490,7 @@
       "intervalSec": 0.85,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.02
+      "hpScale": 5.59
      },
      {
       "enemyId": "ge_tran_phu_p4",
@@ -498,7 +498,7 @@
       "intervalSec": 1.2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.02
+      "hpScale": 5.59
      },
      {
       "enemyId": "ge_tran_phu_p5",
@@ -506,7 +506,7 @@
       "intervalSec": 1.8,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.02
+      "hpScale": 5.59
      },
      {
       "enemyId": "ge_tran_phu_p6",
@@ -514,7 +514,7 @@
       "intervalSec": 2,
       "delayBeforeSec": 0.4,
       "pathIndex": 0,
-      "hpScale": 6.02
+      "hpScale": 5.59
      },
      {
       "enemyId": "ge_tran_phu_trum",
@@ -522,7 +522,7 @@
       "intervalSec": 1,
       "delayBeforeSec": 3,
       "pathIndex": 0,
-      "hpScale": 0.84
+      "hpScale": 0.78
      }
     ]
    }
@@ -675,9 +675,9 @@
  },
  "shops": [
   {
-   "hpMultiplier": 2.1,
+   "hpMultiplier": 2.7,
    "balance": {
-    "randomWinWithExpectedGear": 0.6458333333333334,
+    "randomWinWithExpectedGear": 0.6666666666666666,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.65
@@ -705,18 +705,26 @@
       },
       {
        "x": 268,
-       "y": 316
+       "y": 359
       },
       {
        "x": 92,
-       "y": 316
+       "y": 359
       },
       {
        "x": 92,
-       "y": 186
+       "y": 273
       },
       {
        "x": 268,
+       "y": 273
+      },
+      {
+       "x": 268,
+       "y": 186
+      },
+      {
+       "x": 92,
        "y": 186
       },
       {
@@ -732,33 +740,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 183,
-      "y": 247
-     },
-     {
-      "id": "pad_2",
-      "x": 238,
+      "x": 173,
       "y": 237
      },
      {
+      "id": "pad_2",
+      "x": 218,
+      "y": 222
+     },
+     {
       "id": "pad_3",
-      "x": 183,
-      "y": 377
+      "x": 118,
+      "y": 237
      },
      {
       "id": "pad_4",
-      "x": 138,
-      "y": 412
+      "x": 173,
+      "y": 397
      },
      {
       "id": "pad_5",
-      "x": 108,
-      "y": 457
+      "x": 188,
+      "y": 312
      },
      {
       "id": "pad_6",
-      "x": 113,
-      "y": 362
+      "x": 218,
+      "y": 407
+     },
+     {
+      "id": "pad_7",
+      "x": 238,
+      "y": 317
+     },
+     {
+      "id": "pad_8",
+      "x": 128,
+      "y": 417
+     },
+     {
+      "id": "pad_9",
+      "x": 138,
+      "y": 312
+     },
+     {
+      "id": "pad_10",
+      "x": 143,
+      "y": 462
+     },
+     {
+      "id": "pad_11",
+      "x": 98,
+      "y": 452
+     },
+     {
+      "id": "pad_12",
+      "x": 83,
+      "y": 397
      }
     ],
     "waves": [
@@ -777,7 +815,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.1
+        "hpScale": 2.7
        }
       ]
      },
@@ -796,7 +834,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.42
+        "hpScale": 3.11
        }
       ]
      },
@@ -816,7 +854,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.73
+        "hpScale": 3.51
        },
        {
         "enemyId": "ge_tran_phu_2",
@@ -824,7 +862,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.73
+        "hpScale": 3.51
        }
       ]
      },
@@ -843,7 +881,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.05
+        "hpScale": 3.92
        },
        {
         "enemyId": "ge_tran_phu_3",
@@ -851,35 +889,26 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.05
+        "hpScale": 3.92
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Bụi Bột & Kiến Bu Đường & Ruồi Bếp",
+      "title": "Đợt 5: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "tho",
        "moc"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_2",
-        "count": 3,
-        "intervalSec": 1.6,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 3.57
-       },
-       {
         "enemyId": "ge_tran_phu_1",
         "count": 8,
         "intervalSec": 0.6,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.57
+        "hpScale": 4.59
        },
        {
         "enemyId": "ge_tran_phu_3",
@@ -887,79 +916,62 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.57
+        "hpScale": 4.59
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Ruồi Bếp & Bụi Bột & Kiến Bu Đường",
+      "title": "Đợt 6: Bụi Bột & Than Nướng Bén Lửa",
       "mainElements": [
-       "moc",
-       "tho"
+       "tho",
+       "hoa"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_3",
-        "count": 5,
-        "intervalSec": 0.85,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 4.2
-       },
-       {
         "enemyId": "ge_tran_phu_2",
         "count": 3,
         "intervalSec": 1.6,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 5.4
        },
        {
-        "enemyId": "ge_tran_phu_1",
-        "count": 8,
-        "intervalSec": 0.6,
+        "enemyId": "ge_tran_phu_4",
+        "count": 4,
+        "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.2
+        "hpScale": 5.4
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Kiến Bu Đường & Ruồi Bếp & Bụi Bột",
+      "title": "Đợt 7: Ruồi Bếp & Kiến Bu Đường",
       "mainElements": [
-       "moc",
-       "tho"
+       "moc"
       ],
       "earlyBonusMax": 18,
       "clearReward": 17,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_1",
-        "count": 9,
-        "intervalSec": 0.6,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 5.04
-       },
-       {
         "enemyId": "ge_tran_phu_3",
         "count": 6,
         "intervalSec": 0.85,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 6.48
        },
        {
-        "enemyId": "ge_tran_phu_2",
-        "count": 4,
-        "intervalSec": 1.6,
+        "enemyId": "ge_tran_phu_1",
+        "count": 9,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 6.48
        }
       ]
      },
@@ -968,7 +980,8 @@
       "title": "Đợt 8: Giờ cao điểm cả phố",
       "mainElements": [
        "moc",
-       "tho"
+       "tho",
+       "hoa"
       ],
       "earlyBonusMax": 0,
       "clearReward": 0,
@@ -979,7 +992,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.88
+        "hpScale": 7.56
        },
        {
         "enemyId": "ge_tran_phu_2",
@@ -987,7 +1000,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.88
+        "hpScale": 7.56
        },
        {
         "enemyId": "ge_tran_phu_3",
@@ -995,7 +1008,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.88
+        "hpScale": 7.56
+       },
+       {
+        "enemyId": "ge_tran_phu_4",
+        "count": 5,
+        "intervalSec": 1.2,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 7.56
        }
       ]
      }
@@ -1118,14 +1139,44 @@
       "padId": "pad_6",
       "defId": "gt_tang_bat_ho_thue_xe",
       "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_7",
+      "defId": "gt_tran_phu_ks_binh_dan",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_don_voi_xit",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_tran_phu_ks_ho",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_tang_bat_ho_thue_xe",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_tran_phu_ks_binh_dan",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_don_voi_xit",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.6,
+   "hpMultiplier": 1.7,
    "balance": {
-    "randomWinWithExpectedGear": 0.5833333333333334,
+    "randomWinWithExpectedGear": 0.625,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.6071428571428572
@@ -1153,18 +1204,26 @@
       },
       {
        "x": 92,
-       "y": 316
+       "y": 359
       },
       {
        "x": 268,
-       "y": 316
+       "y": 359
       },
       {
        "x": 268,
-       "y": 186
+       "y": 273
       },
       {
        "x": 92,
+       "y": 273
+      },
+      {
+       "x": 92,
+       "y": 186
+      },
+      {
+       "x": 268,
        "y": 186
       },
       {
@@ -1180,33 +1239,58 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 183,
-      "y": 247
+      "x": 188,
+      "y": 232
      },
      {
       "id": "pad_2",
-      "x": 128,
-      "y": 252
+      "x": 138,
+      "y": 222
      },
      {
       "id": "pad_3",
-      "x": 163,
-      "y": 397
+      "x": 238,
+      "y": 237
      },
      {
       "id": "pad_4",
-      "x": 218,
+      "x": 188,
       "y": 397
      },
      {
       "id": "pad_5",
-      "x": 228,
-      "y": 452
+      "x": 168,
+      "y": 317
      },
      {
       "id": "pad_6",
+      "x": 138,
+      "y": 407
+     },
+     {
+      "id": "pad_7",
+      "x": 118,
+      "y": 317
+     },
+     {
+      "id": "pad_8",
+      "x": 233,
+      "y": 417
+     },
+     {
+      "id": "pad_9",
+      "x": 218,
+      "y": 312
+     },
+     {
+      "id": "pad_10",
+      "x": 218,
+      "y": 462
+     },
+     {
+      "id": "pad_11",
       "x": 263,
-      "y": 362
+      "y": 452
      }
     ],
     "waves": [
@@ -1225,7 +1309,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.6
+        "hpScale": 1.7
        }
       ]
      },
@@ -1244,27 +1328,27 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.84
+        "hpScale": 1.95
        }
       ]
      },
      {
       "waveNumber": 3,
-      "title": "Đợt 3: Nước Đá Tan & Than Nướng Bén Lửa",
+      "title": "Đợt 3: Chuột Cống & Than Nướng Bén Lửa",
       "mainElements": [
-       "thuy",
+       "kim",
        "hoa"
       ],
       "earlyBonusMax": 14,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_6",
-        "count": 1,
-        "intervalSec": 2,
+        "enemyId": "ge_tran_phu_5",
+        "count": 2,
+        "intervalSec": 1.8,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.08
+        "hpScale": 2.21
        },
        {
         "enemyId": "ge_tran_phu_4",
@@ -1272,16 +1356,16 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.08
+        "hpScale": 2.21
        }
       ]
      },
      {
       "waveNumber": 4,
-      "title": "Đợt 4: Ruồi Bếp & Nước Đá Tan",
+      "title": "Đợt 4: Ruồi Bếp & Chuột Cống",
       "mainElements": [
        "moc",
-       "thuy"
+       "kim"
       ],
       "earlyBonusMax": 15,
       "clearReward": 15,
@@ -1292,126 +1376,99 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.32
+        "hpScale": 2.47
        },
        {
-        "enemyId": "ge_tran_phu_6",
-        "count": 1,
-        "intervalSec": 2,
+        "enemyId": "ge_tran_phu_5",
+        "count": 2,
+        "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.32
+        "hpScale": 2.47
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Than Nướng Bén Lửa & Ruồi Bếp & Nước Đá Tan",
+      "title": "Đợt 5: Ruồi Bếp & Chuột Cống",
       "mainElements": [
-       "hoa",
        "moc",
-       "thuy"
+       "kim"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_4",
-        "count": 4,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.72
-       },
-       {
         "enemyId": "ge_tran_phu_3",
         "count": 5,
         "intervalSec": 0.85,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.72
+        "hpScale": 2.89
        },
        {
-        "enemyId": "ge_tran_phu_6",
-        "count": 2,
-        "intervalSec": 2,
+        "enemyId": "ge_tran_phu_5",
+        "count": 3,
+        "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.72
+        "hpScale": 2.89
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Nước Đá Tan & Than Nướng Bén Lửa & Ruồi Bếp",
+      "title": "Đợt 6: Than Nướng Bén Lửa & Nước Đá Tan",
       "mainElements": [
-       "thuy",
        "hoa",
-       "moc"
+       "thuy"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_6",
-        "count": 2,
-        "intervalSec": 2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 3.2
-       },
-       {
         "enemyId": "ge_tran_phu_4",
         "count": 4,
         "intervalSec": 1.2,
-        "delayBeforeSec": 0.4,
+        "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.2
+        "hpScale": 3.4
        },
        {
-        "enemyId": "ge_tran_phu_3",
-        "count": 5,
-        "intervalSec": 0.85,
+        "enemyId": "ge_tran_phu_6",
+        "count": 2,
+        "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.2
+        "hpScale": 3.4
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Ruồi Bếp & Nước Đá Tan & Than Nướng Bén Lửa",
+      "title": "Đợt 7: Chuột Cống & Ruồi Bếp",
       "mainElements": [
-       "moc",
-       "thuy",
-       "hoa"
+       "kim",
+       "moc"
       ],
       "earlyBonusMax": 18,
       "clearReward": 17,
       "groups": [
        {
+        "enemyId": "ge_tran_phu_5",
+        "count": 3,
+        "intervalSec": 1.8,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 4.08
+       },
+       {
         "enemyId": "ge_tran_phu_3",
         "count": 6,
         "intervalSec": 0.85,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 3.84
-       },
-       {
-        "enemyId": "ge_tran_phu_6",
-        "count": 2,
-        "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.84
-       },
-       {
-        "enemyId": "ge_tran_phu_4",
-        "count": 5,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 3.84
+        "hpScale": 4.08
        }
       ]
      },
@@ -1421,6 +1478,7 @@
       "mainElements": [
        "moc",
        "hoa",
+       "kim",
        "thuy"
       ],
       "earlyBonusMax": 0,
@@ -1432,7 +1490,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_tran_phu_4",
@@ -1440,7 +1498,15 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 4.76
+       },
+       {
+        "enemyId": "ge_tran_phu_5",
+        "count": 3,
+        "intervalSec": 1.8,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 4.76
        },
        {
         "enemyId": "ge_tran_phu_6",
@@ -1448,7 +1514,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.48
+        "hpScale": 4.76
        }
       ]
      }
@@ -1571,14 +1637,39 @@
       "padId": "pad_6",
       "defId": "gt_tran_phu_ks_binh_dan",
       "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_7",
+      "defId": "gt_don_voi_xit",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_tang_bat_ho_khach_san",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_tran_phu_ks_ho",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_tran_phu_ks_binh_dan",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_don_voi_xit",
+      "preferredBranch": "A"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.3,
+   "hpMultiplier": 2.2,
    "balance": {
-    "randomWinWithExpectedGear": 0.5625,
+    "randomWinWithExpectedGear": 0.5416666666666666,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.5642857142857143
@@ -1606,18 +1697,26 @@
       },
       {
        "x": 246,
-       "y": 289
+       "y": 330
       },
       {
        "x": 115,
-       "y": 289
+       "y": 330
       },
       {
        "x": 115,
-       "y": 166
+       "y": 248
       },
       {
        "x": 246,
+       "y": 248
+      },
+      {
+       "x": 246,
+       "y": 166
+      },
+      {
+       "x": 115,
        "y": 166
       },
       {
@@ -1633,233 +1732,231 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 201,
-      "y": 227
+      "x": 151,
+      "y": 212
      },
      {
       "id": "pad_2",
-      "x": 166,
-      "y": 337
+      "x": 196,
+      "y": 207
      },
      {
       "id": "pad_3",
-      "x": 141,
-      "y": 387
+      "x": 216,
+      "y": 287
      },
      {
       "id": "pad_4",
-      "x": 111,
-      "y": 342
+      "x": 146,
+      "y": 367
      },
      {
       "id": "pad_5",
-      "x": 116,
+      "x": 106,
+      "y": 207
+     },
+     {
+      "id": "pad_6",
+      "x": 191,
+      "y": 367
+     },
+     {
+      "id": "pad_7",
+      "x": 171,
+      "y": 287
+     },
+     {
+      "id": "pad_8",
+      "x": 141,
+      "y": 412
+     },
+     {
+      "id": "pad_9",
+      "x": 106,
+      "y": 387
+     },
+     {
+      "id": "pad_10",
+      "x": 106,
       "y": 437
      }
     ],
     "waves": [
      {
       "waveNumber": 1,
-      "title": "Đợt 1: Than Nướng Bén Lửa",
+      "title": "Đợt 1: Kiến Bu Đường",
       "mainElements": [
-       "hoa"
+       "moc"
       ],
       "earlyBonusMax": 12,
       "clearReward": 14,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_4",
-        "count": 3,
-        "intervalSec": 1.2,
+        "enemyId": "ge_tran_phu_1",
+        "count": 6,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.3
+        "hpScale": 2.2
        }
       ]
      },
      {
       "waveNumber": 2,
-      "title": "Đợt 2: Chuột Cống",
+      "title": "Đợt 2: Than Nướng Bén Lửa",
       "mainElements": [
-       "kim"
+       "hoa"
       ],
       "earlyBonusMax": 13,
       "clearReward": 14,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_5",
-        "count": 2,
-        "intervalSec": 1.8,
+        "enemyId": "ge_tran_phu_4",
+        "count": 3,
+        "intervalSec": 1.2,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.5
+        "hpScale": 2.53
        }
       ]
      },
      {
       "waveNumber": 3,
-      "title": "Đợt 3: Nước Đá Tan & Chuột Cống",
+      "title": "Đợt 3: Chuột Cống & Than Nướng Bén Lửa",
       "mainElements": [
-       "thuy",
-       "kim"
+       "kim",
+       "hoa"
       ],
       "earlyBonusMax": 14,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_6",
-        "count": 1,
-        "intervalSec": 2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 1.69
-       },
-       {
         "enemyId": "ge_tran_phu_5",
         "count": 2,
         "intervalSec": 1.8,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 2.86
+       },
+       {
+        "enemyId": "ge_tran_phu_4",
+        "count": 3,
+        "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.69
+        "hpScale": 2.86
        }
       ]
      },
      {
       "waveNumber": 4,
-      "title": "Đợt 4: Than Nướng Bén Lửa & Nước Đá Tan",
+      "title": "Đợt 4: Kiến Bu Đường & Chuột Cống",
       "mainElements": [
-       "hoa",
-       "thuy"
+       "moc",
+       "kim"
       ],
       "earlyBonusMax": 15,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_tran_phu_1",
+        "count": 7,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.89
+        "hpScale": 3.19
        },
        {
-        "enemyId": "ge_tran_phu_6",
-        "count": 1,
-        "intervalSec": 2,
+        "enemyId": "ge_tran_phu_5",
+        "count": 2,
+        "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 1.89
+        "hpScale": 3.19
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Chuột Cống & Than Nướng Bén Lửa & Nước Đá Tan",
+      "title": "Đợt 5: Kiến Bu Đường & Chuột Cống",
       "mainElements": [
-       "kim",
-       "hoa",
-       "thuy"
+       "moc",
+       "kim"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
       "groups": [
        {
+        "enemyId": "ge_tran_phu_1",
+        "count": 8,
+        "intervalSec": 0.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 3.74
+       },
+       {
         "enemyId": "ge_tran_phu_5",
         "count": 3,
         "intervalSec": 1.8,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.21
-       },
-       {
-        "enemyId": "ge_tran_phu_4",
-        "count": 4,
-        "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.21
-       },
-       {
-        "enemyId": "ge_tran_phu_6",
-        "count": 2,
-        "intervalSec": 2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 2.21
+        "hpScale": 3.74
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Nước Đá Tan & Chuột Cống & Than Nướng Bén Lửa",
+      "title": "Đợt 6: Than Nướng Bén Lửa & Nước Đá Tan",
       "mainElements": [
-       "thuy",
-       "kim",
-       "hoa"
+       "hoa",
+       "thuy"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_6",
-        "count": 2,
-        "intervalSec": 2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.6
-       },
-       {
-        "enemyId": "ge_tran_phu_5",
-        "count": 3,
-        "intervalSec": 1.8,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 2.6
-       },
-       {
         "enemyId": "ge_tran_phu_4",
         "count": 4,
         "intervalSec": 1.2,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 4.4
+       },
+       {
+        "enemyId": "ge_tran_phu_6",
+        "count": 2,
+        "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.6
+        "hpScale": 4.4
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Than Nướng Bén Lửa & Nước Đá Tan & Chuột Cống",
+      "title": "Đợt 7: Chuột Cống & Kiến Bu Đường",
       "mainElements": [
-       "hoa",
-       "thuy",
-       "kim"
+       "kim",
+       "moc"
       ],
       "earlyBonusMax": 18,
       "clearReward": 17,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_4",
-        "count": 5,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 3.12
-       },
-       {
-        "enemyId": "ge_tran_phu_6",
-        "count": 2,
-        "intervalSec": 2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 3.12
-       },
-       {
         "enemyId": "ge_tran_phu_5",
         "count": 3,
         "intervalSec": 1.8,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 5.28
+       },
+       {
+        "enemyId": "ge_tran_phu_1",
+        "count": 9,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.12
+        "hpScale": 5.28
        }
       ]
      },
@@ -1867,6 +1964,7 @@
       "waveNumber": 8,
       "title": "Đợt 8: Giờ cao điểm cả phố",
       "mainElements": [
+       "moc",
        "hoa",
        "kim",
        "thuy"
@@ -1875,12 +1973,20 @@
       "clearReward": 0,
       "groups": [
        {
+        "enemyId": "ge_tran_phu_1",
+        "count": 9,
+        "intervalSec": 0.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 6.16
+       },
+       {
         "enemyId": "ge_tran_phu_4",
         "count": 5,
         "intervalSec": 1.2,
-        "delayBeforeSec": 0,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.64
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_tran_phu_5",
@@ -1888,7 +1994,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.64
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_tran_phu_6",
@@ -1896,7 +2002,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.64
+        "hpScale": 6.16
        }
       ]
      }
@@ -2020,6 +2126,31 @@
       "padId": "pad_5",
       "defId": "gt_nguyen_van_troi_pho",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_6",
+      "defId": "gt_tran_phu_pho",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_7",
+      "defId": "gt_hoang_dieu_com_ga",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_nguyen_van_troi_lau_ga",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_tran_phu_chao_dem",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_nguyen_van_troi_pho",
+      "preferredBranch": "B"
      }
     ]
    }
@@ -2027,7 +2158,7 @@
   {
    "hpMultiplier": 1.5,
    "balance": {
-    "randomWinWithExpectedGear": 0.5416666666666666,
+    "randomWinWithExpectedGear": 0.5,
     "botWinRate": 1,
     "botLivesAvg": 21,
     "target": 0.5214285714285715
@@ -2055,11 +2186,27 @@
       },
       {
        "x": 271,
-       "y": 308
+       "y": 390
+      },
+      {
+       "x": 88,
+       "y": 390
       },
       {
        "x": 88,
        "y": 308
+      },
+      {
+       "x": 271,
+       "y": 308
+      },
+      {
+       "x": 271,
+       "y": 226
+      },
+      {
+       "x": 88,
+       "y": 226
       },
       {
        "x": 88,
@@ -2082,48 +2229,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 174,
-      "y": 210
+      "x": 184,
+      "y": 185
      },
      {
       "id": "pad_2",
-      "x": 204,
-      "y": 395
+      "x": 174,
+      "y": 430
      },
      {
       "id": "pad_3",
-      "x": 234,
-      "y": 205
+      "x": 134,
+      "y": 185
      },
      {
       "id": "pad_4",
-      "x": 144,
-      "y": 400
+      "x": 244,
+      "y": 185
      },
      {
       "id": "pad_5",
-      "x": 134,
-      "y": 465
+      "x": 189,
+      "y": 350
      },
      {
       "id": "pad_6",
-      "x": 134,
-      "y": 255
+      "x": 224,
+      "y": 430
      },
      {
       "id": "pad_7",
-      "x": 274,
-      "y": 250
+      "x": 174,
+      "y": 265
      },
      {
       "id": "pad_8",
-      "x": 204,
-      "y": 260
+      "x": 119,
+      "y": 265
      },
      {
       "id": "pad_9",
-      "x": 99,
-      "y": 355
+      "x": 239,
+      "y": 345
+     },
+     {
+      "id": "pad_10",
+      "x": 124,
+      "y": 430
+     },
+     {
+      "id": "pad_11",
+      "x": 224,
+      "y": 265
+     },
+     {
+      "id": "pad_12",
+      "x": 139,
+      "y": 345
      }
     ],
     "waves": [
@@ -2167,18 +2329,18 @@
      },
      {
       "waveNumber": 3,
-      "title": "Đợt 3: Chuột Cống & Bụi Bột",
+      "title": "Đợt 3: Ruồi Bếp & Bụi Bột",
       "mainElements": [
-       "kim",
+       "moc",
        "tho"
       ],
       "earlyBonusMax": 14,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_5",
-        "count": 2,
-        "intervalSec": 1.8,
+        "enemyId": "ge_tran_phu_3",
+        "count": 4,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
         "hpScale": 1.95
@@ -2195,10 +2357,9 @@
      },
      {
       "waveNumber": 4,
-      "title": "Đợt 4: Kiến Bu Đường & Chuột Cống",
+      "title": "Đợt 4: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "moc",
-       "kim"
+       "moc"
       ],
       "earlyBonusMax": 15,
       "clearReward": 15,
@@ -2212,9 +2373,9 @@
         "hpScale": 2.17
        },
        {
-        "enemyId": "ge_tran_phu_5",
-        "count": 2,
-        "intervalSec": 1.8,
+        "enemyId": "ge_tran_phu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
         "hpScale": 2.17
@@ -2223,10 +2384,9 @@
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Kiến Bu Đường & Chuột Cống",
+      "title": "Đợt 5: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "moc",
-       "kim"
+       "moc"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
@@ -2240,9 +2400,9 @@
         "hpScale": 2.55
        },
        {
-        "enemyId": "ge_tran_phu_5",
-        "count": 3,
-        "intervalSec": 1.8,
+        "enemyId": "ge_tran_phu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
         "hpScale": 2.55
@@ -2251,19 +2411,27 @@
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Bụi Bột & Nước Đá Tan",
+      "title": "Đợt 6: Kiến Bu Đường & Ruồi Bếp & Nước Đá Tan",
       "mainElements": [
-       "tho",
+       "moc",
        "thuy"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_tran_phu_1",
+        "count": 8,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 3
+       },
+       {
+        "enemyId": "ge_tran_phu_3",
+        "count": 5,
+        "intervalSec": 0.85,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
         "hpScale": 3
        },
@@ -2279,8 +2447,9 @@
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Chuột Cống & Kiến Bu Đường",
+      "title": "Đợt 7: Bụi Bột & Chuột Cống & Kiến Bu Đường",
       "mainElements": [
+       "tho",
        "kim",
        "moc"
       ],
@@ -2288,10 +2457,18 @@
       "clearReward": 17,
       "groups": [
        {
+        "enemyId": "ge_tran_phu_2",
+        "count": 4,
+        "intervalSec": 1.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 3.6
+       },
+       {
         "enemyId": "ge_tran_phu_5",
         "count": 3,
         "intervalSec": 1.8,
-        "delayBeforeSec": 0,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
         "hpScale": 3.6
        },
@@ -2329,6 +2506,14 @@
         "enemyId": "ge_tran_phu_2",
         "count": 4,
         "intervalSec": 1.6,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 4.2
+       },
+       {
+        "enemyId": "ge_tran_phu_3",
+        "count": 6,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
         "hpScale": 4.2
@@ -2496,16 +2681,31 @@
       "padId": "pad_9",
       "defId": "gt_tran_phu_tiem_banh",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_pho_ca_phe_retro",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_nguyen_van_troi_kem_bo",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_pho_ca_phe_cafe_xua",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.8,
+   "hpMultiplier": 2.9,
    "balance": {
-    "randomWinWithExpectedGear": 0.4375,
+    "randomWinWithExpectedGear": 0.4583333333333333,
     "botWinRate": 1,
-    "botLivesAvg": 17,
+    "botLivesAvg": 18.333333333333332,
     "target": 0.4785714285714286
    },
    "stage": {
@@ -2531,11 +2731,27 @@
       },
       {
        "x": 271,
-       "y": 294
+       "y": 369
+      },
+      {
+       "x": 88,
+       "y": 369
       },
       {
        "x": 88,
        "y": 294
+      },
+      {
+       "x": 271,
+       "y": 294
+      },
+      {
+       "x": 271,
+       "y": 220
+      },
+      {
+       "x": 88,
+       "y": 220
       },
       {
        "x": 88,
@@ -2558,48 +2774,63 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 174,
-      "y": 212
+      "x": 189,
+      "y": 182
      },
      {
       "id": "pad_2",
-      "x": 229,
-      "y": 212
+      "x": 239,
+      "y": 182
      },
      {
       "id": "pad_3",
-      "x": 194,
-      "y": 367
+      "x": 169,
+      "y": 407
      },
      {
       "id": "pad_4",
-      "x": 144,
-      "y": 397
+      "x": 134,
+      "y": 182
      },
      {
       "id": "pad_5",
-      "x": 274,
-      "y": 242
+      "x": 169,
+      "y": 257
      },
      {
       "id": "pad_6",
-      "x": 134,
-      "y": 452
+      "x": 189,
+      "y": 332
      },
      {
       "id": "pad_7",
-      "x": 139,
-      "y": 342
+      "x": 219,
+      "y": 407
      },
      {
       "id": "pad_8",
-      "x": 84,
-      "y": 342
+      "x": 114,
+      "y": 257
      },
      {
       "id": "pad_9",
-      "x": 89,
-      "y": 402
+      "x": 239,
+      "y": 332
+     },
+     {
+      "id": "pad_10",
+      "x": 124,
+      "y": 427
+     },
+     {
+      "id": "pad_11",
+      "x": 219,
+      "y": 257
+     },
+     {
+      "id": "pad_12",
+      "x": 134,
+      "y": 332
      }
     ],
     "waves": [
@@ -2618,7 +2849,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.8
+        "hpScale": 2.9
        }
       ]
      },
@@ -2637,7 +2868,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.07
+        "hpScale": 3.33
        }
       ]
      },
@@ -2657,7 +2888,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.34
+        "hpScale": 3.77
        },
        {
         "enemyId": "ge_tran_phu_2",
@@ -2665,7 +2896,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.34
+        "hpScale": 3.77
        }
       ]
      },
@@ -2684,7 +2915,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.61
+        "hpScale": 4.21
        },
        {
         "enemyId": "ge_tran_phu_3",
@@ -2692,7 +2923,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.61
+        "hpScale": 4.21
        }
       ]
      },
@@ -2711,7 +2942,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.06
+        "hpScale": 4.93
        },
        {
         "enemyId": "ge_tran_phu_3",
@@ -2719,27 +2950,35 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.06
+        "hpScale": 4.93
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Bụi Bột & Nước Đá Tan",
+      "title": "Đợt 6: Kiến Bu Đường & Ruồi Bếp & Nước Đá Tan",
       "mainElements": [
-       "tho",
+       "moc",
        "thuy"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_tran_phu_1",
+        "count": 8,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.6
+        "hpScale": 5.8
+       },
+       {
+        "enemyId": "ge_tran_phu_3",
+        "count": 5,
+        "intervalSec": 0.85,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 5.8
        },
        {
         "enemyId": "ge_tran_phu_6",
@@ -2747,26 +2986,36 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.6
+        "hpScale": 5.8
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Ruồi Bếp & Kiến Bu Đường",
+      "title": "Đợt 7: Bụi Bột & Than Nướng Bén Lửa & Kiến Bu Đường",
       "mainElements": [
+       "tho",
+       "hoa",
        "moc"
       ],
       "earlyBonusMax": 18,
       "clearReward": 17,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_3",
-        "count": 6,
-        "intervalSec": 0.85,
+        "enemyId": "ge_tran_phu_2",
+        "count": 4,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.32
+        "hpScale": 6.96
+       },
+       {
+        "enemyId": "ge_tran_phu_4",
+        "count": 5,
+        "intervalSec": 1.2,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 6.96
        },
        {
         "enemyId": "ge_tran_phu_1",
@@ -2774,7 +3023,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.32
+        "hpScale": 6.96
        }
       ]
      },
@@ -2784,6 +3033,7 @@
       "mainElements": [
        "moc",
        "tho",
+       "hoa",
        "thuy"
       ],
       "earlyBonusMax": 0,
@@ -2795,7 +3045,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 8.12
        },
        {
         "enemyId": "ge_tran_phu_2",
@@ -2803,7 +3053,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 8.12
        },
        {
         "enemyId": "ge_tran_phu_3",
@@ -2811,7 +3061,15 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 8.12
+       },
+       {
+        "enemyId": "ge_tran_phu_4",
+        "count": 5,
+        "intervalSec": 1.2,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 8.12
        },
        {
         "enemyId": "ge_tran_phu_6",
@@ -2819,7 +3077,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.04
+        "hpScale": 8.12
        }
       ]
      }
@@ -2957,16 +3215,31 @@
       "padId": "pad_9",
       "defId": "gt_tran_phu_banh_mi_ga",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_hoang_dieu_chao_gang",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_don_voi_xit",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_hoang_dieu_xiu_mai",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.9,
+   "hpMultiplier": 2.5,
    "balance": {
-    "randomWinWithExpectedGear": 0.4375,
+    "randomWinWithExpectedGear": 0.4583333333333333,
     "botWinRate": 1,
-    "botLivesAvg": 21,
+    "botLivesAvg": 20.666666666666668,
     "target": 0.4357142857142857
    },
    "stage": {
@@ -2992,18 +3265,26 @@
       },
       {
        "x": 267,
-       "y": 291
+       "y": 334
       },
       {
        "x": 93,
-       "y": 291
+       "y": 334
       },
       {
        "x": 93,
-       "y": 161
+       "y": 248
       },
       {
        "x": 267,
+       "y": 248
+      },
+      {
+       "x": 267,
+       "y": 161
+      },
+      {
+       "x": 93,
        "y": 161
       },
       {
@@ -3019,38 +3300,58 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 179,
-      "y": 227
+      "x": 169,
+      "y": 207
      },
      {
       "id": "pad_2",
-      "x": 234,
-      "y": 227
+      "x": 214,
+      "y": 197
      },
      {
       "id": "pad_3",
-      "x": 184,
-      "y": 352
+      "x": 119,
+      "y": 212
      },
      {
       "id": "pad_4",
-      "x": 139,
-      "y": 382
+      "x": 169,
+      "y": 372
      },
      {
       "id": "pad_5",
-      "x": 134,
-      "y": 437
+      "x": 189,
+      "y": 287
      },
      {
       "id": "pad_6",
-      "x": 109,
-      "y": 337
+      "x": 214,
+      "y": 382
      },
      {
       "id": "pad_7",
-      "x": 89,
-      "y": 407
+      "x": 239,
+      "y": 292
+     },
+     {
+      "id": "pad_8",
+      "x": 144,
+      "y": 412
+     },
+     {
+      "id": "pad_9",
+      "x": 134,
+      "y": 287
+     },
+     {
+      "id": "pad_10",
+      "x": 119,
+      "y": 372
+     },
+     {
+      "id": "pad_11",
+      "x": 99,
+      "y": 422
      }
     ],
     "waves": [
@@ -3069,7 +3370,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.9
+        "hpScale": 2.5
        }
       ]
      },
@@ -3088,7 +3389,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.18
+        "hpScale": 2.88
        }
       ]
      },
@@ -3108,7 +3409,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.47
+        "hpScale": 3.25
        },
        {
         "enemyId": "ge_tran_phu_2",
@@ -3116,7 +3417,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.47
+        "hpScale": 3.25
        }
       ]
      },
@@ -3135,7 +3436,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.76
+        "hpScale": 3.63
        },
        {
         "enemyId": "ge_tran_phu_3",
@@ -3143,7 +3444,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.76
+        "hpScale": 3.63
        }
       ]
      },
@@ -3162,7 +3463,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.23
+        "hpScale": 4.25
        },
        {
         "enemyId": "ge_tran_phu_3",
@@ -3170,54 +3471,72 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.23
+        "hpScale": 4.25
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Bụi Bột & Than Nướng Bén Lửa",
+      "title": "Đợt 6: Kiến Bu Đường & Ruồi Bếp & Chuột Cống",
       "mainElements": [
-       "tho",
-       "hoa"
+       "moc",
+       "kim"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_tran_phu_1",
+        "count": 8,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.8
+        "hpScale": 5
        },
        {
-        "enemyId": "ge_tran_phu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_tran_phu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.8
+        "hpScale": 5
+       },
+       {
+        "enemyId": "ge_tran_phu_5",
+        "count": 3,
+        "intervalSec": 1.8,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 5
        }
       ]
      },
      {
       "waveNumber": 7,
-      "title": "Đợt 7: Ruồi Bếp & Kiến Bu Đường",
+      "title": "Đợt 7: Bụi Bột & Than Nướng Bén Lửa & Kiến Bu Đường",
       "mainElements": [
+       "tho",
+       "hoa",
        "moc"
       ],
       "earlyBonusMax": 18,
       "clearReward": 17,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_3",
-        "count": 6,
-        "intervalSec": 0.85,
+        "enemyId": "ge_tran_phu_2",
+        "count": 4,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.56
+        "hpScale": 6
+       },
+       {
+        "enemyId": "ge_tran_phu_4",
+        "count": 5,
+        "intervalSec": 1.2,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 6
        },
        {
         "enemyId": "ge_tran_phu_1",
@@ -3225,7 +3544,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.56
+        "hpScale": 6
        }
       ]
      },
@@ -3235,7 +3554,8 @@
       "mainElements": [
        "moc",
        "tho",
-       "hoa"
+       "hoa",
+       "kim"
       ],
       "earlyBonusMax": 0,
       "clearReward": 0,
@@ -3246,7 +3566,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 5.32
+        "hpScale": 7
        },
        {
         "enemyId": "ge_tran_phu_2",
@@ -3254,7 +3574,7 @@
         "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.32
+        "hpScale": 7
        },
        {
         "enemyId": "ge_tran_phu_3",
@@ -3262,7 +3582,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.32
+        "hpScale": 7
        },
        {
         "enemyId": "ge_tran_phu_4",
@@ -3270,7 +3590,15 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.32
+        "hpScale": 7
+       },
+       {
+        "enemyId": "ge_tran_phu_5",
+        "count": 3,
+        "intervalSec": 1.8,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 7
        }
       ]
      }
@@ -3403,16 +3731,36 @@
       "padId": "pad_7",
       "defId": "gt_hoang_dieu_com_ga",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_nguyen_van_troi_lau_ga",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_hoang_dieu_lau_hem",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_nguyen_van_troi_pho",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_tran_phu_chao_dem",
+      "preferredBranch": "A"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 1.9,
+   "hpMultiplier": 2.9,
    "balance": {
-    "randomWinWithExpectedGear": 0.4166666666666667,
+    "randomWinWithExpectedGear": 0.3958333333333333,
     "botWinRate": 1,
-    "botLivesAvg": 20.666666666666668,
+    "botLivesAvg": 18,
     "target": 0.3928571428571429
    },
    "stage": {
@@ -3438,18 +3786,26 @@
       },
       {
        "x": 271,
-       "y": 284
+       "y": 333
       },
       {
        "x": 88,
-       "y": 284
+       "y": 333
       },
       {
        "x": 88,
-       "y": 136
+       "y": 234
       },
       {
        "x": 271,
+       "y": 234
+      },
+      {
+       "x": 271,
+       "y": 136
+      },
+      {
+       "x": 88,
        "y": 136
       },
       {
@@ -3466,227 +3822,210 @@
      {
       "id": "pad_1",
       "x": 174,
-      "y": 202
+      "y": 187
      },
      {
       "id": "pad_2",
-      "x": 229,
-      "y": 202
+      "x": 219,
+      "y": 172
      },
      {
       "id": "pad_3",
-      "x": 194,
-      "y": 362
+      "x": 124,
+      "y": 192
      },
      {
       "id": "pad_4",
-      "x": 139,
-      "y": 377
+      "x": 179,
+      "y": 372
      },
      {
       "id": "pad_5",
-      "x": 274,
-      "y": 232
+      "x": 184,
+      "y": 287
      },
      {
       "id": "pad_6",
-      "x": 134,
-      "y": 432
+      "x": 224,
+      "y": 387
      },
      {
       "id": "pad_7",
-      "x": 99,
-      "y": 332
+      "x": 79,
+      "y": 172
      },
      {
       "id": "pad_8",
-      "x": 84,
-      "y": 457
+      "x": 239,
+      "y": 287
      },
      {
       "id": "pad_9",
-      "x": 89,
-      "y": 402
+      "x": 144,
+      "y": 407
+     },
+     {
+      "id": "pad_10",
+      "x": 134,
+      "y": 272
+     },
+     {
+      "id": "pad_11",
+      "x": 114,
+      "y": 372
+     },
+     {
+      "id": "pad_12",
+      "x": 109,
+      "y": 437
      }
     ],
     "waves": [
      {
       "waveNumber": 1,
-      "title": "Đợt 1: Bụi Bột",
+      "title": "Đợt 1: Kiến Bu Đường",
       "mainElements": [
-       "tho"
+       "moc"
       ],
       "earlyBonusMax": 12,
       "clearReward": 14,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_2",
-        "count": 2,
-        "intervalSec": 1.6,
+        "enemyId": "ge_tran_phu_1",
+        "count": 6,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 1.9
+        "hpScale": 2.9
        }
       ]
      },
      {
       "waveNumber": 2,
-      "title": "Đợt 2: Ruồi Bếp",
+      "title": "Đợt 2: Bụi Bột",
       "mainElements": [
-       "moc"
+       "tho"
       ],
       "earlyBonusMax": 13,
       "clearReward": 14,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_3",
-        "count": 4,
-        "intervalSec": 0.85,
+        "enemyId": "ge_tran_phu_2",
+        "count": 2,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.18
+        "hpScale": 3.33
        }
       ]
      },
      {
       "waveNumber": 3,
-      "title": "Đợt 3: Than Nướng Bén Lửa & Ruồi Bếp",
+      "title": "Đợt 3: Ruồi Bếp & Bụi Bột",
       "mainElements": [
-       "hoa",
-       "moc"
+       "moc",
+       "tho"
       ],
       "earlyBonusMax": 14,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_4",
-        "count": 3,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 2.47
-       },
-       {
         "enemyId": "ge_tran_phu_3",
         "count": 4,
         "intervalSec": 0.85,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 3.77
+       },
+       {
+        "enemyId": "ge_tran_phu_2",
+        "count": 2,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.47
+        "hpScale": 3.77
        }
       ]
      },
      {
       "waveNumber": 4,
-      "title": "Đợt 4: Bụi Bột & Than Nướng Bén Lửa",
+      "title": "Đợt 4: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "tho",
-       "hoa"
+       "moc"
       ],
       "earlyBonusMax": 15,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_tran_phu_1",
+        "count": 7,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.76
+        "hpScale": 4.21
        },
        {
-        "enemyId": "ge_tran_phu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_tran_phu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 2.76
+        "hpScale": 4.21
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Bụi Bột & Than Nướng Bén Lửa",
+      "title": "Đợt 5: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "tho",
-       "hoa"
+       "moc"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_tran_phu_1",
+        "count": 8,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.23
+        "hpScale": 4.93
        },
        {
-        "enemyId": "ge_tran_phu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_tran_phu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.23
+        "hpScale": 4.93
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Bụi Bột & Than Nướng Bén Lửa & Nước Đá Tan",
+      "title": "Đợt 6: Kiến Bu Đường & Ruồi Bếp & Chuột Cống",
       "mainElements": [
-       "tho",
-       "hoa",
-       "thuy"
+       "moc",
+       "kim"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_2",
-        "count": 3,
-        "intervalSec": 1.6,
+        "enemyId": "ge_tran_phu_1",
+        "count": 8,
+        "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.8
+        "hpScale": 5.8
        },
-       {
-        "enemyId": "ge_tran_phu_4",
-        "count": 4,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 3.8
-       },
-       {
-        "enemyId": "ge_tran_phu_6",
-        "count": 2,
-        "intervalSec": 2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 3.8
-       }
-      ]
-     },
-     {
-      "waveNumber": 7,
-      "title": "Đợt 7: Ruồi Bếp & Chuột Cống & Bụi Bột",
-      "mainElements": [
-       "moc",
-       "kim",
-       "tho"
-      ],
-      "earlyBonusMax": 18,
-      "clearReward": 17,
-      "groups": [
        {
         "enemyId": "ge_tran_phu_3",
-        "count": 6,
+        "count": 5,
         "intervalSec": 0.85,
-        "delayBeforeSec": 0,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.56
+        "hpScale": 5.8
        },
        {
         "enemyId": "ge_tran_phu_5",
@@ -3694,15 +4033,44 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.56
-       },
+        "hpScale": 5.8
+       }
+      ]
+     },
+     {
+      "waveNumber": 7,
+      "title": "Đợt 7: Bụi Bột & Than Nướng Bén Lửa & Kiến Bu Đường",
+      "mainElements": [
+       "tho",
+       "hoa",
+       "moc"
+      ],
+      "earlyBonusMax": 18,
+      "clearReward": 17,
+      "groups": [
        {
         "enemyId": "ge_tran_phu_2",
         "count": 4,
         "intervalSec": 1.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 6.96
+       },
+       {
+        "enemyId": "ge_tran_phu_4",
+        "count": 5,
+        "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.56
+        "hpScale": 6.96
+       },
+       {
+        "enemyId": "ge_tran_phu_1",
+        "count": 9,
+        "intervalSec": 0.6,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 6.96
        }
       ]
      },
@@ -3710,8 +4078,8 @@
       "waveNumber": 8,
       "title": "Đợt 8: Giờ cao điểm cả phố",
       "mainElements": [
-       "tho",
        "moc",
+       "tho",
        "hoa",
        "kim",
        "thuy"
@@ -3720,12 +4088,20 @@
       "clearReward": 0,
       "groups": [
        {
+        "enemyId": "ge_tran_phu_1",
+        "count": 9,
+        "intervalSec": 0.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 8.12
+       },
+       {
         "enemyId": "ge_tran_phu_2",
         "count": 4,
         "intervalSec": 1.6,
-        "delayBeforeSec": 0,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.32
+        "hpScale": 8.12
        },
        {
         "enemyId": "ge_tran_phu_3",
@@ -3733,7 +4109,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.32
+        "hpScale": 8.12
        },
        {
         "enemyId": "ge_tran_phu_4",
@@ -3741,7 +4117,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.32
+        "hpScale": 8.12
        },
        {
         "enemyId": "ge_tran_phu_5",
@@ -3749,7 +4125,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.32
+        "hpScale": 8.12
        },
        {
         "enemyId": "ge_tran_phu_6",
@@ -3757,7 +4133,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.32
+        "hpScale": 8.12
        }
       ]
      }
@@ -3895,16 +4271,31 @@
       "padId": "pad_9",
       "defId": "gt_tran_phu_ks_binh_dan",
       "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_tran_phu_ks_ho",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_hoang_dieu_khach_san",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_12",
+      "defId": "gt_don_voi_xit",
+      "preferredBranch": "B"
      }
     ]
    }
   },
   {
-   "hpMultiplier": 2.4,
+   "hpMultiplier": 2.2,
    "balance": {
-    "randomWinWithExpectedGear": 0.3541666666666667,
+    "randomWinWithExpectedGear": 0.375,
     "botWinRate": 1,
-    "botLivesAvg": 20.666666666666668,
+    "botLivesAvg": 20.333333333333332,
     "target": 0.35000000000000003
    },
    "stage": {
@@ -3965,33 +4356,58 @@
     "pads": [
      {
       "id": "pad_1",
-      "x": 165,
-      "y": 212
+      "x": 170,
+      "y": 222
      },
      {
       "id": "pad_2",
+      "x": 215,
+      "y": 212
+     },
+     {
+      "id": "pad_3",
       "x": 165,
       "y": 397
      },
      {
-      "id": "pad_3",
-      "x": 100,
-      "y": 212
-     },
-     {
       "id": "pad_4",
-      "x": 195,
-      "y": 302
+      "x": 120,
+      "y": 217
      },
      {
       "id": "pad_5",
-      "x": 250,
-      "y": 302
+      "x": 195,
+      "y": 297
      },
      {
       "id": "pad_6",
-      "x": 115,
-      "y": 422
+      "x": 215,
+      "y": 392
+     },
+     {
+      "id": "pad_7",
+      "x": 245,
+      "y": 302
+     },
+     {
+      "id": "pad_8",
+      "x": 150,
+      "y": 307
+     },
+     {
+      "id": "pad_9",
+      "x": 130,
+      "y": 427
+     },
+     {
+      "id": "pad_10",
+      "x": 105,
+      "y": 387
+     },
+     {
+      "id": "pad_11",
+      "x": 95,
+      "y": 457
      }
     ],
     "waves": [
@@ -4010,63 +4426,62 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.4
+        "hpScale": 2.2
        }
       ]
      },
      {
       "waveNumber": 2,
-      "title": "Đợt 2: Ruồi Bếp",
+      "title": "Đợt 2: Bụi Bột",
       "mainElements": [
-       "moc"
+       "tho"
       ],
       "earlyBonusMax": 13,
       "clearReward": 14,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_3",
-        "count": 4,
-        "intervalSec": 0.85,
+        "enemyId": "ge_tran_phu_2",
+        "count": 2,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 2.76
+        "hpScale": 2.53
        }
       ]
      },
      {
       "waveNumber": 3,
-      "title": "Đợt 3: Than Nướng Bén Lửa & Ruồi Bếp",
+      "title": "Đợt 3: Ruồi Bếp & Bụi Bột",
       "mainElements": [
-       "hoa",
-       "moc"
+       "moc",
+       "tho"
       ],
       "earlyBonusMax": 14,
       "clearReward": 15,
       "groups": [
        {
-        "enemyId": "ge_tran_phu_4",
-        "count": 3,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0,
-        "pathIndex": 0,
-        "hpScale": 3.12
-       },
-       {
         "enemyId": "ge_tran_phu_3",
         "count": 4,
         "intervalSec": 0.85,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 2.86
+       },
+       {
+        "enemyId": "ge_tran_phu_2",
+        "count": 2,
+        "intervalSec": 1.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.12
+        "hpScale": 2.86
        }
       ]
      },
      {
       "waveNumber": 4,
-      "title": "Đợt 4: Kiến Bu Đường & Than Nướng Bén Lửa",
+      "title": "Đợt 4: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "moc",
-       "hoa"
+       "moc"
       ],
       "earlyBonusMax": 15,
       "clearReward": 15,
@@ -4077,24 +4492,23 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 3.48
+        "hpScale": 3.19
        },
        {
-        "enemyId": "ge_tran_phu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_tran_phu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 3.48
+        "hpScale": 3.19
        }
       ]
      },
      {
       "waveNumber": 5,
-      "title": "Đợt 5: Kiến Bu Đường & Than Nướng Bén Lửa",
+      "title": "Đợt 5: Kiến Bu Đường & Ruồi Bếp",
       "mainElements": [
-       "moc",
-       "hoa"
+       "moc"
       ],
       "earlyBonusMax": 16,
       "clearReward": 16,
@@ -4105,25 +4519,24 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.08
+        "hpScale": 3.74
        },
        {
-        "enemyId": "ge_tran_phu_4",
-        "count": 4,
-        "intervalSec": 1.2,
+        "enemyId": "ge_tran_phu_3",
+        "count": 5,
+        "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 4.08
+        "hpScale": 3.74
        }
       ]
      },
      {
       "waveNumber": 6,
-      "title": "Đợt 6: Kiến Bu Đường & Than Nướng Bén Lửa & Nước Đá Tan",
+      "title": "Đợt 6: Kiến Bu Đường & Ruồi Bếp & Chuột Cống",
       "mainElements": [
        "moc",
-       "hoa",
-       "thuy"
+       "kim"
       ],
       "earlyBonusMax": 17,
       "clearReward": 16,
@@ -4134,43 +4547,15 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 4.8
+        "hpScale": 4.4
        },
-       {
-        "enemyId": "ge_tran_phu_4",
-        "count": 4,
-        "intervalSec": 1.2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 4.8
-       },
-       {
-        "enemyId": "ge_tran_phu_6",
-        "count": 2,
-        "intervalSec": 2,
-        "delayBeforeSec": 0.4,
-        "pathIndex": 0,
-        "hpScale": 4.8
-       }
-      ]
-     },
-     {
-      "waveNumber": 7,
-      "title": "Đợt 7: Ruồi Bếp & Chuột Cống & Kiến Bu Đường",
-      "mainElements": [
-       "moc",
-       "kim"
-      ],
-      "earlyBonusMax": 18,
-      "clearReward": 17,
-      "groups": [
        {
         "enemyId": "ge_tran_phu_3",
-        "count": 6,
+        "count": 5,
         "intervalSec": 0.85,
-        "delayBeforeSec": 0,
+        "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.76
+        "hpScale": 4.4
        },
        {
         "enemyId": "ge_tran_phu_5",
@@ -4178,7 +4563,36 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.76
+        "hpScale": 4.4
+       }
+      ]
+     },
+     {
+      "waveNumber": 7,
+      "title": "Đợt 7: Bụi Bột & Than Nướng Bén Lửa & Kiến Bu Đường",
+      "mainElements": [
+       "tho",
+       "hoa",
+       "moc"
+      ],
+      "earlyBonusMax": 18,
+      "clearReward": 17,
+      "groups": [
+       {
+        "enemyId": "ge_tran_phu_2",
+        "count": 4,
+        "intervalSec": 1.6,
+        "delayBeforeSec": 0,
+        "pathIndex": 0,
+        "hpScale": 5.28
+       },
+       {
+        "enemyId": "ge_tran_phu_4",
+        "count": 5,
+        "intervalSec": 1.2,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 5.28
        },
        {
         "enemyId": "ge_tran_phu_1",
@@ -4186,7 +4600,7 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 5.76
+        "hpScale": 5.28
        }
       ]
      },
@@ -4195,6 +4609,7 @@
       "title": "Đợt 8: Giờ cao điểm cả phố",
       "mainElements": [
        "moc",
+       "tho",
        "hoa",
        "kim",
        "thuy"
@@ -4208,7 +4623,15 @@
         "intervalSec": 0.6,
         "delayBeforeSec": 0,
         "pathIndex": 0,
-        "hpScale": 6.72
+        "hpScale": 6.16
+       },
+       {
+        "enemyId": "ge_tran_phu_2",
+        "count": 4,
+        "intervalSec": 1.6,
+        "delayBeforeSec": 0.4,
+        "pathIndex": 0,
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_tran_phu_3",
@@ -4216,7 +4639,7 @@
         "intervalSec": 0.85,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.72
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_tran_phu_4",
@@ -4224,7 +4647,7 @@
         "intervalSec": 1.2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.72
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_tran_phu_5",
@@ -4232,7 +4655,7 @@
         "intervalSec": 1.8,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.72
+        "hpScale": 6.16
        },
        {
         "enemyId": "ge_tran_phu_6",
@@ -4240,7 +4663,7 @@
         "intervalSec": 2,
         "delayBeforeSec": 0.4,
         "pathIndex": 0,
-        "hpScale": 6.72
+        "hpScale": 6.16
        }
       ]
      }
@@ -4368,6 +4791,31 @@
       "padId": "pad_6",
       "defId": "gt_tran_phu_com_ga",
       "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_7",
+      "defId": "gt_hoang_dieu_com_ga",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_8",
+      "defId": "gt_nguyen_van_troi_lau_ga",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_9",
+      "defId": "gt_tran_phu_chao_dem",
+      "preferredBranch": "A"
+     },
+     {
+      "padId": "pad_10",
+      "defId": "gt_nguyen_van_troi_pho",
+      "preferredBranch": "B"
+     },
+     {
+      "padId": "pad_11",
+      "defId": "gt_tran_phu_com_ga",
+      "preferredBranch": "A"
      }
     ]
    }
