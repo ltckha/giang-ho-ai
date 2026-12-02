@@ -4362,3 +4362,12 @@ button.td-gear-bag-pill { cursor: pointer; border: 2px solid #2b1a12; font: inhe
 .td-lang-btn { font-size: 13px; letter-spacing: 0.5px; }
 html[lang='en'] .td-home-head .td-title-heading { white-space: normal; font-size: 18px; line-height: 1.1; }
 @media (min-width: 700px) { html[lang='en'] .td-home-head .td-title-heading { font-size: 28px; } }
+
+/* Xem rồi chơi (?xem=1, liveMode.ts) */
+#gp-watch { position: fixed; inset: 0; pointer-events: none; z-index: 60; }
+.gp-watch-catch { position: absolute; inset: 0; pointer-events: auto; display: flex; align-items: flex-end; justify-content: center; padding-bottom: calc(110px + env(safe-area-inset-bottom)); cursor: pointer; }
+.gp-watch-catch[hidden], .gp-watch-bar[hidden] { display: none; }
+.gp-watch-pill { background: rgba(43, 26, 18, 0.86); color: #fff3d6; border: 2px solid #f4d58d; border-radius: 99px; padding: 10px 18px; font-weight: 800; font-size: 15px; box-shadow: 0 4px 14px rgba(0,0,0,0.4); animation: gpWatchPulse 1.6s ease-in-out infinite; }
+@keyframes gpWatchPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+.gp-watch-bar { position: absolute; bottom: calc(96px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); pointer-events: auto; display: flex; gap: 8px; align-items: center; background: rgba(43, 26, 18, 0.86); color: #fff3d6; border-radius: 99px; padding: 5px 6px 5px 12px; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.gp-watch-bar button { border: 0; border-radius: 99px; padding: 6px 10px; background: #f4d58d; color: #3b2616; font-weight: 800; font-size: 13px; cursor: pointer; }

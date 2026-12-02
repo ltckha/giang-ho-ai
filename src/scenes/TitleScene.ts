@@ -195,6 +195,12 @@ export class TitleScene extends Phaser.Scene {
     // LIVE TikTok (Claude): ?live=1 vào thẳng; về màn chính thì tắt LIVE
     if (isLiveActive()) stopLive();
     const liveQ = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+    // ?xem=1: xem máy chơi như video, chạm là tự chơi tiếp từ đó (src/game/liveMode.ts — mountWatch)
+    if (liveQ && liveQ.get('xem') === '1' && !TitleScene.liveAutoStarted) {
+      TitleScene.liveAutoStarted = true;
+      startLive(this.scene, { watch: true, stageId: liveQ.get('man') ?? undefined });
+      return;
+    }
     if (liveQ && (liveQ.get('live') === '1' || liveQ.get('quay')) && !TitleScene.liveAutoStarted) {
       TitleScene.liveAutoStarted = true;
       // ?quay=<mã màn>: quay clip kênh Gọn — máy tự chơi, không hiện khung LIVE

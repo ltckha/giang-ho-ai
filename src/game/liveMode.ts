@@ -52,6 +52,8 @@ const state = {
   demoTimer: 0 as number | undefined,
   ws: null as WebSocket | null,
   root: null as HTMLDivElement | null,
+  watch: false,
+  watchRoot: null as HTMLDivElement | null,
 };
 
 /** Thứ tự màn: Phố Dốc 1→4, rồi từng phố thật (các tiệm trước, màn phố sau) */
@@ -307,9 +309,10 @@ async function goToStage(scene: Phaser.Scenes.ScenePlugin): Promise<void> {
  * opts.clean: quay clip cho kênh Gọn — máy vẫn tự chơi nối màn nhưng ẩn hết khung LIVE (?quay=<mã màn>).
  * opts.stageId: bắt đầu từ màn này.
  */
-export function startLive(scene: Phaser.Scenes.ScenePlugin, opts: { clean?: boolean; stageId?: string } = {}): void {
+export function startLive(scene: Phaser.Scenes.ScenePlugin, opts: { clean?: boolean; stageId?: string; watch?: boolean } = {}): void {
   state.active = true;
   state.machine = true;
+  state.watch = Boolean(opts.watch);
   try {
     state.index = Number(localStorage.getItem(IDX_KEY) ?? '0') || 0;
   } catch {
@@ -317,8 +320,11 @@ export function startLive(scene: Phaser.Scenes.ScenePlugin, opts: { clean?: bool
   }
   const at = opts.stageId ? livePlaylist().indexOf(opts.stageId as StageId) : -1;
   if (at >= 0) state.index = at;
+  // Xem rồi chơi: mỗi lần mở là 1 màn ngẫu nhiên (bỏ 3 màn tập đầu)
+  else if (opts.watch) state.index = 3 + Math.floor(Math.random() * (livePlaylist().length - 3));
   mountOverlay();
-  state.root?.classList.toggle('gp-live-clean', Boolean(opts.clean));
+  state.root?.classList.toggle('gp-live-clean', Boolean(opts.clean || opts.watch));
+  if (opts.watch) mountWatch();
   const params = new URLSearchParams(window.location.search);
   // Quay clip (quy chuẩn video 26/11): logo Gọn + tên kênh @gon.simpli mờ ở góc. Nhạc nền game là nhạc tự soạn trong code (src/game/music.ts, không dùng file nhạc ngoài)
   // nên giữ mặc định; muốn ghép nhạc của nền tảng thì thêm &nhac=0 để tắt nhạc game, vẫn giữ tiếng hiệu ứng.
@@ -340,7 +346,52 @@ export function startLive(scene: Phaser.Scenes.ScenePlugin, opts: { clean?: bool
   void goToStage(scene);
 }
 
+/* ---------- XEM RỒI CHƠI (anh Kha 02/12: "đang xem video mà muốn tham gia chơi luôn ngay chỗ đó") ----------
+ * ?xem=1: máy tự chơi như đang xem video; chạm 1 cái là người xem cầm máy chơi tiếp từ đúng chỗ đó
+ * (quái, món, xu giữ nguyên). Không lưu tiến độ / không rơi đồ (giống LIVE). Nút "Trả máy" để xem tiếp. */
+function mountWatch(): void {
+  if (state.watchRoot) return;
+  const root = document.createElement('div');
+  root.id = 'gp-watch';
+  root.setAttribute('data-testid', 'watch-overlay');
+  root.innerHTML = `
+    <div class="gp-watch-catch" id="gp-watch-catch" data-testid="watch-catch">
+      <div class="gp-watch-pill">👆 Chạm để tự chơi tiếp từ đây</div>
+    </div>
+    <div class="gp-watch-bar" id="gp-watch-bar" hidden>
+      <span>🙋 Bạn đang chơi</span>
+      <button type="button" id="gp-watch-back" data-testid="watch-back">🤖 Trả máy</button>
+    </div>`;
+  document.body.appendChild(root);
+  state.watchRoot = root;
+  const take = (ev: Event) => {
+    ev.preventDefault();
+    ev.stopPropagation();
+    setMachine(false);
+  };
+  root.querySelector('#gp-watch-catch')?.addEventListener('pointerdown', take);
+  root.querySelector('#gp-watch-back')?.addEventListener('click', () => setMachine(true));
+  syncWatch();
+}
+
+function syncWatch(): void {
+  const r = state.watchRoot;
+  if (!r) return;
+  const ended = state.host ? state.host.engine.status !== 'playing' : false;
+  r.querySelector<HTMLElement>('#gp-watch-catch')!.hidden = !state.machine;
+  r.querySelector<HTMLElement>('#gp-watch-bar')!.hidden = state.machine;
+  const back = r.querySelector<HTMLElement>('#gp-watch-back');
+  if (back) back.textContent = ended ? '▶ Xem máy chơi màn khác' : '🤖 Trả máy';
+}
+
+export function isWatchMode(): boolean {
+  return state.active && state.watch;
+}
+
 export function stopLive(): void {
+  state.watchRoot?.remove();
+  state.watchRoot = null;
+  state.watch = false;
   state.active = false;
   window.clearTimeout(state.nextTimer);
   setDemo(false);
@@ -355,6 +406,7 @@ export function registerLiveHost(host: LiveHost, hasPlan: boolean): void {
   state.host = host;
   window.clearTimeout(state.nextTimer);
   refreshTop();
+  syncWatch();
   if (state.machine && !hasPlan) void planForCurrent();
 }
 
@@ -369,6 +421,7 @@ async function planForCurrent(): Promise<void> {
 function setMachine(on: boolean): void {
   state.machine = on;
   refreshTop();
+  syncWatch();
   const host = state.host;
   if (!host) return;
   if (!on) {
@@ -400,5 +453,6 @@ export function liveOnStageEnd(won: boolean): void {
   const list = livePlaylist();
   const idx = list.indexOf(host.engine.stage.id);
   state.index = (idx >= 0 ? idx : state.index) + 1;
-  if (state.machine) scheduleNext(host.scene, 7000);
+  if (state.machine) scheduleNext(host.scene, state.watch ? 4000 : 7000);
+  syncWatch();
 }
